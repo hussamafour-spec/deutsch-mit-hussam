@@ -1,4 +1,5 @@
-# يمنع إيقاف مشروع Supabase المجاني بعد 7 أيام بلا نشاط (طلب قراءة خفيف يومياً)
+# يمنع إيقاف مشروع Supabase المجاني بعد 7 أيام بلا نشاط (استدعاء دالة خفيفة يومياً).
+# الرابط والمفتاح العلني ليسا سريّين، لذلك لا حاجة لأسرار GitHub.
 name: keepalive
 on:
   schedule: [{ cron: '17 5 * * *' }]
@@ -8,5 +9,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          curl -fsS "${{ secrets.SUPABASE_URL }}/rest/v1/profiles?select=id&limit=1" \
-            -H "apikey: ${{ secrets.SUPABASE_ANON_KEY }}" -H "Authorization: Bearer ${{ secrets.SUPABASE_ANON_KEY }}"
+          curl -fsS -X POST "https://juzpkpiootxbsfnstnle.supabase.co/rest/v1/rpc/keepalive" \
+            -H "apikey: sb_publishable_Knn7nhCmH5xCqtlEOjfd2w_9yUr-eqd" -H "Content-Type: application/json" -d '{}'

@@ -177,3 +177,7 @@ begin
 end $$;
 revoke all on function public.bump_ai_usage(uuid, int) from public, anon, authenticated;
 grant execute on function public.bump_ai_usage(uuid, int) to service_role;
+
+-- ---------- دالة تنشيط يومية (يستدعيها GitHub Actions لمنع إيقاف المشروع المجاني) ----------
+create or replace function public.keepalive() returns int language sql stable as $$ select 1 $$;
+grant execute on function public.keepalive() to anon, authenticated;

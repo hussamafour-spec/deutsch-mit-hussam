@@ -1,0 +1,492 @@
+{
+  "id": "a1-1-u7",
+  "level": "A1.1",
+  "title_de": "Mein Zimmer",
+  "title_ar": "أوضتي",
+  "minutes": 25,
+  "goal_ar": "تعرفي أدوات الأسماء der / die / das، وتقولي عندك إيه في أوضتك بـ ein / eine / einen.",
+  "vocab": [
+    {
+      "de": "der Tisch",
+      "ar": "الترابيزة",
+      "ex_de": "Der Tisch ist groß.",
+      "ex_ar": "الترابيزة كبيرة."
+    },
+    {
+      "de": "der Stuhl",
+      "ar": "الكرسي",
+      "ex_de": "Der Stuhl ist neu.",
+      "ex_ar": "الكرسي جديد."
+    },
+    {
+      "de": "das Bett",
+      "ar": "السرير",
+      "ex_de": "Das Bett ist schön.",
+      "ex_ar": "السرير حلو."
+    },
+    {
+      "de": "das Sofa",
+      "ar": "الكنبة",
+      "ex_de": "Das Sofa ist lang.",
+      "ex_ar": "الكنبة طويلة."
+    },
+    {
+      "de": "die Lampe",
+      "ar": "اللمبة",
+      "ex_de": "Die Lampe ist neu.",
+      "ex_ar": "اللمبة جديدة."
+    },
+    {
+      "de": "die Tür",
+      "ar": "الباب",
+      "ex_de": "Die Tür ist groß.",
+      "ex_ar": "الباب كبير."
+    },
+    {
+      "de": "das Fenster",
+      "ar": "الشباك",
+      "ex_de": "Das Fenster ist groß.",
+      "ex_ar": "الشباك كبير."
+    },
+    {
+      "de": "das Zimmer",
+      "ar": "الأوضة",
+      "ex_de": "Das Zimmer ist schön.",
+      "ex_ar": "الأوضة حلوة."
+    },
+    {
+      "de": "die Küche",
+      "ar": "المطبخ",
+      "ex_de": "Die Küche ist schön.",
+      "ex_ar": "المطبخ حلو."
+    },
+    {
+      "de": "das Bad",
+      "ar": "الحمّام",
+      "ex_de": "Das Bad ist neu.",
+      "ex_ar": "الحمّام جديد."
+    },
+    {
+      "de": "der Schrank",
+      "ar": "الدولاب",
+      "ex_de": "Der Schrank ist lang.",
+      "ex_ar": "الدولاب طويل."
+    },
+    {
+      "de": "der Teppich",
+      "ar": "السجادة",
+      "ex_de": "Der Teppich ist schön.",
+      "ex_ar": "السجادة حلوة."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "rule",
+      "title_ar": "كل اسم ليه جنس: der / die / das",
+      "body_ar": "الأسماء الألمانية ليها ثلاث أدوات: der (مذكر)، die (مؤنث)، das (محايد). مفيش قاعدة ثابتة، فاحفظي كل اسم مع أداته من أول يوم.",
+      "table": [
+        [
+          "der Tisch",
+          "الترابيزة (مذكر)"
+        ],
+        [
+          "die Lampe",
+          "اللمبة (مؤنث)"
+        ],
+        [
+          "das Bett",
+          "السرير (محايد)"
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "ein / eine",
+      "body_ar": "لما نذكر الشيء لأول مرة بنقول ein (للمذكر والمحايد) وeine (للمؤنث). ولما نعرفه بعد كده نقول der/die/das:",
+      "table": [
+        [
+          "Das ist ein Tisch.",
+          "ده ترابيزة."
+        ],
+        [
+          "Das ist eine Lampe.",
+          "دي لمبة."
+        ],
+        [
+          "Das ist ein Bett.",
+          "ده سرير."
+        ],
+        [
+          "Der Tisch ist groß.",
+          "الترابيزة كبيرة."
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "عندي: einen للمذكر",
+      "body_ar": "بعد ich habe، المذكر بيتغير: ein ← einen. المؤنث والمحايد زي ما هم:",
+      "table": [
+        [
+          "Ich habe einen Tisch. (der)",
+          "عندي ترابيزة."
+        ],
+        [
+          "Ich habe eine Lampe. (die)",
+          "عندي لمبة."
+        ],
+        [
+          "Ich habe ein Bett. (das)",
+          "عندي سرير."
+        ]
+      ]
+    },
+    {
+      "kind": "tip",
+      "title_ar": "نصيحة",
+      "body_ar": "الكلمات اللي بتنتهي بـ e غالباً مؤنث: die Lampe، die Küche. بس مش دايماً، فاحفظي الأداة مع الكلمة."
+    }
+  ],
+  "reading": {
+    "de": "Das ist das Zimmer von {child}. Es ist klein, aber schön. {child} hat ein Bett, einen Tisch und einen Stuhl. Das Fenster ist groß. {name} sagt: Das Zimmer ist sehr schön!",
+    "ar": "ده أوضة {child}. صغيرة بس حلوة. عنده سرير وترابيزة وكرسي. الشباك كبير."
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "q": "إيه أداة Tisch؟",
+      "options": [
+        "der",
+        "die",
+        "das",
+        "ein"
+      ],
+      "answer": 0,
+      "why": "der Tisch"
+    },
+    {
+      "id": "p2",
+      "type": "mcq",
+      "q": "إيه أداة Lampe؟",
+      "options": [
+        "der",
+        "die",
+        "das",
+        "ein"
+      ],
+      "answer": 1,
+      "why": "die Lampe"
+    },
+    {
+      "id": "p3",
+      "type": "mcq",
+      "q": "إيه أداة Bett؟",
+      "options": [
+        "der",
+        "die",
+        "das",
+        "ein"
+      ],
+      "answer": 2,
+      "why": "das Bett"
+    },
+    {
+      "id": "p4",
+      "type": "mcq",
+      "q": "___ Küche ist schön.",
+      "options": [
+        "Der",
+        "Die",
+        "Das",
+        "Einen"
+      ],
+      "answer": 1,
+      "why": "die Küche"
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "q": "Das ist ___ Tisch. (ein / eine)",
+      "answer": "ein",
+      "why": "der Tisch → ein"
+    },
+    {
+      "id": "p6",
+      "type": "fill",
+      "q": "Das ist ___ Lampe. (ein / eine)",
+      "answer": "eine",
+      "why": "die Lampe → eine"
+    },
+    {
+      "id": "p7",
+      "type": "fill",
+      "q": "Ich habe ___ Stuhl. (ein / eine / einen)",
+      "answer": "einen",
+      "why": "المذكر بعد haben → einen"
+    },
+    {
+      "id": "p8",
+      "type": "fill",
+      "q": "Ich habe ___ Sofa. (ein / eine / einen)",
+      "answer": "ein",
+      "why": "das Sofa → ein"
+    },
+    {
+      "id": "p9",
+      "type": "fill",
+      "q": "Ich habe ___ Küche. (ein / eine / einen)",
+      "answer": "eine",
+      "why": "die Küche → eine"
+    },
+    {
+      "id": "p10",
+      "type": "mcq",
+      "q": "Ich habe ___ Fenster.",
+      "options": [
+        "ein",
+        "eine",
+        "einen",
+        "der"
+      ],
+      "answer": 0,
+      "why": "das Fenster → ein"
+    },
+    {
+      "id": "p11",
+      "type": "match",
+      "q": "وصّلي كل كلمة بمعناها",
+      "pairs": [
+        {
+          "l": "der Tisch",
+          "r": "ترابيزة"
+        },
+        {
+          "l": "das Bett",
+          "r": "سرير"
+        },
+        {
+          "l": "die Tür",
+          "r": "باب"
+        },
+        {
+          "l": "das Fenster",
+          "r": "شباك"
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "type": "order",
+      "q": "رتّبي الجملة: «عندي سرير»",
+      "words": [
+        "Ich",
+        "habe",
+        "ein",
+        "Bett"
+      ],
+      "answer": "Ich habe ein Bett",
+      "why": "الفعل habe في المكان التاني."
+    },
+    {
+      "id": "p13",
+      "type": "mcq",
+      "q": "Wie ist das Fenster?",
+      "options": [
+        "schön",
+        "groß",
+        "neu",
+        "lang"
+      ],
+      "answer": 1,
+      "why": "Das Fenster ist groß.",
+      "passage": "Das ist mein Zimmer. Ich habe einen Tisch, einen Stuhl und ein Bett. Das Fenster ist groß."
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "q": "إيه أداة Tür؟",
+      "options": [
+        "der",
+        "die",
+        "das",
+        "ein"
+      ],
+      "answer": 1,
+      "why": "die Tür"
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "q": "إيه أداة Schrank؟",
+      "options": [
+        "der",
+        "die",
+        "das",
+        "eine"
+      ],
+      "answer": 0,
+      "why": "der Schrank"
+    },
+    {
+      "id": "t3",
+      "type": "mcq",
+      "q": "إيه أداة Zimmer؟",
+      "options": [
+        "der",
+        "die",
+        "das",
+        "eine"
+      ],
+      "answer": 2,
+      "why": "das Zimmer"
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "q": "Das ist ___ Bad. (ein / eine)",
+      "answer": "ein",
+      "why": "das Bad → ein"
+    },
+    {
+      "id": "t5",
+      "type": "fill",
+      "q": "Ich habe ___ Teppich. (ein / eine / einen)",
+      "answer": "einen",
+      "why": "der Teppich → einen"
+    },
+    {
+      "id": "t6",
+      "type": "fill",
+      "q": "Ich habe ___ Lampe. (ein / eine / einen)",
+      "answer": "eine",
+      "why": "die Lampe → eine"
+    },
+    {
+      "id": "t7",
+      "type": "fill",
+      "q": "Das ist ___ Schrank. (ein / eine)",
+      "answer": "ein",
+      "why": "der Schrank → ein"
+    },
+    {
+      "id": "t8",
+      "type": "match",
+      "q": "وصّلي كل كلمة بمعناها",
+      "pairs": [
+        {
+          "l": "die Küche",
+          "r": "مطبخ"
+        },
+        {
+          "l": "das Sofa",
+          "r": "كنبة"
+        },
+        {
+          "l": "der Stuhl",
+          "r": "كرسي"
+        },
+        {
+          "l": "das Zimmer",
+          "r": "أوضة"
+        }
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "order",
+      "q": "رتّبي الجملة: «عندي ترابيزة»",
+      "words": [
+        "Ich",
+        "habe",
+        "einen",
+        "Tisch"
+      ],
+      "answer": "Ich habe einen Tisch",
+      "why": "المذكر بعد haben → einen."
+    },
+    {
+      "id": "t10",
+      "type": "mcq",
+      "q": "Was hat das Zimmer?",
+      "options": [
+        "einen Tisch, einen Stuhl und ein Bett",
+        "nur eine Lampe",
+        "ein Sofa",
+        "nichts"
+      ],
+      "answer": 0,
+      "why": "Ich habe einen Tisch, einen Stuhl und ein Bett.",
+      "passage": "Das ist mein Zimmer. Ich habe einen Tisch, einen Stuhl und ein Bett. Das Fenster ist groß."
+    }
+  ],
+  "writing": {
+    "prompt_ar": "اكتبي 4 جمل عن أوضتك أو شقتك: عندك إيه فيها (استخدمي einen / eine / ein).",
+    "example_de": "Das ist mein Zimmer. Ich habe ein Bett und einen Tisch. Ich habe auch eine Lampe. Das Fenster ist groß.",
+    "checklist_ar": [
+      "der/die/das مع الأداة الصح",
+      "einen مع المذكر بس",
+      "الأسماء بحرف كبير"
+    ]
+  },
+  "paper": {
+    "title_ar": "ورقة: أوضتي",
+    "minutes": 20,
+    "required": false,
+    "sections": [
+      {
+        "type": "copy",
+        "title_ar": "انسخي الكلمات مع أداتها",
+        "words": [
+          "der Tisch",
+          "der Stuhl",
+          "das Bett",
+          "die Lampe",
+          "das Fenster",
+          "die Küche"
+        ]
+      },
+      {
+        "type": "complete",
+        "title_ar": "انسخي وكمّلي",
+        "lines": [
+          "Ich habe einen Tisch.",
+          "Ich habe eine Lampe.",
+          "Ich habe ein ___."
+        ]
+      },
+      {
+        "type": "free",
+        "title_ar": "أوضتي",
+        "prompt_ar": "اكتبي 4 جمل عن أوضتك أو أوضة ابنك: إيه اللي فيها؟",
+        "lines": 5
+      },
+      {
+        "type": "dictation",
+        "title_ar": "إملاء",
+        "words": [
+          "das Sofa",
+          "die Tür",
+          "der Schrank",
+          "das Bad"
+        ]
+      },
+      {
+        "type": "read",
+        "title_ar": "اقري وسجّلي",
+        "sentences": [
+          "Das ist mein Zimmer.",
+          "Ich habe einen Tisch und einen Stuhl.",
+          "Das Fenster ist groß.",
+          "Die Küche ist schön."
+        ]
+      }
+    ],
+    "check_ar": [
+      "الأداة صح",
+      "einen للمذكر بعد haben"
+    ]
+  }
+}

@@ -1,0 +1,343 @@
+[
+  {
+    "id": "w1",
+    "title_ar": "رد على دعوة (رفض + اقتراح)",
+    "register": "informal",
+    "min_words": 80,
+    "time_min": 30,
+    "situation_de": "Ihr Freund Karim hat Sie zu seinem Umzugsfest am Samstag eingeladen. Sie können nicht kommen. Schreiben Sie ihm eine E-Mail.",
+    "situation_ar": "صاحبك كريم دعاك لحفلة انتقاله لشقته يوم السبت، ومش هتقدري تيجي. اكتبي له إيميل.",
+    "points": [
+      {
+        "text_de": "Bedanken Sie sich für die Einladung.",
+        "text_ar": "اشكريه على الدعوة",
+        "kw": [
+          "danke",
+          "dank"
+        ]
+      },
+      {
+        "text_de": "Erklären Sie, warum Sie nicht kommen können.",
+        "text_ar": "اشرحي ليه مش جاية",
+        "kw": [
+          "weil",
+          "leider"
+        ]
+      },
+      {
+        "text_de": "Schlagen Sie einen anderen Termin vor.",
+        "text_ar": "اقترحي ميعاد تاني",
+        "kw": [
+          "wie wäre",
+          "schlage",
+          "vorschlag",
+          "nächste",
+          "sonntag"
+        ]
+      },
+      {
+        "text_de": "Fragen Sie, ob Sie ihm helfen können.",
+        "text_ar": "اسألي لو تقدري تساعديه",
+        "kw": [
+          "helfen",
+          "hilfe",
+          "kann ich"
+        ]
+      }
+    ],
+    "example_de": "Lieber Karim,\nvielen Dank für deine Einladung zum Umzugsfest! Ich freue mich sehr für dich.\nLeider kann ich am Samstag nicht kommen, weil ich arbeiten muss. Das tut mir sehr leid. Ich hatte mich schon so auf dein Fest gefreut, aber mein Chef hat mir leider keinen freien Tag gegeben.\nWie wäre es, wenn wir uns nächste Woche treffen? Dann kannst du mir deine neue Wohnung zeigen.\nAußerdem möchte ich dir gern ein kleines Geschenk für die neue Wohnung mitbringen. Kann ich dir vielleicht beim Auspacken helfen?\nViele Grüße\n{name}",
+    "checklist_ar": [
+      "تحية وختام",
+      "كل النقاط الأربعة",
+      "weil + فعل في آخر الجملة",
+      "du مش Sie",
+      "عدد الكلمات مناسب"
+    ]
+  },
+  {
+    "id": "w2",
+    "title_ar": "حكي عن إجازة",
+    "register": "informal",
+    "min_words": 80,
+    "time_min": 30,
+    "situation_de": "Sie waren im Urlaub. Ihre Freundin Mona möchte wissen, wie es war. Schreiben Sie ihr eine E-Mail.",
+    "situation_ar": "كنتي في إجازة وصاحبتك منى عايزة تعرف كانت عاملة إزاي. اكتبي لها إيميل.",
+    "points": [
+      {
+        "text_de": "Wo waren Sie und mit wem?",
+        "text_ar": "كنتي فين ومع مين؟",
+        "kw": [
+          "war",
+          "waren",
+          "mit"
+        ]
+      },
+      {
+        "text_de": "Was haben Sie gemacht?",
+        "text_ar": "عملتي إيه؟",
+        "kw": [
+          "habe",
+          "bin",
+          "gemacht",
+          "besucht",
+          "gesehen"
+        ]
+      },
+      {
+        "text_de": "Wie war das Wetter oder das Essen?",
+        "text_ar": "الجو أو الأكل كان عامل إزاي؟",
+        "kw": [
+          "wetter",
+          "essen",
+          "sonne",
+          "regen",
+          "lecker"
+        ]
+      },
+      {
+        "text_de": "Laden Sie Mona zu einem Treffen ein.",
+        "text_ar": "اعزمي منى على لقاء",
+        "kw": [
+          "lust",
+          "einladen",
+          "treffen",
+          "besuchen",
+          "komm"
+        ]
+      }
+    ],
+    "example_de": "Liebe Mona,\nich war letzte Woche mit meiner Familie in Alexandria. Es war wunderbar!\nWir haben das Meer besucht und viel Fisch gegessen. Außerdem sind wir jeden Abend am Strand spazieren gegangen.\nDas Wetter war sehr schön, und das Essen war lecker. Mein Sohn hat jeden Tag im Meer gespielt, und ich habe mich endlich einmal richtig erholt. Ich habe auch viele schöne Fotos gemacht.\nHast du Lust, mich nächste Woche zu besuchen? Dann zeige ich dir die Fotos.\nLiebe Grüße\n{name}",
+    "checklist_ar": [
+      "Perfekt صح",
+      "war / hatte بدل Perfekt",
+      "كل النقاط",
+      "تحية وختام"
+    ]
+  },
+  {
+    "id": "w3",
+    "title_ar": "شكوى عن منتج",
+    "register": "formal",
+    "min_words": 80,
+    "time_min": 30,
+    "situation_de": "Sie haben im Internet einen Staubsauger bestellt. Das Gerät ist beschädigt angekommen. Schreiben Sie eine E-Mail an den Online-Shop.",
+    "situation_ar": "طلبتي مكنسة كهربا أونلاين ووصلت متضررة. اكتبي إيميل للمتجر.",
+    "points": [
+      {
+        "text_de": "Nennen Sie das Bestelldatum und das Produkt.",
+        "text_ar": "اذكري تاريخ الطلب والمنتج",
+        "kw": [
+          "bestellt",
+          "bestellung",
+          "staubsauger"
+        ]
+      },
+      {
+        "text_de": "Beschreiben Sie das Problem.",
+        "text_ar": "اوصفي المشكلة",
+        "kw": [
+          "kaputt",
+          "beschädigt",
+          "defekt",
+          "funktioniert"
+        ]
+      },
+      {
+        "text_de": "Sagen Sie, was Sie möchten.",
+        "text_ar": "قولي إيه اللي عايزاه",
+        "kw": [
+          "ersatz",
+          "neues",
+          "geld zurück",
+          "reparatur",
+          "bitte"
+        ]
+      },
+      {
+        "text_de": "Bitten Sie um eine Antwort bis zu einem Datum.",
+        "text_ar": "اطلبي رد لحد تاريخ",
+        "kw": [
+          "bis",
+          "antwort",
+          "antworten",
+          "frist"
+        ]
+      }
+    ],
+    "example_de": "Sehr geehrte Damen und Herren,\nich habe am 5. Mai einen Staubsauger bei Ihnen bestellt. Leider ist das Gerät beschädigt angekommen und funktioniert nicht. Außerdem habe ich schon vor einer Woche eine E-Mail geschrieben, aber ich habe noch keine Antwort bekommen. Das finde ich nicht in Ordnung.\nIch bitte Sie, mir ein neues Gerät zu schicken oder mein Geld zurückzuerstatten.\nIch hoffe, dass wir das Problem schnell lösen können. Könnten Sie mir bitte bis zum 15. Mai antworten?\nMit freundlichen Grüßen\n{name}",
+    "checklist_ar": [
+      "Sehr geehrte Damen und Herren",
+      "Sie / Ihnen بحرف كبير",
+      "Könnten Sie ... bitte ...",
+      "Mit freundlichen Grüßen"
+    ]
+  },
+  {
+    "id": "w4",
+    "title_ar": "طلب معلومات (جيم أو كورس)",
+    "register": "formal",
+    "min_words": 80,
+    "time_min": 30,
+    "situation_de": "Sie möchten einen Sportkurs besuchen. Schreiben Sie an das Sportzentrum und fragen Sie nach Informationen.",
+    "situation_ar": "عايزة تسجّلي في كورس رياضة. اكتبي لمركز الرياضة واسألي.",
+    "points": [
+      {
+        "text_de": "Nennen Sie den Grund Ihrer E-Mail.",
+        "text_ar": "اذكري سبب الرسالة",
+        "kw": [
+          "schreibe",
+          "interessiere",
+          "möchte"
+        ]
+      },
+      {
+        "text_de": "Fragen Sie nach den Kosten.",
+        "text_ar": "اسألي عن التكلفة",
+        "kw": [
+          "kosten",
+          "kostet",
+          "preis"
+        ]
+      },
+      {
+        "text_de": "Fragen Sie nach den Kurszeiten.",
+        "text_ar": "اسألي عن المواعيد",
+        "kw": [
+          "zeit",
+          "wann",
+          "uhr",
+          "abend"
+        ]
+      },
+      {
+        "text_de": "Fragen Sie, was Sie mitbringen müssen.",
+        "text_ar": "اسألي إيه اللي تجيبيه",
+        "kw": [
+          "mitbringen",
+          "brauche",
+          "unterlagen"
+        ]
+      }
+    ],
+    "example_de": "Sehr geehrte Damen und Herren,\nich schreibe Ihnen, weil ich mich für Ihren Yogakurs interessiere. Könnten Sie mir bitte mitteilen, wie viel der Kurs kostet und wann er stattfindet? Ich kann nur abends kommen. Ich arbeite tagsüber, deshalb ist es wichtig für mich, dass der Kurs spät beginnt. Außerdem möchte ich wissen, ob es einen Probetermin gibt.\nAußerdem würde ich gern wissen, was ich mitbringen muss.\nIch freue mich, wenn Sie mir bald antworten können. Vielen Dank im Voraus.\nMit freundlichen Grüßen\n{name}",
+    "checklist_ar": [
+      "شكل رسمي",
+      "4 نقاط",
+      "Konjunktiv II",
+      "اسمك في الآخر"
+    ]
+  },
+  {
+    "id": "w5",
+    "title_ar": "إلغاء موعد",
+    "register": "formal",
+    "min_words": 70,
+    "time_min": 30,
+    "situation_de": "Sie haben einen Termin beim Amt und können nicht kommen. Schreiben Sie eine E-Mail.",
+    "situation_ar": "عندك موعد في الجهة الرسمية ومش هتقدري تروحي. اكتبي إيميل.",
+    "points": [
+      {
+        "text_de": "Nennen Sie Ihren Termin (Datum, Uhrzeit).",
+        "text_ar": "اذكري موعدك",
+        "kw": [
+          "termin",
+          "uhr",
+          "am"
+        ]
+      },
+      {
+        "text_de": "Erklären Sie, warum Sie nicht kommen können.",
+        "text_ar": "اشرحي ليه مش هتقدري",
+        "kw": [
+          "weil",
+          "leider",
+          "krank",
+          "arbeit"
+        ]
+      },
+      {
+        "text_de": "Schlagen Sie einen neuen Termin vor.",
+        "text_ar": "اقترحي موعد جديد",
+        "kw": [
+          "neuen",
+          "neuer",
+          "vorschlag",
+          "könnten wir",
+          "verschieben"
+        ]
+      },
+      {
+        "text_de": "Bitten Sie um eine Bestätigung.",
+        "text_ar": "اطلبي تأكيد",
+        "kw": [
+          "bestätig",
+          "antwort",
+          "mitteilen"
+        ]
+      }
+    ],
+    "example_de": "Sehr geehrte Frau Weber,\nich habe am Dienstag, den 12. Mai, um 10 Uhr einen Termin bei Ihnen. Leider kann ich nicht kommen, weil ich krank bin. Ich entschuldige mich für die Unannehmlichkeiten. Ich hatte den Termin schon vor zwei Wochen vereinbart, aber ich bin seit gestern leider erkältet und habe Fieber.\nKönnten wir den Termin verschieben? Ich könnte nächste Woche am Donnerstag kommen.\nBitte bestätigen Sie mir den neuen Termin.\nMit freundlichen Grüßen\n{name}",
+    "checklist_ar": [
+      "Sehr geehrte Frau ...",
+      "weil + فعل في الآخر",
+      "Könnten wir ...?",
+      "Mit freundlichen Grüßen"
+    ]
+  },
+  {
+    "id": "w6",
+    "title_ar": "اقتراح خروجة مع الأصحاب",
+    "register": "informal",
+    "min_words": 80,
+    "time_min": 30,
+    "situation_de": "Sie möchten mit Freunden am Wochenende etwas unternehmen. Schreiben Sie Ihrer Freundin Lina einen Vorschlag.",
+    "situation_ar": "عايزة تعملي حاجة مع أصحابك في الويكند. اكتبي اقتراح لصاحبتك لينا.",
+    "points": [
+      {
+        "text_de": "Machen Sie einen Vorschlag (was, wo, wann).",
+        "text_ar": "اقترحي (إيه، فين، إمتى)",
+        "kw": [
+          "wie wäre",
+          "schlage",
+          "vorschlag",
+          "lust"
+        ]
+      },
+      {
+        "text_de": "Begründen Sie Ihren Vorschlag.",
+        "text_ar": "برّري الاقتراح",
+        "kw": [
+          "weil",
+          "denn",
+          "deshalb"
+        ]
+      },
+      {
+        "text_de": "Fragen Sie nach Linas Meinung.",
+        "text_ar": "اسألي عن رأيها",
+        "kw": [
+          "meinung",
+          "halt",
+          "davon",
+          "denkst",
+          "passt"
+        ]
+      },
+      {
+        "text_de": "Sagen Sie, was Lina mitbringen soll.",
+        "text_ar": "قولي إيه اللي تجيبه",
+        "kw": [
+          "mitbringen",
+          "bring"
+        ]
+      }
+    ],
+    "example_de": "Liebe Lina,\nwie wäre es, wenn wir am Samstag zusammen an den See fahren? Ich schlage das vor, weil das Wetter so schön werden soll.\nWas hältst du davon? Wir könnten uns um zehn Uhr am Bahnhof treffen.\nBring bitte etwas zu trinken und eine Decke mit. Ich bringe das Essen mit. Wir können auch grillen. Ich war schon lange nicht mehr dort, und ich glaube, dass es uns beiden guttun würde. Außerdem können die Kinder im Wasser spielen.\nViele Grüße\n{name}",
+    "checklist_ar": [
+      "اقتراح بـ Wie wäre es, wenn",
+      "سبب بـ weil",
+      "سؤال عن الرأي",
+      "تحية وختام"
+    ]
+  }
+]

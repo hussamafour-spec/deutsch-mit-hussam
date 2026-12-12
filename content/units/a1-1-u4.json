@@ -1,0 +1,520 @@
+{
+  "id": "a1-1-u4",
+  "level": "A1.1",
+  "title_de": "Woher kommst du?",
+  "title_ar": "منين إنتي؟",
+  "minutes": 25,
+  "goal_ar": "تسألي وتجاوبي: إنتي منين، ساكنة فين، وبتتكلمي إيه، بجمل صح.",
+  "vocab": [
+    {
+      "de": "das Land",
+      "ar": "البلد",
+      "ex_de": "Syrien ist ein Land.",
+      "ex_ar": "سوريا بلد."
+    },
+    {
+      "de": "die Stadt",
+      "ar": "المدينة",
+      "ex_de": "Berlin ist eine Stadt.",
+      "ex_ar": "برلين مدينة."
+    },
+    {
+      "de": "die Sprache",
+      "ar": "اللغة",
+      "ex_de": "Arabisch ist eine Sprache.",
+      "ex_ar": "العربي لغة."
+    },
+    {
+      "de": "Arabisch",
+      "ar": "العربي",
+      "ex_de": "Karim spricht Arabisch.",
+      "ex_ar": "كريم بيتكلم عربي."
+    },
+    {
+      "de": "Englisch",
+      "ar": "الإنجليزي",
+      "ex_de": "Ich spreche ein bisschen Englisch.",
+      "ex_ar": "باتكلم إنجليزي شوية."
+    },
+    {
+      "de": "woher",
+      "ar": "منين",
+      "ex_de": "Woher kommst du?",
+      "ex_ar": "إنتي منين؟"
+    },
+    {
+      "de": "wo",
+      "ar": "فين",
+      "ex_de": "Wo wohnst du?",
+      "ex_ar": "إنتي ساكنة فين؟"
+    },
+    {
+      "de": "kommen",
+      "ar": "يجي (من)",
+      "ex_de": "Ich komme aus Syrien.",
+      "ex_ar": "أنا من سوريا."
+    },
+    {
+      "de": "sprechen",
+      "ar": "يتكلم",
+      "ex_de": "Du sprichst gut Deutsch.",
+      "ex_ar": "إنتي بتتكلمي ألماني كويس."
+    },
+    {
+      "de": "aus",
+      "ar": "من",
+      "ex_de": "Karim kommt aus Ägypten.",
+      "ex_ar": "كريم من مصر."
+    },
+    {
+      "de": "in",
+      "ar": "في",
+      "ex_de": "Wir wohnen in Berlin.",
+      "ex_ar": "إحنا ساكنين في برلين."
+    },
+    {
+      "de": "ein bisschen",
+      "ar": "شوية",
+      "ex_de": "Ich spreche ein bisschen Deutsch.",
+      "ex_ar": "باتكلم ألماني شوية."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "rule",
+      "title_ar": "إنتي منين؟ وساكنة فين؟",
+      "body_ar": "السؤال بيبدأ بكلمة السؤال (woher / wo) والفعل في المكان التاني. بنقول aus مع البلد اللي جاي منها، وin مع المكان اللي ساكن فيه.",
+      "table": [
+        [
+          "Woher kommst du?",
+          "إنتي منين؟"
+        ],
+        [
+          "Ich komme aus Syrien.",
+          "أنا من سوريا."
+        ],
+        [
+          "Wo wohnst du?",
+          "إنتي ساكنة فين؟"
+        ],
+        [
+          "Ich wohne in Berlin.",
+          "أنا ساكنة في برلين."
+        ],
+        [
+          "Und du?",
+          "وإنتي؟"
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "الفعل sprechen",
+      "body_ar": "الفعل sprechen بيغيّر حرفه مع du و er/sie: الـ e بتبقى i.",
+      "table": [
+        [
+          "ich spreche",
+          "باتكلم"
+        ],
+        [
+          "du sprichst",
+          "بتتكلمي (i)"
+        ],
+        [
+          "er / sie spricht",
+          "بيتكلم / بتتكلم (i)"
+        ],
+        [
+          "wir sprechen",
+          "بنتكلم"
+        ],
+        [
+          "ihr sprecht",
+          "بتتكلموا"
+        ],
+        [
+          "sie / Sie sprechen",
+          "بيتكلموا / حضرتك"
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "سؤال إجابته أيوه أو لأ",
+      "body_ar": "في السؤال ده الفعل بييجي في أول الجملة، من غير كلمة سؤال.",
+      "table": [
+        [
+          "Kommst du aus Syrien?",
+          "إنتي من سوريا؟"
+        ],
+        [
+          "Ja, ich komme aus Syrien.",
+          "أيوه، أنا من سوريا."
+        ],
+        [
+          "Nein, ich komme aus Ägypten.",
+          "لأ، أنا من مصر."
+        ],
+        [
+          "Sprichst du Englisch?",
+          "بتتكلمي إنجليزي؟"
+        ]
+      ]
+    },
+    {
+      "kind": "tip",
+      "title_ar": "البلاد من غير أداة",
+      "body_ar": "مع أسماء الدول والمدن بنقول من غير der/die: aus Syrien، in Deutschland، in Berlin."
+    }
+  ],
+  "reading": {
+    "de": "Das ist {name}. {He_She} kommt aus {origin}. {He_She} wohnt jetzt in Deutschland. {He_She} spricht Arabisch und ein bisschen Deutsch.",
+    "ar": "دي {name}. جاية من {origin}. ساكنة دلوقتي في ألمانيا. بتتكلم عربي وألماني شوية."
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "q": "إيه معنى Woher kommst du؟",
+      "options": [
+        "إنتي ساكنة فين؟",
+        "إنتي منين؟",
+        "بتتكلمي إيه؟",
+        "اسمك إيه؟"
+      ],
+      "answer": 1,
+      "why": "Woher = منين."
+    },
+    {
+      "id": "p2",
+      "type": "fill",
+      "q": "Ich ___ aus Syrien. (kommen)",
+      "answer": "komme",
+      "why": "ich → komme"
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "q": "Du ___ Deutsch. (sprechen)",
+      "answer": "sprichst",
+      "why": "du → sprichst (e ← i)"
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "q": "Karim ___ aus Ägypten. (kommen)",
+      "answer": "kommt",
+      "why": "er → kommt"
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "q": "Wir ___ in Berlin. (wohnen)",
+      "answer": "wohnen",
+      "why": "wir → wohnen"
+    },
+    {
+      "id": "p6",
+      "type": "mcq",
+      "q": "Er ___ gut Englisch.",
+      "options": [
+        "sprechen",
+        "sprichst",
+        "spricht",
+        "spreche"
+      ],
+      "answer": 2,
+      "why": "er → spricht"
+    },
+    {
+      "id": "p7",
+      "type": "mcq",
+      "q": "Ich wohne ___ Berlin.",
+      "options": [
+        "aus",
+        "in",
+        "bei",
+        "von"
+      ],
+      "answer": 1,
+      "why": "المكان اللي ساكنة فيه: in."
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "q": "Ich komme ___ Syrien.",
+      "options": [
+        "aus",
+        "in",
+        "nach",
+        "zu"
+      ],
+      "answer": 0,
+      "why": "البلد اللي جاية منها: aus."
+    },
+    {
+      "id": "p9",
+      "type": "order",
+      "q": "رتّبي السؤال: «إنتي منين؟»",
+      "words": [
+        "Woher",
+        "kommst",
+        "du"
+      ],
+      "answer": "Woher kommst du",
+      "why": "الفعل kommst في المكان التاني."
+    },
+    {
+      "id": "p10",
+      "type": "order",
+      "q": "رتّبي الجملة: «أنا ساكنة في برلين»",
+      "words": [
+        "Ich",
+        "wohne",
+        "in",
+        "Berlin"
+      ],
+      "answer": "Ich wohne in Berlin",
+      "why": "الفعل wohne في المكان التاني.",
+      "alt": [
+        "In Berlin wohne ich"
+      ]
+    },
+    {
+      "id": "p11",
+      "type": "order",
+      "q": "رتّبي السؤال: «بتتكلمي عربي؟»",
+      "words": [
+        "Sprichst",
+        "du",
+        "Arabisch"
+      ],
+      "answer": "Sprichst du Arabisch",
+      "why": "سؤال أيوه/لأ: الفعل في الأول."
+    },
+    {
+      "id": "p12",
+      "type": "match",
+      "q": "وصّلي كل كلمة بمعناها",
+      "pairs": [
+        {
+          "l": "das Land",
+          "r": "بلد"
+        },
+        {
+          "l": "die Stadt",
+          "r": "مدينة"
+        },
+        {
+          "l": "die Sprache",
+          "r": "لغة"
+        },
+        {
+          "l": "woher",
+          "r": "منين"
+        }
+      ]
+    },
+    {
+      "id": "p13",
+      "type": "mcq",
+      "q": "Wo wohnt Karim?",
+      "options": [
+        "in Syrien",
+        "in Berlin",
+        "in Ägypten",
+        "in Hamburg"
+      ],
+      "answer": 1,
+      "why": "Er wohnt in Berlin.",
+      "passage": "Karim kommt aus Syrien. Er wohnt in Berlin. Er spricht Arabisch und ein bisschen Deutsch."
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "fill",
+      "q": "Du ___ aus Syrien. (kommen)",
+      "answer": "kommst",
+      "why": "du → kommst"
+    },
+    {
+      "id": "t2",
+      "type": "fill",
+      "q": "Ich ___ Arabisch. (sprechen)",
+      "answer": "spreche",
+      "why": "ich → spreche"
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "q": "Sie ___ gut Deutsch. (sprechen: هي بتتكلم)",
+      "answer": "spricht",
+      "why": "sie → spricht"
+    },
+    {
+      "id": "t4",
+      "type": "mcq",
+      "q": "Wo wohnst du? Ich wohne ___ Berlin.",
+      "options": [
+        "aus",
+        "in",
+        "von",
+        "bei"
+      ],
+      "answer": 1,
+      "why": "in + مدينة"
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "q": "Woher kommt Karim? Er kommt ___ Syrien.",
+      "options": [
+        "aus",
+        "in",
+        "von",
+        "zu"
+      ],
+      "answer": 0,
+      "why": "aus + بلد"
+    },
+    {
+      "id": "t6",
+      "type": "order",
+      "q": "رتّبي السؤال: «بتتكلمي إنجليزي؟»",
+      "words": [
+        "Sprichst",
+        "du",
+        "Englisch"
+      ],
+      "answer": "Sprichst du Englisch",
+      "why": "الفعل في الأول."
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "q": "رتّبي الجملة: «أنا ساكنة في ألمانيا»",
+      "words": [
+        "Ich",
+        "wohne",
+        "in",
+        "Deutschland"
+      ],
+      "answer": "Ich wohne in Deutschland",
+      "why": "الفعل في المكان التاني.",
+      "alt": [
+        "In Deutschland wohne ich"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "match",
+      "q": "وصّلي كل كلمة بمعناها",
+      "pairs": [
+        {
+          "l": "wo",
+          "r": "فين"
+        },
+        {
+          "l": "woher",
+          "r": "منين"
+        },
+        {
+          "l": "die Sprache",
+          "r": "لغة"
+        },
+        {
+          "l": "die Stadt",
+          "r": "مدينة"
+        }
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "mcq",
+      "q": "Was spricht Karim?",
+      "options": [
+        "nur Deutsch",
+        "Arabisch und ein bisschen Deutsch",
+        "Englisch",
+        "nichts"
+      ],
+      "answer": 1,
+      "why": "Er spricht Arabisch und ein bisschen Deutsch.",
+      "passage": "Karim kommt aus Syrien. Er wohnt in Berlin. Er spricht Arabisch und ein bisschen Deutsch."
+    },
+    {
+      "id": "t10",
+      "type": "fill",
+      "q": "Kommst du aus Ägypten? Ja, ich ___ aus Ägypten.",
+      "answer": "komme",
+      "why": "ich → komme"
+    }
+  ],
+  "writing": {
+    "prompt_ar": "اكتبي 4 جمل: إنتي منين، ساكنة فين، وبتتكلمي إيه.",
+    "example_de": "Ich komme aus {origin}. Ich wohne in Deutschland. Ich spreche Arabisch. Ich lerne Deutsch.",
+    "checklist_ar": [
+      "aus مع البلد وin مع المكان",
+      "الفعل في المكان التاني",
+      "أسماء البلاد بحرف كبير"
+    ]
+  },
+  "paper": {
+    "title_ar": "ورقة: منين إنتي؟",
+    "minutes": 20,
+    "required": false,
+    "sections": [
+      {
+        "type": "copy",
+        "title_ar": "انسخي الكلمات",
+        "words": [
+          "die Sprache",
+          "das Land",
+          "woher",
+          "aus",
+          "kommen",
+          "sprechen"
+        ]
+      },
+      {
+        "type": "complete",
+        "title_ar": "كمّلي عن نفسك",
+        "lines": [
+          "Ich komme aus {origin}.",
+          "Ich wohne in ___.",
+          "Ich spreche Arabisch und ___."
+        ]
+      },
+      {
+        "type": "free",
+        "title_ar": "اكتبي عن حد تعرفيه",
+        "prompt_ar": "اكتبي 4 جمل عن حد تعرفيه: بيجي منين، وساكن فين، وبيتكلم إيه.",
+        "lines": 5
+      },
+      {
+        "type": "dictation",
+        "title_ar": "إملاء",
+        "words": [
+          "die Stadt",
+          "Englisch",
+          "wo"
+        ]
+      },
+      {
+        "type": "read",
+        "title_ar": "اقري وسجّلي",
+        "sentences": [
+          "Woher kommst du?",
+          "Ich komme aus Syrien.",
+          "Wir wohnen in Berlin.",
+          "Sprichst du Arabisch?"
+        ]
+      }
+    ],
+    "check_ar": [
+      "الفعل في المكان التاني",
+      "أسماء البلاد بحرف كبير"
+    ]
+  }
+}

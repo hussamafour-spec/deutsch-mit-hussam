@@ -1,0 +1,524 @@
+{
+  "id": "a1-1-u6",
+  "level": "A1.1",
+  "title_de": "Ich bin, ich habe",
+  "title_ar": "أنا + عندي",
+  "minutes": 25,
+  "goal_ar": "تستخدمي الفعلين الأهم sein وhaben صح، وتقولي إنتي حاسّة بإيه وعندك إيه.",
+  "vocab": [
+    {
+      "de": "sein",
+      "ar": "يكون",
+      "ex_de": "Ich bin zu Hause.",
+      "ex_ar": "أنا في البيت."
+    },
+    {
+      "de": "haben",
+      "ar": "عنده",
+      "ex_de": "Ich habe ein Auto.",
+      "ex_ar": "عندي عربية."
+    },
+    {
+      "de": "müde",
+      "ar": "تعبان",
+      "ex_de": "Ich bin müde.",
+      "ex_ar": "أنا تعبانة."
+    },
+    {
+      "de": "glücklich",
+      "ar": "سعيد",
+      "ex_de": "Karim ist glücklich.",
+      "ex_ar": "كريم سعيد."
+    },
+    {
+      "de": "hungrig",
+      "ar": "جعان",
+      "ex_de": "Wir sind hungrig.",
+      "ex_ar": "إحنا جعانين."
+    },
+    {
+      "de": "durstig",
+      "ar": "عطشان",
+      "ex_de": "Bist du durstig?",
+      "ex_ar": "إنتي عطشانة؟"
+    },
+    {
+      "de": "verheiratet",
+      "ar": "متجوز",
+      "ex_de": "Herr Ali ist verheiratet.",
+      "ex_ar": "الأستاذ علي متجوز."
+    },
+    {
+      "de": "das Auto",
+      "ar": "العربية",
+      "ex_de": "Das Auto ist neu.",
+      "ex_ar": "العربية جديدة."
+    },
+    {
+      "de": "die Wohnung",
+      "ar": "الشقة",
+      "ex_de": "Die Wohnung ist schön.",
+      "ex_ar": "الشقة حلوة."
+    },
+    {
+      "de": "der Hunger",
+      "ar": "الجوع",
+      "ex_de": "Ich habe Hunger.",
+      "ex_ar": "أنا جعانة."
+    },
+    {
+      "de": "der Durst",
+      "ar": "العطش",
+      "ex_de": "Hast du Durst?",
+      "ex_ar": "إنتي عطشانة؟"
+    },
+    {
+      "de": "die Zeit",
+      "ar": "الوقت",
+      "ex_de": "Ich habe heute Zeit.",
+      "ex_ar": "عندي وقت النهارده."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "rule",
+      "title_ar": "الفعل sein",
+      "body_ar": "الفعل sein مش بيتصرف زي الأفعال العادية، لازم تحفظيه زي ما هو:",
+      "table": [
+        [
+          "ich bin",
+          "أنا"
+        ],
+        [
+          "du bist",
+          "إنتي"
+        ],
+        [
+          "er / sie ist",
+          "هو / هي"
+        ],
+        [
+          "wir sind",
+          "إحنا"
+        ],
+        [
+          "ihr seid",
+          "إنتو"
+        ],
+        [
+          "sie / Sie sind",
+          "هم / حضرتك"
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "الفعل haben",
+      "body_ar": "وكمان haben بيغيّر شكله مع du و er/sie:",
+      "table": [
+        [
+          "ich habe",
+          "عندي"
+        ],
+        [
+          "du hast",
+          "عندك"
+        ],
+        [
+          "er / sie hat",
+          "عنده / عندها"
+        ],
+        [
+          "wir haben",
+          "عندنا"
+        ],
+        [
+          "ihr habt",
+          "عندكم"
+        ],
+        [
+          "sie / Sie haben",
+          "عندهم / حضرتك"
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "جعانة وعطشانة",
+      "body_ar": "بالألماني بنقول «عندي جوع» مش «أنا جعانة». وللتعب بنقول «أنا تعبانة»:",
+      "table": [
+        [
+          "Ich habe Hunger.",
+          "أنا جعانة."
+        ],
+        [
+          "Ich habe Durst.",
+          "أنا عطشانة."
+        ],
+        [
+          "Ich habe Zeit.",
+          "عندي وقت."
+        ],
+        [
+          "Ich bin müde.",
+          "أنا تعبانة."
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "مفيش: kein / keine",
+      "body_ar": "للنفي مع haben بنستخدم kein: kein للمحايد (das)، keine للمؤنث (die)، keinen للمذكر (der).",
+      "table": [
+        [
+          "Ich habe kein Auto.",
+          "ما عنديش عربية. (das Auto)"
+        ],
+        [
+          "Ich habe keine Zeit.",
+          "ما عنديش وقت. (die Zeit)"
+        ],
+        [
+          "Ich habe keinen Hunger.",
+          "أنا مش جعانة. (der Hunger)"
+        ]
+      ]
+    }
+  ],
+  "reading": {
+    "de": "Das ist {name}. Heute ist {he_she} müde, aber glücklich. {He_She} hat keine Zeit, aber {he_she} hat Hunger. {child} ist auch hungrig.",
+    "ar": "دي {name}. النهارده تعبانة بس سعيدة. معندهاش وقت، بس جعانة. و{child} كمان جعان."
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "fill",
+      "q": "Ich ___ müde. (sein)",
+      "answer": "bin",
+      "why": "ich → bin"
+    },
+    {
+      "id": "p2",
+      "type": "fill",
+      "q": "Du ___ glücklich. (sein)",
+      "answer": "bist",
+      "why": "du → bist"
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "q": "Herr Ali ___ verheiratet. (sein)",
+      "answer": "ist",
+      "why": "er → ist"
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "q": "Wir ___ müde. (sein)",
+      "answer": "sind",
+      "why": "wir → sind"
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "q": "Ich ___ Hunger. (haben)",
+      "answer": "habe",
+      "why": "ich → habe"
+    },
+    {
+      "id": "p6",
+      "type": "fill",
+      "q": "Du ___ ein Auto. (haben)",
+      "answer": "hast",
+      "why": "du → hast"
+    },
+    {
+      "id": "p7",
+      "type": "fill",
+      "q": "Karim ___ Durst. (haben)",
+      "answer": "hat",
+      "why": "er → hat"
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "q": "Ihr ___ Zeit.",
+      "options": [
+        "haben",
+        "hast",
+        "habt",
+        "hat"
+      ],
+      "answer": 2,
+      "why": "ihr → habt"
+    },
+    {
+      "id": "p9",
+      "type": "mcq",
+      "q": "Sie (هم) ___ glücklich.",
+      "options": [
+        "ist",
+        "sind",
+        "bist",
+        "seid"
+      ],
+      "answer": 1,
+      "why": "sie (هم) → sind"
+    },
+    {
+      "id": "p10",
+      "type": "mcq",
+      "q": "إزاي نقول «أنا جعانة»؟",
+      "options": [
+        "Ich bin Hunger.",
+        "Ich habe Hunger.",
+        "Ich habe hungrig.",
+        "Ich bin Hunger haben."
+      ],
+      "answer": 1,
+      "why": "بنقول «عندي جوع»: Ich habe Hunger."
+    },
+    {
+      "id": "p11",
+      "type": "order",
+      "q": "رتّبي الجملة: «أنا تعبانة»",
+      "words": [
+        "Ich",
+        "bin",
+        "müde"
+      ],
+      "answer": "Ich bin müde",
+      "why": "الفعل bin في المكان التاني."
+    },
+    {
+      "id": "p12",
+      "type": "order",
+      "q": "رتّبي الجملة: «النهارده عندي وقت»",
+      "words": [
+        "Heute",
+        "habe",
+        "ich",
+        "Zeit"
+      ],
+      "answer": "Heute habe ich Zeit",
+      "why": "الفعل habe في المكان التاني.",
+      "alt": [
+        "Ich habe heute Zeit"
+      ]
+    },
+    {
+      "id": "p13",
+      "type": "match",
+      "q": "وصّلي كل كلمة بمعناها",
+      "pairs": [
+        {
+          "l": "müde",
+          "r": "تعبان"
+        },
+        {
+          "l": "glücklich",
+          "r": "سعيد"
+        },
+        {
+          "l": "hungrig",
+          "r": "جعان"
+        },
+        {
+          "l": "durstig",
+          "r": "عطشان"
+        }
+      ]
+    },
+    {
+      "id": "p14",
+      "type": "mcq",
+      "q": "Hat {name} Zeit?",
+      "options": [
+        "Ja, sehr viel Zeit.",
+        "Nein, keine Zeit.",
+        "Nur am Abend.",
+        "Ja, heute."
+      ],
+      "answer": 1,
+      "why": "{He_She} hat keine Zeit.",
+      "passage": "Das ist {name}. {He_She} ist müde, aber glücklich. {He_She} hat keine Zeit, aber {he_she} hat Hunger."
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "fill",
+      "q": "Ich ___ glücklich. (sein)",
+      "answer": "bin",
+      "why": "ich → bin"
+    },
+    {
+      "id": "t2",
+      "type": "fill",
+      "q": "Er ___ müde. (sein)",
+      "answer": "ist",
+      "why": "er → ist"
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "q": "Wir ___ hungrig. (sein)",
+      "answer": "sind",
+      "why": "wir → sind"
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "q": "Du ___ Durst. (haben)",
+      "answer": "hast",
+      "why": "du → hast"
+    },
+    {
+      "id": "t5",
+      "type": "fill",
+      "q": "Sie ___ ein Auto. (haben: هي)",
+      "answer": "hat",
+      "why": "sie → hat"
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "q": "Ich habe ___ Auto. (ما عنديش)",
+      "options": [
+        "kein",
+        "keine",
+        "keinen",
+        "nicht"
+      ],
+      "answer": 0,
+      "why": "das Auto → kein"
+    },
+    {
+      "id": "t7",
+      "type": "mcq",
+      "q": "Ich habe ___ Zeit. (ما عنديش وقت)",
+      "options": [
+        "kein",
+        "keine",
+        "keinen",
+        "nicht"
+      ],
+      "answer": 1,
+      "why": "die Zeit → keine"
+    },
+    {
+      "id": "t8",
+      "type": "order",
+      "q": "رتّبي السؤال: «إنتي جعانة؟»",
+      "words": [
+        "Hast",
+        "du",
+        "Hunger"
+      ],
+      "answer": "Hast du Hunger",
+      "why": "سؤال أيوه/لأ: الفعل في الأول."
+    },
+    {
+      "id": "t9",
+      "type": "match",
+      "q": "وصّلي كل شخص بالفعل",
+      "pairs": [
+        {
+          "l": "ich",
+          "r": "bin"
+        },
+        {
+          "l": "du",
+          "r": "bist"
+        },
+        {
+          "l": "er",
+          "r": "ist"
+        },
+        {
+          "l": "wir",
+          "r": "sind"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "mcq",
+      "q": "Wie ist {name} heute?",
+      "options": [
+        "hungrig und durstig",
+        "müde, aber glücklich",
+        "verheiratet",
+        "nicht glücklich"
+      ],
+      "answer": 1,
+      "why": "Heute ist {he_she} müde, aber glücklich.",
+      "passage": "Das ist {name}. {He_She} ist müde, aber glücklich. {He_She} hat keine Zeit, aber {he_she} hat Hunger."
+    }
+  ],
+  "writing": {
+    "prompt_ar": "اكتبي 4 جمل: إنتي حاسّة بإيه النهارده (müde / glücklich…)، وعندك إيه أو ما عندكيش إيه (Auto / Zeit).",
+    "example_de": "Heute bin ich müde, aber glücklich. Ich habe Hunger. Ich habe kein Auto. Ich habe keine Zeit.",
+    "checklist_ar": [
+      "bin / bist / ist صح مع الشخص",
+      "kein / keine / keinen حسب الاسم",
+      "الفعل في المكان التاني"
+    ]
+  },
+  "paper": {
+    "title_ar": "ورقة: أنا + عندي",
+    "minutes": 20,
+    "required": false,
+    "sections": [
+      {
+        "type": "copy",
+        "title_ar": "انسخي الكلمات",
+        "words": [
+          "müde",
+          "glücklich",
+          "hungrig",
+          "durstig",
+          "verheiratet"
+        ]
+      },
+      {
+        "type": "complete",
+        "title_ar": "انسخي وكمّلي",
+        "lines": [
+          "Ich bin müde.",
+          "Ich habe Hunger.",
+          "Heute bin ich ___."
+        ]
+      },
+      {
+        "type": "free",
+        "title_ar": "اكتبي من عندك",
+        "prompt_ar": "اكتبي 5 جمل: 3 جمل بـ ich bin و2 بـ ich habe.",
+        "lines": 6
+      },
+      {
+        "type": "dictation",
+        "title_ar": "إملاء",
+        "words": [
+          "der Durst",
+          "die Wohnung",
+          "das Auto"
+        ]
+      },
+      {
+        "type": "read",
+        "title_ar": "اقري وسجّلي",
+        "sentences": [
+          "Ich bin müde, aber glücklich.",
+          "Du hast Zeit.",
+          "Wir sind zu Hause.",
+          "Er hat keine Zeit."
+        ]
+      }
+    ],
+    "check_ar": [
+      "bin/bist/ist صح",
+      "كل جملة بتنتهي بنقطة"
+    ]
+  }
+}

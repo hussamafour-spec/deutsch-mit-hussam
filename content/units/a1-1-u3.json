@@ -1,0 +1,476 @@
+{
+  "id": "a1-1-u3",
+  "level": "A1.1",
+  "title_de": "Mein Tag",
+  "title_ar": "يومي",
+  "minutes": 30,
+  "goal_ar": "تصرّفي الأفعال العادية مع كل شخص، وتحكي عن يومك بجمل صح.",
+  "vocab": [
+    {
+      "de": "lernen",
+      "ar": "يتعلم / يذاكر",
+      "ex_de": "Ich lerne Deutsch.",
+      "ex_ar": "أنا باتعلم ألماني."
+    },
+    {
+      "de": "arbeiten",
+      "ar": "يشتغل",
+      "ex_de": "Ich arbeite morgens.",
+      "ex_ar": "أنا باشتغل الصبح."
+    },
+    {
+      "de": "kochen",
+      "ar": "يطبخ",
+      "ex_de": "Abends koche ich.",
+      "ex_ar": "بالليل باطبخ."
+    },
+    {
+      "de": "essen",
+      "ar": "ياكل",
+      "ex_de": "Wir essen zusammen.",
+      "ex_ar": "إحنا بنآكل مع بعض."
+    },
+    {
+      "de": "trinken",
+      "ar": "يشرب",
+      "ex_de": "Karim trinkt Wasser.",
+      "ex_ar": "كريم بيشرب ميّه."
+    },
+    {
+      "de": "schlafen",
+      "ar": "ينام",
+      "ex_de": "Ich schlafe gut.",
+      "ex_ar": "أنا بانام كويس."
+    },
+    {
+      "de": "wohnen",
+      "ar": "يسكن",
+      "ex_de": "Wir wohnen in Deutschland.",
+      "ex_ar": "إحنا ساكنين في ألمانيا."
+    },
+    {
+      "de": "machen",
+      "ar": "يعمل",
+      "ex_de": "Was machst du?",
+      "ex_ar": "بتعملي إيه؟"
+    },
+    {
+      "de": "heute",
+      "ar": "النهارده",
+      "ex_de": "Heute lerne ich Deutsch.",
+      "ex_ar": "النهارده باتعلم ألماني."
+    },
+    {
+      "de": "jetzt",
+      "ar": "دلوقتي",
+      "ex_de": "Jetzt koche ich.",
+      "ex_ar": "دلوقتي باطبخ."
+    },
+    {
+      "de": "morgens",
+      "ar": "الصبح",
+      "ex_de": "Morgens arbeite ich.",
+      "ex_ar": "الصبح باشتغل."
+    },
+    {
+      "de": "abends",
+      "ar": "بالليل / المسا",
+      "ex_de": "Abends lerne ich.",
+      "ex_ar": "بالليل باذاكر."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "rule",
+      "title_ar": "تصريف الفعل: بنشيل en ونحط نهاية",
+      "body_ar": "الفعل في القاموس بيتقال ليه Infinitiv وبينتهي بـ en، زي lernen. عشان نستخدمه: بنشيل en (الجذر lern) ونضيف نهاية حسب الشخص.\nالنهايات: e / st / t / en / t / en",
+      "table": [
+        [
+          "ich lerne",
+          "أنا باتعلم (e)"
+        ],
+        [
+          "du lernst",
+          "إنتي بتتعلمي (st)"
+        ],
+        [
+          "er / sie lernt",
+          "هو / هي بيتعلم (t)"
+        ],
+        [
+          "wir lernen",
+          "إحنا بنتعلم (en)"
+        ],
+        [
+          "ihr lernt",
+          "إنتو بتتعلموا (t)"
+        ],
+        [
+          "sie / Sie lernen",
+          "هم / حضرتك (en)"
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "أفعال بتحتاج e زيادة",
+      "body_ar": "لو الجذر بينتهي بـ t أو d (زي arbeit-)، بنزود e عشان النطق يبقى سهل مع du و er/sie:",
+      "table": [
+        [
+          "ich arbeite",
+          "أنا باشتغل"
+        ],
+        [
+          "du arbeitest",
+          "إنتي بتشتغلي (e زيادة)"
+        ],
+        [
+          "er / sie arbeitet",
+          "هو / هي بيشتغل (e زيادة)"
+        ],
+        [
+          "wir arbeiten",
+          "إحنا بنشتغل"
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "أفعال بتغيّر حرفها",
+      "body_ar": "بعض الأفعال المهمة بتغيّر حرف العلة مع du و er/sie. احفظيهم كده:",
+      "table": [
+        [
+          "essen: ich esse / du isst / er isst",
+          "ياكل"
+        ],
+        [
+          "schlafen: ich schlafe / du schläfst / er schläft",
+          "ينام"
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "الفعل في المكان التاني حتى لو بدأتي بالوقت",
+      "body_ar": "لو بدأتي الجملة بكلمة وقت (heute, abends...)، الفعل يفضل في المكان التاني، والشخص ييجي بعده:",
+      "table": [
+        [
+          "Ich lerne heute Deutsch.",
+          "أنا باتعلم ألماني النهارده."
+        ],
+        [
+          "Heute lerne ich Deutsch.",
+          "النهارده أنا باتعلم ألماني."
+        ],
+        [
+          "Abends koche ich.",
+          "بالليل باطبخ."
+        ]
+      ]
+    }
+  ],
+  "reading": {
+    "de": "Das ist {name}. Morgens arbeitet {he_she}. Abends kocht {he_she}. Dann essen {name} und {child}. Heute lernt {he_she} Deutsch.",
+    "ar": "دي {name}. الصبح بتشتغل. بالليل بتطبخ. وبعدين {name} و{child} بياكلوا. النهارده بتتعلم ألماني."
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "fill",
+      "q": "Ich ___ Deutsch. (lernen)",
+      "answer": "lerne",
+      "why": "ich → lern + e"
+    },
+    {
+      "id": "p2",
+      "type": "fill",
+      "q": "Du ___ heute. (kochen)",
+      "answer": "kochst",
+      "why": "du → koch + st"
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "q": "Karim ___ Wasser. (trinken)",
+      "answer": "trinkt",
+      "why": "er → trink + t"
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "q": "Wir ___ in Deutschland. (wohnen)",
+      "answer": "wohnen",
+      "why": "wir → wohnen"
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "q": "Ihr ___ heute. (lernen)",
+      "answer": "lernt",
+      "why": "ihr → lern + t"
+    },
+    {
+      "id": "p6",
+      "type": "fill",
+      "q": "Du ___ morgens. (arbeiten)",
+      "answer": "arbeitest",
+      "why": "الجذر arbeit بينتهي بـ t، فنزود e: arbeitest."
+    },
+    {
+      "id": "p7",
+      "type": "mcq",
+      "q": "Er ___ Wasser.",
+      "options": [
+        "trinke",
+        "trinkst",
+        "trinkt",
+        "trinken"
+      ],
+      "answer": 2,
+      "why": "er → trinkt"
+    },
+    {
+      "id": "p8",
+      "type": "order",
+      "q": "رتّبي الجملة: «النهارده باتعلم ألماني»",
+      "words": [
+        "Heute",
+        "lerne",
+        "ich",
+        "Deutsch"
+      ],
+      "answer": "Heute lerne ich Deutsch",
+      "alt": [
+        "Ich lerne heute Deutsch"
+      ],
+      "why": "الفعل lerne في المكان التاني."
+    },
+    {
+      "id": "p9",
+      "type": "order",
+      "q": "رتّبي الجملة: «الصبح باشتغل»",
+      "words": [
+        "Morgens",
+        "arbeite",
+        "ich"
+      ],
+      "answer": "Morgens arbeite ich",
+      "alt": [
+        "Ich arbeite morgens"
+      ],
+      "why": "الفعل arbeite في المكان التاني."
+    },
+    {
+      "id": "p10",
+      "type": "match",
+      "q": "وصّلي كل فعل بمعناه",
+      "pairs": [
+        {
+          "l": "lernen",
+          "r": "يتعلم"
+        },
+        {
+          "l": "kochen",
+          "r": "يطبخ"
+        },
+        {
+          "l": "schlafen",
+          "r": "ينام"
+        },
+        {
+          "l": "trinken",
+          "r": "يشرب"
+        }
+      ]
+    },
+    {
+      "id": "p11",
+      "type": "mcq",
+      "passage": "Das ist {name}. Morgens arbeitet {he_she}. Abends kocht {he_she}. Dann essen {name} und {child}. Heute lernt {he_she} Deutsch.",
+      "q": "Was macht {name} abends?",
+      "options": [
+        "{He_She} schläft.",
+        "{He_She} kocht.",
+        "{He_She} arbeitet.",
+        "{He_She} lernt."
+      ],
+      "answer": 1,
+      "why": "Abends kocht {he_she}."
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "fill",
+      "q": "Ich ___ morgens. (arbeiten)",
+      "answer": "arbeite",
+      "why": "ich → arbeite"
+    },
+    {
+      "id": "t2",
+      "type": "fill",
+      "q": "Du ___ Deutsch. (lernen)",
+      "answer": "lernst",
+      "why": "du → lernst"
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "q": "Er ___ abends. (kochen)",
+      "answer": "kocht",
+      "why": "er → kocht"
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "q": "Wir ___ jetzt. (essen)",
+      "answer": "essen",
+      "why": "wir → essen"
+    },
+    {
+      "id": "t5",
+      "type": "fill",
+      "q": "Du ___ jetzt. (essen)",
+      "answer": "isst",
+      "why": "essen بيغيّر حرفه: du isst."
+    },
+    {
+      "id": "t6",
+      "type": "order",
+      "q": "رتّبي الجملة: «دلوقتي باطبخ»",
+      "words": [
+        "Jetzt",
+        "koche",
+        "ich"
+      ],
+      "answer": "Jetzt koche ich",
+      "alt": [
+        "Ich koche jetzt"
+      ],
+      "why": "الفعل koche في المكان التاني."
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "q": "رتّبي الجملة: «بالليل باتعلم ألماني»",
+      "words": [
+        "Abends",
+        "lerne",
+        "ich",
+        "Deutsch"
+      ],
+      "answer": "Abends lerne ich Deutsch",
+      "alt": [
+        "Ich lerne abends Deutsch"
+      ],
+      "why": "الفعل lerne في المكان التاني."
+    },
+    {
+      "id": "t8",
+      "type": "mcq",
+      "q": "Sie ___ gut. (schlafen: هي بتنام كويس)",
+      "options": [
+        "schlafe",
+        "schläfst",
+        "schläft",
+        "schlafen"
+      ],
+      "answer": 2,
+      "why": "sie → schläft (مع ä)."
+    },
+    {
+      "id": "t9",
+      "type": "match",
+      "q": "وصّلي كل فعل بمعناه",
+      "pairs": [
+        {
+          "l": "essen",
+          "r": "ياكل"
+        },
+        {
+          "l": "arbeiten",
+          "r": "يشتغل"
+        },
+        {
+          "l": "wohnen",
+          "r": "يسكن"
+        },
+        {
+          "l": "machen",
+          "r": "يعمل"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "mcq",
+      "passage": "Das ist {name}. Morgens arbeitet {he_she}. Abends kocht {he_she}. Dann essen {name} und {child}. Heute lernt {he_she} Deutsch.",
+      "q": "Wann arbeitet {name}?",
+      "options": [
+        "morgens",
+        "abends",
+        "jetzt",
+        "heute"
+      ],
+      "answer": 0,
+      "why": "Morgens arbeitet {he_she}."
+    }
+  ],
+  "writing": {
+    "prompt_ar": "اكتبي 4 جمل عن يومك: الصبح، بالليل، وإيه اللي بتعمليه مع {child}.",
+    "example_de": "Morgens arbeite ich. Abends koche ich. Dann essen wir zusammen. Heute lerne ich Deutsch.",
+    "checklist_ar": [
+      "الفعل في المكان التاني",
+      "النهاية الصح مع كل شخص (e / st / t / en)",
+      "الأسماء بحرف كبير"
+    ]
+  },
+  "paper": {
+    "title_ar": "ورقة يومي",
+    "minutes": 20,
+    "required": true,
+    "sections": [
+      {
+        "type": "copy",
+        "title_ar": "انسخي الأفعال",
+        "words": [
+          "lernen",
+          "arbeiten",
+          "kochen",
+          "essen",
+          "trinken",
+          "schlafen"
+        ]
+      },
+      {
+        "type": "complete",
+        "title_ar": "كمّلي يومك",
+        "lines": [
+          "Morgens arbeite ich.",
+          "Abends koche ich.",
+          "Heute lerne ich ___."
+        ]
+      },
+      {
+        "type": "free",
+        "title_ar": "اكتبي يومك",
+        "prompt_ar": "اكتبي 4 جمل عن يومك: الصبح، الضهر، بالليل. ابدئي كل جملة بكلمة وقت (Morgens / Mittags / Abends).",
+        "lines": 6
+      },
+      {
+        "type": "read",
+        "title_ar": "اقري وسجّلي",
+        "sentences": [
+          "Morgens arbeite ich.",
+          "Abends koche ich.",
+          "Heute lerne ich Deutsch.",
+          "Ich trinke gern Tee."
+        ]
+      }
+    ],
+    "check_ar": [
+      "الفعل في المكان التاني",
+      "النهاية الصح (e / st / t / en)"
+    ]
+  }
+}

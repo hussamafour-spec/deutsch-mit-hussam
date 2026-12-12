@@ -1,0 +1,474 @@
+{
+  "id": "a2-2-u1",
+  "level": "A2.2",
+  "title_de": "Höflich fragen und bitten",
+  "title_ar": "أفعال الإمكان والطلبات المهذّبة",
+  "minutes": 35,
+  "goal_ar": "تطلبي وتستأذني وتحدّدي مواعيد بشكل مهذّب، ودي لغة المكالمات والرسائل في الامتحان.",
+  "vocab": [
+    {
+      "de": "können",
+      "ar": "يقدر",
+      "ex_de": "Ich kann morgen kommen.",
+      "ex_ar": "أقدر آجي بكرة."
+    },
+    {
+      "de": "müssen",
+      "ar": "لازم",
+      "ex_de": "Ich muss arbeiten.",
+      "ex_ar": "لازم أشتغل."
+    },
+    {
+      "de": "möchten",
+      "ar": "عايز (مهذّب)",
+      "ex_de": "Ich möchte einen Termin.",
+      "ex_ar": "عايزة موعد."
+    },
+    {
+      "de": "dürfen",
+      "ar": "مسموح له",
+      "ex_de": "Darf ich Sie etwas fragen?",
+      "ex_ar": "ممكن أسأل حضرتك؟"
+    },
+    {
+      "de": "einen Termin vereinbaren",
+      "ar": "يحدد موعد",
+      "ex_de": "Ich möchte einen Termin vereinbaren.",
+      "ex_ar": "عايزة أحدد موعد."
+    },
+    {
+      "de": "einen Termin absagen",
+      "ar": "يلغي موعد",
+      "ex_de": "Ich muss den Termin leider absagen.",
+      "ex_ar": "للأسف لازم ألغي الموعد."
+    },
+    {
+      "de": "einen Termin verschieben",
+      "ar": "يأجّل موعد",
+      "ex_de": "Könnten wir den Termin verschieben?",
+      "ex_ar": "ممكن نأجّل الموعد؟"
+    },
+    {
+      "de": "sich entschuldigen",
+      "ar": "يعتذر",
+      "ex_de": "Ich möchte mich entschuldigen.",
+      "ex_ar": "عايزة أعتذر."
+    },
+    {
+      "de": "um Auskunft bitten",
+      "ar": "يطلب معلومات",
+      "ex_de": "Ich bitte um Auskunft.",
+      "ex_ar": "أطلب معلومات."
+    },
+    {
+      "de": "Könnten Sie ...?",
+      "ar": "ممكن حضرتك ...؟",
+      "ex_de": "Könnten Sie mir helfen?",
+      "ex_ar": "ممكن حضرتك تساعدني؟"
+    },
+    {
+      "de": "Ich hätte gern ...",
+      "ar": "كنت أحب ...",
+      "ex_de": "Ich hätte gern einen Kaffee.",
+      "ex_ar": "كنت أحب قهوة."
+    },
+    {
+      "de": "leider",
+      "ar": "للأسف",
+      "ex_de": "Leider habe ich keine Zeit.",
+      "ex_ar": "للأسف معنديش وقت."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "rule",
+      "title_ar": "أفعال الإمكان: الفعل في المكان التاني والـ Infinitiv في الآخر",
+      "body_ar": "können, müssen, möchten (وكمان wollen, dürfen, sollen) بتتصرّف، وفعلك الأصلي بيروح آخر الجملة من غير تصريف.",
+      "table": [
+        [
+          "ich kann / du kannst / er kann",
+          "أقدر"
+        ],
+        [
+          "wir können / ihr könnt / sie können",
+          "نقدر"
+        ],
+        [
+          "ich muss / du musst / er muss",
+          "لازم"
+        ],
+        [
+          "wir müssen / ihr müsst / sie müssen",
+          "لازم (جمع)"
+        ],
+        [
+          "ich möchte / du möchtest / er möchte",
+          "عايز"
+        ],
+        [
+          "wir möchten / ihr möchtet / sie möchten",
+          "عايزين"
+        ]
+      ],
+      "examples": [
+        [
+          "Ich kann morgen nicht kommen.",
+          "مقدرش آجي بكرة."
+        ],
+        [
+          "Wir müssen um 8 Uhr da sein.",
+          "لازم نكون هناك الساعة 8."
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "طلب مهذّب: Könnten Sie ... ?",
+      "body_ar": "مع حد كبير أو غريب (Sie) استخدمي Könnten Sie ... bitte ...? أو Würden Sie ... bitte ...?. مع صاحبك: Kannst du ... ?. والفعل الأساسي في الآخر.",
+      "table": [
+        [
+          "Kannst du mir bitte helfen?",
+          "مع صاحبك"
+        ],
+        [
+          "Könnten Sie mir bitte helfen?",
+          "مع حد رسمي"
+        ],
+        [
+          "Würden Sie mir bitte die Adresse schicken?",
+          "مهذّب جداً"
+        ],
+        [
+          "Ich hätte gern einen Termin.",
+          "كنت أحب موعد"
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "المواعيد: تحديد، تأجيل، إلغاء",
+      "body_ar": "جمل جاهزة هتتكرر في الامتحان:",
+      "table": [
+        [
+          "Ich möchte einen Termin vereinbaren.",
+          "أحدد موعد"
+        ],
+        [
+          "Leider kann ich den Termin nicht wahrnehmen.",
+          "للأسف مش هقدر أحضر الموعد"
+        ],
+        [
+          "Könnten wir den Termin verschieben?",
+          "نأجّل الموعد؟"
+        ],
+        [
+          "Ich muss den Termin leider absagen.",
+          "لازم ألغي للأسف"
+        ]
+      ]
+    },
+    {
+      "kind": "tip",
+      "title_ar": "du ولا Sie؟",
+      "body_ar": "مع صاحبك وزميلك القريب: du. مع جهة رسمية أو دكتور أو حد كبير: Sie (حرف S كبير). ما تخلطيش الاتنين في نفس الرسالة."
+    }
+  ],
+  "reading": {
+    "de": "Guten Tag, hier ist {name}. Ich möchte einen Termin vereinbaren. Ich kann nur am Dienstag oder Mittwoch kommen, denn ich muss montags und donnerstags arbeiten. Könnten Sie mir bitte einen Termin für Mittwoch geben?",
+    "ar": "صباح الخير، أنا {name}. عايزة أحدد موعد. أقدر آجي بس الثلاثاء أو الأربع لأني لازم أشتغل الاتنين والخميس. ممكن حضرتك تديني موعد يوم الأربع؟"
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "fill",
+      "q": "Ich ___ heute nicht kommen. (können)",
+      "answer": "kann",
+      "why": "ich → kann"
+    },
+    {
+      "id": "p2",
+      "type": "fill",
+      "q": "Du ___ mir helfen. (können)",
+      "answer": "kannst",
+      "why": "du → kannst"
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "q": "Wir ___ um acht Uhr da sein. (müssen)",
+      "answer": "müssen",
+      "why": "wir → müssen"
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "q": "___ Sie mir bitte helfen? (können: صيغة مهذّبة)",
+      "answer": "Könnten",
+      "why": "Könnten = صيغة مهذّبة من können"
+    },
+    {
+      "id": "p5",
+      "type": "mcq",
+      "q": "إيه أكتر جملة مهذّبة؟",
+      "options": [
+        "Gib mir die Adresse!",
+        "Könnten Sie mir bitte die Adresse geben?",
+        "Ich will die Adresse.",
+        "Adresse?"
+      ],
+      "answer": 1,
+      "why": "Könnten Sie ... bitte ...? هي الأدب في الرسمي."
+    },
+    {
+      "id": "p6",
+      "type": "order",
+      "q": "رتّبي: «أنا عايزة أحدد موعد»",
+      "words": [
+        "Ich",
+        "möchte",
+        "einen",
+        "Termin",
+        "vereinbaren"
+      ],
+      "answer": "Ich möchte einen Termin vereinbaren",
+      "why": "möchte في المكان التاني وvereinbaren في الآخر."
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "q": "رتّبي: «تقدر تيجي بكرة؟» (مع صاحبك)",
+      "words": [
+        "Kannst",
+        "du",
+        "morgen",
+        "kommen"
+      ],
+      "answer": "Kannst du morgen kommen",
+      "why": "السؤال: الفعل الأول."
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "q": "Er ___ heute arbeiten.",
+      "options": [
+        "muss",
+        "musst",
+        "müssen",
+        "müsst"
+      ],
+      "answer": 0,
+      "why": "er → muss"
+    },
+    {
+      "id": "p9",
+      "type": "match",
+      "q": "وصّلي الجملة بمعناها",
+      "pairs": [
+        {
+          "l": "einen Termin absagen",
+          "r": "يلغي موعد"
+        },
+        {
+          "l": "einen Termin vereinbaren",
+          "r": "يحدد موعد"
+        },
+        {
+          "l": "um Auskunft bitten",
+          "r": "يطلب معلومات"
+        },
+        {
+          "l": "sich entschuldigen",
+          "r": "يعتذر"
+        }
+      ]
+    },
+    {
+      "id": "p10",
+      "type": "mcq",
+      "q": "Wann kann {name} kommen?",
+      "options": [
+        "Dienstag oder Mittwoch",
+        "Montag oder Donnerstag",
+        "nur Freitag",
+        "jeden Tag"
+      ],
+      "answer": 0,
+      "why": "Ich kann nur am Dienstag oder Mittwoch kommen.",
+      "passage": "Guten Tag, hier ist {name}. Ich möchte einen Termin vereinbaren. Ich kann nur am Dienstag oder Mittwoch kommen, denn ich muss montags und donnerstags arbeiten. Könnten Sie mir bitte einen Termin für Mittwoch geben?"
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "fill",
+      "q": "Ich ___ morgen arbeiten. (müssen)",
+      "answer": "muss",
+      "why": "ich → muss"
+    },
+    {
+      "id": "t2",
+      "type": "fill",
+      "q": "Ihr ___ pünktlich sein. (müssen)",
+      "answer": "müsst",
+      "why": "ihr → müsst"
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "q": "Sie ___ gern einen Kaffee. (möchten: هي)",
+      "answer": "möchte",
+      "why": "sie (هي) → möchte"
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "q": "___ wir den Termin verschieben? (können: مهذّب)",
+      "answer": "Könnten",
+      "why": "Könnten wir ...?"
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "q": "___ ich Sie etwas fragen? (مسموح؟)",
+      "options": [
+        "Darf",
+        "Muss",
+        "Kann",
+        "Will"
+      ],
+      "answer": 0,
+      "why": "Darf ich ...? = ممكن أسأل؟"
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "q": "Ich muss den Termin leider ___.",
+      "options": [
+        "absagen",
+        "absage",
+        "abgesagt",
+        "absagt"
+      ],
+      "answer": 0,
+      "why": "الفعل الأساسي في الآخر بصيغة Infinitiv."
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "q": "رتّبي: «للأسف مقدرش آجي»",
+      "words": [
+        "Leider",
+        "kann",
+        "ich",
+        "nicht",
+        "kommen"
+      ],
+      "answer": "Leider kann ich nicht kommen",
+      "why": "kann في المكان التاني."
+    },
+    {
+      "id": "t8",
+      "type": "order",
+      "q": "رتّبي: «ممكن حضرتك تساعدني؟»",
+      "words": [
+        "Könnten",
+        "Sie",
+        "mir",
+        "bitte",
+        "helfen"
+      ],
+      "answer": "Könnten Sie mir bitte helfen",
+      "why": "Könnten أول كلمة في السؤال."
+    },
+    {
+      "id": "t9",
+      "type": "match",
+      "q": "وصّلي الجملة بمعناها",
+      "pairs": [
+        {
+          "l": "einen Termin verschieben",
+          "r": "يأجّل موعد"
+        },
+        {
+          "l": "leider",
+          "r": "للأسف"
+        },
+        {
+          "l": "können",
+          "r": "يقدر"
+        },
+        {
+          "l": "müssen",
+          "r": "لازم"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "mcq",
+      "q": "Warum kann {name} nicht am Montag kommen?",
+      "options": [
+        "Weil {he_she} arbeiten muss.",
+        "Weil {he_she} krank ist.",
+        "Weil {he_she} keine Zeit will.",
+        "Weil {he_she} nicht möchte."
+      ],
+      "answer": 0,
+      "why": "... denn ich muss montags arbeiten.",
+      "passage": "Guten Tag, hier ist {name}. Ich möchte einen Termin vereinbaren. Ich kann nur am Dienstag oder Mittwoch kommen, denn ich muss montags und donnerstags arbeiten. Könnten Sie mir bitte einen Termin für Mittwoch geben?"
+    }
+  ],
+  "writing": {
+    "prompt_ar": "اكتبي رسالة قصيرة لدكتور أو مكتب: عايزة تحددي موعد وتشرحي إمتى تقدري.",
+    "example_de": "Sehr geehrte Damen und Herren,\nich möchte einen Termin vereinbaren. Ich kann nur am Dienstag oder Mittwoch kommen. Könnten Sie mir bitte einen Termin geben?\nMit freundlichen Grüßen\n{name}",
+    "checklist_ar": [
+      "Sehr geehrte ... في الأول",
+      "Sie مش du",
+      "Könnten Sie ... bitte ...",
+      "Mit freundlichen Grüßen في الآخر"
+    ],
+    "task": {
+      "title_ar": "رسالة رسمية قصيرة: تحديد موعد",
+      "register": "formal",
+      "min_words": 25,
+      "time_min": 15,
+      "situation_de": "Sie möchten einen Termin bei der Hausarztpraxis vereinbaren. Schreiben Sie eine E-Mail an die Praxis.",
+      "situation_ar": "عايزة تحددي موعد في عيادة الدكتور العائلي. اكتبي إيميل للعيادة.",
+      "points": [
+        {
+          "text_de": "Grund: Warum brauchen Sie den Termin?",
+          "text_ar": "ليه محتاجة الموعد؟",
+          "kw": [
+            "weil",
+            "möchte",
+            "brauche"
+          ]
+        },
+        {
+          "text_de": "Wann können Sie kommen?",
+          "text_ar": "إمتى تقدري تيجي؟",
+          "kw": [
+            "kann",
+            "montag",
+            "dienstag",
+            "mittwoch",
+            "donnerstag",
+            "freitag",
+            "vormittag",
+            "nachmittag"
+          ]
+        },
+        {
+          "text_de": "Bitte um Bestätigung",
+          "text_ar": "اطلبي تأكيد",
+          "kw": [
+            "könnten",
+            "bestätig",
+            "antwort",
+            "mitteilen"
+          ]
+        }
+      ]
+    }
+  }
+}

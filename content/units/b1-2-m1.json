@@ -1,0 +1,371 @@
+{
+  "id": "b1-2-m1",
+  "level": "B1.2",
+  "kind": "mock",
+  "pass_threshold": 0.6,
+  "title_de": "Modelltest 1",
+  "title_ar": "محاكاة امتحان 1",
+  "minutes": 50,
+  "goal_ar": "جرّبي ظروف الامتحان: وقت محدد، بدون مساعدة، وبدون تصحيح فوري. النتيجة بتتقسّم على الأقسام عشان نعرف إيه اللي محتاج شغل.",
+  "learn": [
+    {
+      "kind": "tip",
+      "title_ar": "قبل ما تبدأي",
+      "body_ar": "اقعدي في مكان هادي، وجهّزي ورقة وقلم. الموبايل صامت. ما تقفيش المحاكاة في النص. لو سؤال وقف معاكي، علّمي وكمّلي، وتخطّي عند الحاجة."
+    },
+    {
+      "kind": "tip",
+      "title_ar": "إدارة الوقت",
+      "body_ar": "القراءة 25 دقيقة، الفراغات 12 دقيقة، الاستماع 12 دقيقة. الاستماع هنا بصوت الجهاز: كل مقطع مرتين."
+    }
+  ],
+  "note_ar": "قسم الكتابة مش داخل هنا لأن الأستاذ هو اللي بيصحّحه. بعد المحاكاة روحي «كتابتي»، اختاري مهمة «تدريب امتحان»، واكتبي في 30 دقيقة بدون مساعدة.",
+  "texts": {
+    "m1": "Liebe {name},\nam Samstag ziehe ich in eine neue Wohnung in Berlin-Pankow um und brauche Hilfe. Zwei Freunde und ein Transporter sind schon da, aber wir können noch jemanden gebrauchen. Hast du Zeit? Wir fangen um neun Uhr an und sind ungefähr um zwei Uhr fertig. Zum Mittagessen bestelle ich Pizza. Danach möchte ich mit allen im Park ein Eis essen. Leider habe ich keinen Parkplatz vor dem Haus. Du musst also mit der S-Bahn kommen. Ich freue mich, wenn du kannst!\nSara",
+    "m2": "Immer mehr Menschen arbeiten von zu Hause. Eine Umfrage unter 1000 Beschäftigten in Deutschland zeigt, dass vier von zehn Personen mindestens einen Tag pro Woche im Homeoffice arbeiten. Viele schätzen, dass sie keine lange Fahrt zur Arbeit haben und ihre Zeit freier einteilen können. Allerdings fühlen sich manche Mitarbeiter zu Hause einsam, und es fällt ihnen schwer, Arbeit und Freizeit zu trennen. Experten empfehlen deshalb feste Arbeitszeiten und regelmäßige Pausen. Viele Firmen bieten außerdem an, einen Teil der Woche im Büro zu verbringen."
+  },
+  "sections": [
+    {
+      "id": "lesen",
+      "title_ar": "القراءة",
+      "title_de": "Lesen",
+      "minutes": 25,
+      "items": [
+        {
+          "id": "m-l1",
+          "type": "mcq",
+          "q": "Sara zieht nach Hamburg um.",
+          "options": [
+            "richtig",
+            "falsch",
+            "steht nicht im Text"
+          ],
+          "answer": 1,
+          "why": "Berlin-Pankow.",
+          "passage_id": "m1",
+          "fixed": true
+        },
+        {
+          "id": "m-l2",
+          "type": "mcq",
+          "q": "Zwei Freunde helfen schon.",
+          "options": [
+            "richtig",
+            "falsch",
+            "steht nicht im Text"
+          ],
+          "answer": 0,
+          "why": "Zwei Freunde und ein Transporter sind schon da.",
+          "passage_id": "m1",
+          "fixed": true
+        },
+        {
+          "id": "m-l3",
+          "type": "mcq",
+          "q": "Die Helfer fangen um neun Uhr an.",
+          "options": [
+            "richtig",
+            "falsch",
+            "steht nicht im Text"
+          ],
+          "answer": 0,
+          "why": "Wir fangen um neun Uhr an.",
+          "passage_id": "m1",
+          "fixed": true
+        },
+        {
+          "id": "m-l4",
+          "type": "mcq",
+          "q": "Sara bezahlt das Mittagessen.",
+          "options": [
+            "richtig",
+            "falsch",
+            "steht nicht im Text"
+          ],
+          "answer": 2,
+          "why": "Pizza wird bestellt, wer bezahlt steht nicht im Text.",
+          "passage_id": "m1",
+          "fixed": true
+        },
+        {
+          "id": "m-l5",
+          "type": "mcq",
+          "q": "Man kann direkt vor dem Haus parken.",
+          "options": [
+            "richtig",
+            "falsch",
+            "steht nicht im Text"
+          ],
+          "answer": 1,
+          "why": "Leider habe ich keinen Parkplatz vor dem Haus.",
+          "passage_id": "m1",
+          "fixed": true
+        },
+        {
+          "id": "m-l6",
+          "type": "mcq",
+          "q": "Was zeigt die Umfrage?",
+          "options": [
+            "Mehr als die Hälfte arbeitet jeden Tag zu Hause.",
+            "Vier von zehn Personen arbeiten mindestens einen Tag pro Woche im Homeoffice.",
+            "Niemand möchte im Homeoffice arbeiten.",
+            "Alle Firmen verbieten Homeoffice."
+          ],
+          "answer": 1,
+          "why": "vier von zehn Personen ... mindestens einen Tag.",
+          "passage_id": "m2"
+        },
+        {
+          "id": "m-l7",
+          "type": "mcq",
+          "q": "Was ist ein Vorteil des Homeoffice?",
+          "options": [
+            "Keine lange Fahrt zur Arbeit",
+            "Mehr Kollegen",
+            "Höheres Gehalt",
+            "Weniger Arbeit"
+          ],
+          "answer": 0,
+          "why": "keine lange Fahrt zur Arbeit",
+          "passage_id": "m2"
+        },
+        {
+          "id": "m-l8",
+          "type": "mcq",
+          "q": "Was ist ein Problem im Homeoffice?",
+          "options": [
+            "Manche fühlen sich einsam.",
+            "Man hat zu viele Pausen.",
+            "Man braucht ein Auto.",
+            "Man arbeitet nur nachts."
+          ],
+          "answer": 0,
+          "why": "fühlen sich manche einsam",
+          "passage_id": "m2"
+        },
+        {
+          "id": "m-l9",
+          "type": "mcq",
+          "q": "Was empfehlen Experten?",
+          "options": [
+            "Mehr Überstunden",
+            "Feste Arbeitszeiten und Pausen",
+            "Nur im Büro arbeiten",
+            "Weniger schlafen"
+          ],
+          "answer": 1,
+          "why": "feste Arbeitszeiten und regelmäßige Pausen",
+          "passage_id": "m2"
+        }
+      ]
+    },
+    {
+      "id": "sprach",
+      "title_ar": "القواعد والمفردات (فراغات)",
+      "title_de": "Sprachbausteine",
+      "minutes": 12,
+      "items": [
+        {
+          "id": "m-s1",
+          "type": "cloze",
+          "q": "اختاري الكلمة الصح",
+          "text": "Lieber Tom,\nich schreibe dir, [1] ich nächste Woche Urlaub habe und dich gern besuchen möchte. [2] du am Wochenende Zeit? Ich würde gern am Freitag [3] dem Zug kommen und bis Sonntag bleiben. Du hast mir erzählt, [4] du eine neue Wohnung hast. Ich bin sehr gespannt [5] die Wohnung! Schreib mir bitte, [6] ich dich vom Bahnhof abholen soll.\nBis bald\n{name}",
+          "gaps": [
+            {
+              "answer": "weil",
+              "options": [
+                "weil",
+                "dass",
+                "obwohl"
+              ]
+            },
+            {
+              "answer": "Hast",
+              "options": [
+                "Hast",
+                "Bist",
+                "Gehst"
+              ]
+            },
+            {
+              "answer": "mit",
+              "options": [
+                "mit",
+                "auf",
+                "an"
+              ]
+            },
+            {
+              "answer": "dass",
+              "options": [
+                "dass",
+                "ob",
+                "weil"
+              ]
+            },
+            {
+              "answer": "auf",
+              "options": [
+                "auf",
+                "über",
+                "an"
+              ]
+            },
+            {
+              "answer": "ob",
+              "options": [
+                "ob",
+                "dass",
+                "wenn"
+              ]
+            }
+          ],
+          "why": ""
+        },
+        {
+          "id": "m-s2",
+          "type": "cloze",
+          "q": "اختاري من القايمة (كل كلمة مرة)",
+          "text": "Sehr geehrte Damen und Herren,\nich möchte mich für den Deutschkurs im [1] anmelden. Der Kurs [2] am Montagabend statt, das passt gut zu meiner Arbeit. Bitte [3] Sie mir mit, wie viel der Kurs [4] und welche Unterlagen ich mitbringen [5]. Ich bedanke mich im [6] für Ihre Hilfe.\nMit freundlichen Grüßen\n{name}",
+          "gaps": [
+            {
+              "answer": "Herbst"
+            },
+            {
+              "answer": "findet"
+            },
+            {
+              "answer": "teilen"
+            },
+            {
+              "answer": "kostet"
+            },
+            {
+              "answer": "muss"
+            },
+            {
+              "answer": "Voraus"
+            }
+          ],
+          "why": "",
+          "bank": [
+            "Herbst",
+            "findet",
+            "teilen",
+            "kostet",
+            "muss",
+            "Voraus",
+            "gegen",
+            "bei"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoeren",
+      "title_ar": "الاستماع",
+      "title_de": "Hören",
+      "minutes": 12,
+      "items": [
+        {
+          "id": "m-h1",
+          "type": "mcq",
+          "q": "Was ist angekommen?",
+          "options": [
+            "Ein Buch",
+            "Ein Paket",
+            "Ein Brief",
+            "Eine Zeitung"
+          ],
+          "answer": 0,
+          "why": "Das Buch, das Sie bestellt haben, ist jetzt da.",
+          "listen": "Guten Tag, hier ist Frau Schneider von der Stadtbibliothek. Das Buch, das Sie bestellt haben, ist jetzt da. Sie können es ab morgen von neun bis achtzehn Uhr abholen. Bitte bringen Sie Ihren Bibliotheksausweis mit. Auf Wiederhören."
+        },
+        {
+          "id": "m-h2",
+          "type": "mcq",
+          "q": "Wann kann man es abholen?",
+          "options": [
+            "Ab morgen, 9 bis 18 Uhr",
+            "Heute, 9 bis 18 Uhr",
+            "Ab morgen, 18 Uhr",
+            "Am Wochenende"
+          ],
+          "answer": 0,
+          "why": "ab morgen von neun bis achtzehn Uhr",
+          "listen": "Guten Tag, hier ist Frau Schneider von der Stadtbibliothek. Das Buch, das Sie bestellt haben, ist jetzt da. Sie können es ab morgen von neun bis achtzehn Uhr abholen. Bitte bringen Sie Ihren Bibliotheksausweis mit. Auf Wiederhören."
+        },
+        {
+          "id": "m-h3",
+          "type": "mcq",
+          "q": "Wann schließt das Geschäft heute?",
+          "options": [
+            "17 Uhr",
+            "15 Uhr",
+            "19 Uhr",
+            "9 Uhr"
+          ],
+          "answer": 0,
+          "why": "schon um siebzehn Uhr",
+          "listen": "Liebe Kunden, wir möchten Sie darauf hinweisen, dass unser Geschäft heute wegen einer Inventur schon um siebzehn Uhr schließt. Morgen sind wir wie gewohnt ab neun Uhr für Sie da. Vielen Dank für Ihr Verständnis."
+        },
+        {
+          "id": "m-h4",
+          "type": "mcq",
+          "q": "Warum schließt es früher?",
+          "options": [
+            "Wegen einer Inventur",
+            "Wegen Krankheit",
+            "Wegen Urlaub",
+            "Wegen eines Festes"
+          ],
+          "answer": 0,
+          "why": "wegen einer Inventur",
+          "listen": "Liebe Kunden, wir möchten Sie darauf hinweisen, dass unser Geschäft heute wegen einer Inventur schon um siebzehn Uhr schließt. Morgen sind wir wie gewohnt ab neun Uhr für Sie da. Vielen Dank für Ihr Verständnis."
+        },
+        {
+          "id": "m-h5",
+          "type": "mcq",
+          "q": "Wie hoch ist die Miete?",
+          "options": [
+            "650 Euro warm",
+            "560 Euro kalt",
+            "650 Euro kalt",
+            "1650 Euro"
+          ],
+          "answer": 0,
+          "why": "sechshundertfünfzig Euro warm",
+          "listen": "Entschuldigung, ich interessiere mich für die Wohnung in der Bergstraße. Ist sie noch frei? Ja, sie ist noch frei. Sie hat zwei Zimmer und kostet sechshundertfünfzig Euro warm. Kann ich sie morgen ansehen? Morgen leider nicht, aber am Freitag um sechzehn Uhr."
+        },
+        {
+          "id": "m-h6",
+          "type": "mcq",
+          "q": "Wann kann man die Wohnung ansehen?",
+          "options": [
+            "Freitag um 16 Uhr",
+            "Morgen um 16 Uhr",
+            "Freitag um 6 Uhr",
+            "Heute"
+          ],
+          "answer": 0,
+          "why": "am Freitag um sechzehn Uhr",
+          "listen": "Entschuldigung, ich interessiere mich für die Wohnung in der Bergstraße. Ist sie noch frei? Ja, sie ist noch frei. Sie hat zwei Zimmer und kostet sechshundertfünfzig Euro warm. Kann ich sie morgen ansehen? Morgen leider nicht, aber am Freitag um sechzehn Uhr."
+        },
+        {
+          "id": "m-h7",
+          "type": "mcq",
+          "q": "Wie ist das Wetter im Süden?",
+          "options": [
+            "Sonnig bis 25 Grad",
+            "Regnerisch",
+            "Kalt und windig",
+            "Schnee"
+          ],
+          "answer": 0,
+          "why": "scheint den ganzen Tag die Sonne ... bis zu fünfundzwanzig Grad",
+          "listen": "Und nun das Wetter für morgen: Im Norden regnet es am Vormittag, am Nachmittag wird es trocken. Im Süden scheint den ganzen Tag die Sonne bei Temperaturen bis zu fünfundzwanzig Grad."
+        }
+      ]
+    }
+  ]
+}

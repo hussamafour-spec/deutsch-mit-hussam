@@ -1,0 +1,515 @@
+{
+  "id": "a1-2-u4",
+  "level": "A1.2",
+  "title_de": "In der Stadt",
+  "title_ar": "في المدينة",
+  "minutes": 25,
+  "goal_ar": "تسألي عن مكان، وتفهمي الاتجاهات (يمين، شمال، على طول)، وتقولي بتروحي إزاي.",
+  "vocab": [
+    {
+      "de": "der Bahnhof",
+      "ar": "المحطة",
+      "ex_de": "Der Bahnhof ist dort.",
+      "ex_ar": "المحطة هناك."
+    },
+    {
+      "de": "die Bank",
+      "ar": "البنك",
+      "ex_de": "Die Bank ist rechts.",
+      "ex_ar": "البنك على اليمين."
+    },
+    {
+      "de": "die Apotheke",
+      "ar": "الصيدلية",
+      "ex_de": "Die Apotheke ist links.",
+      "ex_ar": "الصيدلية على الشمال."
+    },
+    {
+      "de": "die Post",
+      "ar": "البوسطة",
+      "ex_de": "Die Post ist nicht weit.",
+      "ex_ar": "البوسطة مش بعيدة."
+    },
+    {
+      "de": "der Arzt",
+      "ar": "الدكتور",
+      "ex_de": "Ich gehe zum Arzt.",
+      "ex_ar": "هاروح للدكتور."
+    },
+    {
+      "de": "der Bus",
+      "ar": "الأتوبيس",
+      "ex_de": "Der Bus kommt um acht Uhr.",
+      "ex_ar": "الأتوبيس بيجي الساعة 8."
+    },
+    {
+      "de": "die U-Bahn",
+      "ar": "المترو",
+      "ex_de": "Ich fahre mit der U-Bahn.",
+      "ex_ar": "باركب المترو."
+    },
+    {
+      "de": "links",
+      "ar": "شمال",
+      "ex_de": "Gehen Sie links.",
+      "ex_ar": "روحي شمال."
+    },
+    {
+      "de": "rechts",
+      "ar": "يمين",
+      "ex_de": "Gehen Sie rechts.",
+      "ex_ar": "روحي يمين."
+    },
+    {
+      "de": "geradeaus",
+      "ar": "على طول",
+      "ex_de": "Gehen Sie geradeaus.",
+      "ex_ar": "امشي على طول."
+    },
+    {
+      "de": "die Ampel",
+      "ar": "إشارة المرور",
+      "ex_de": "An der Ampel links.",
+      "ex_ar": "عند الإشارة شمال."
+    },
+    {
+      "de": "dort",
+      "ar": "هناك",
+      "ex_de": "Die Bank ist dort.",
+      "ex_ar": "البنك هناك."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "rule",
+      "title_ar": "فين المكان؟",
+      "body_ar": "بنسأل Wo ist …؟ ونجاوب بـ dort / links / rechts:",
+      "table": [
+        [
+          "Wo ist der Bahnhof?",
+          "فين المحطة؟"
+        ],
+        [
+          "Der Bahnhof ist dort.",
+          "المحطة هناك."
+        ],
+        [
+          "Die Bank ist rechts.",
+          "البنك على اليمين."
+        ],
+        [
+          "Die Apotheke ist links.",
+          "الصيدلية على الشمال."
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "الاتجاهات (بصيغة Sie)",
+      "body_ar": "لما حد يشرحلك الطريق بيستخدم الأمر: الفعل في الأول وبعده Sie:",
+      "table": [
+        [
+          "Gehen Sie geradeaus.",
+          "امشي على طول."
+        ],
+        [
+          "Gehen Sie links.",
+          "روحي شمال."
+        ],
+        [
+          "Gehen Sie rechts.",
+          "روحي يمين."
+        ],
+        [
+          "Nehmen Sie den Bus.",
+          "اركبي الأتوبيس."
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "zum / zur",
+      "body_ar": "لما نسأل «إزاي أوصل؟» بنقول zu + المكان. zu + der = zum، وzu + die = zur:",
+      "table": [
+        [
+          "Wie komme ich zum Bahnhof? (der)",
+          "إزاي أوصل للمحطة؟"
+        ],
+        [
+          "Wie komme ich zur Bank? (die)",
+          "إزاي أوصل للبنك؟"
+        ],
+        [
+          "Ich gehe zum Arzt. (der)",
+          "رايحة للدكتور."
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "المواصلات",
+      "body_ar": "للمواصلات بنقول mit + dem (مذكر) أو mit der (مؤنث):",
+      "table": [
+        [
+          "Ich fahre mit dem Bus.",
+          "باركب الأتوبيس."
+        ],
+        [
+          "Ich fahre mit der U-Bahn.",
+          "باركب المترو."
+        ]
+      ]
+    }
+  ],
+  "reading": {
+    "de": "{name} fährt mit dem Bus zur Bank. Gehen Sie geradeaus, dann links. Die Apotheke ist rechts. {child} geht zum Arzt.",
+    "ar": "{name} بتركب الأتوبيس للبنك. امشي على طول وبعدين شمال. الصيدلية على اليمين."
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "q": "إيه معنى Wo ist der Bahnhof؟",
+      "options": [
+        "فين المحطة؟",
+        "إزاي أوصل؟",
+        "الأتوبيس بكام؟",
+        "إنتي منين؟"
+      ],
+      "answer": 0,
+      "why": "Wo ist = فين."
+    },
+    {
+      "id": "p2",
+      "type": "mcq",
+      "q": "links = ؟",
+      "options": [
+        "يمين",
+        "شمال",
+        "على طول",
+        "هناك"
+      ],
+      "answer": 1,
+      "why": "links = شمال"
+    },
+    {
+      "id": "p3",
+      "type": "mcq",
+      "q": "rechts = ؟",
+      "options": [
+        "يمين",
+        "شمال",
+        "على طول",
+        "هناك"
+      ],
+      "answer": 0,
+      "why": "rechts = يمين"
+    },
+    {
+      "id": "p4",
+      "type": "mcq",
+      "q": "geradeaus = ؟",
+      "options": [
+        "يمين",
+        "شمال",
+        "على طول",
+        "هناك"
+      ],
+      "answer": 2,
+      "why": "geradeaus = على طول"
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "q": "Wie komme ich ___ Bahnhof? (zum / zur)",
+      "answer": "zum",
+      "why": "der Bahnhof → zum"
+    },
+    {
+      "id": "p6",
+      "type": "fill",
+      "q": "Wie komme ich ___ Post? (zum / zur)",
+      "answer": "zur",
+      "why": "die Post → zur"
+    },
+    {
+      "id": "p7",
+      "type": "fill",
+      "q": "Gehen Sie ___. (على طول)",
+      "answer": "geradeaus",
+      "why": "geradeaus = على طول"
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "q": "Gehen Sie geradeaus, ___ links.",
+      "options": [
+        "dann",
+        "wo",
+        "wer",
+        "gern"
+      ],
+      "answer": 0,
+      "why": "dann = وبعدين"
+    },
+    {
+      "id": "p9",
+      "type": "order",
+      "q": "رتّبي السؤال: «فين الصيدلية؟»",
+      "words": [
+        "Wo",
+        "ist",
+        "die",
+        "Apotheke"
+      ],
+      "answer": "Wo ist die Apotheke",
+      "why": "الفعل ist بعد Wo."
+    },
+    {
+      "id": "p10",
+      "type": "order",
+      "q": "رتّبي الجملة: «روحي شمال»",
+      "words": [
+        "Gehen",
+        "Sie",
+        "links"
+      ],
+      "answer": "Gehen Sie links",
+      "why": "الأمر: الفعل في الأول."
+    },
+    {
+      "id": "p11",
+      "type": "match",
+      "q": "وصّلي كل مكان بمعناه",
+      "pairs": [
+        {
+          "l": "der Bahnhof",
+          "r": "محطة"
+        },
+        {
+          "l": "die Bank",
+          "r": "بنك"
+        },
+        {
+          "l": "die Post",
+          "r": "بوسطة"
+        },
+        {
+          "l": "der Arzt",
+          "r": "دكتور"
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "type": "mcq",
+      "q": "Wo ist die Apotheke?",
+      "options": [
+        "links",
+        "rechts",
+        "geradeaus",
+        "dort"
+      ],
+      "answer": 1,
+      "why": "Die Apotheke ist rechts.",
+      "passage": "Gehen Sie geradeaus. Dann gehen Sie links. Die Apotheke ist rechts."
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "q": "Wie komme ich ___ Bank?",
+      "options": [
+        "zum",
+        "zur",
+        "zu",
+        "mit"
+      ],
+      "answer": 1,
+      "why": "die Bank → zur"
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "q": "Ich gehe ___ Arzt.",
+      "options": [
+        "zum",
+        "zur",
+        "zu",
+        "mit"
+      ],
+      "answer": 0,
+      "why": "der Arzt → zum"
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "q": "Wie komme ich ___ Apotheke? (zum / zur)",
+      "answer": "zur",
+      "why": "die Apotheke → zur"
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "q": "Gehen Sie ___. (يمين)",
+      "answer": "rechts",
+      "why": "rechts = يمين"
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "q": "Ich fahre mit ___ Bus.",
+      "options": [
+        "dem",
+        "der",
+        "den",
+        "das"
+      ],
+      "answer": 0,
+      "why": "der Bus → mit dem"
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "q": "Ich fahre mit ___ U-Bahn.",
+      "options": [
+        "dem",
+        "der",
+        "den",
+        "das"
+      ],
+      "answer": 1,
+      "why": "die U-Bahn → mit der"
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "q": "رتّبي السؤال: «فين البنك؟»",
+      "words": [
+        "Wo",
+        "ist",
+        "die",
+        "Bank"
+      ],
+      "answer": "Wo ist die Bank",
+      "why": "الفعل ist بعد Wo."
+    },
+    {
+      "id": "t8",
+      "type": "order",
+      "q": "رتّبي الجملة: «اركبي الأتوبيس»",
+      "words": [
+        "Nehmen",
+        "Sie",
+        "den",
+        "Bus"
+      ],
+      "answer": "Nehmen Sie den Bus",
+      "why": "الأمر: الفعل في الأول."
+    },
+    {
+      "id": "t9",
+      "type": "match",
+      "q": "وصّلي كل كلمة بمعناها",
+      "pairs": [
+        {
+          "l": "links",
+          "r": "شمال"
+        },
+        {
+          "l": "rechts",
+          "r": "يمين"
+        },
+        {
+          "l": "geradeaus",
+          "r": "على طول"
+        },
+        {
+          "l": "dort",
+          "r": "هناك"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "mcq",
+      "q": "Wohin fährt {name}?",
+      "options": [
+        "zur Bank",
+        "zum Arzt",
+        "zur Post",
+        "zum Bahnhof"
+      ],
+      "answer": 0,
+      "why": "{name} fährt zur Bank.",
+      "passage": "{name} fährt mit dem Bus zur Bank. Gehen Sie geradeaus, dann links. Die Apotheke ist rechts."
+    }
+  ],
+  "writing": {
+    "prompt_ar": "اكتبي 4 جمل تشرحي بيها لحد إزاي يوصل من بيتك للمحطة أو للبنك.",
+    "example_de": "Gehen Sie geradeaus. Dann gehen Sie links. Der Bahnhof ist rechts. Ich fahre mit dem Bus.",
+    "checklist_ar": [
+      "الأمر: الفعل في الأول",
+      "zum للمذكر وzur للمؤنث",
+      "mit dem / mit der"
+    ]
+  },
+  "paper": {
+    "title_ar": "ورقة: في المدينة",
+    "minutes": 25,
+    "required": false,
+    "sections": [
+      {
+        "type": "copy",
+        "title_ar": "انسخي الكلمات",
+        "words": [
+          "der Bahnhof",
+          "die Apotheke",
+          "die Post",
+          "links",
+          "rechts",
+          "geradeaus"
+        ]
+      },
+      {
+        "type": "complete",
+        "title_ar": "انسخي وكمّلي",
+        "lines": [
+          "Wo ist die Bank?",
+          "Gehen Sie geradeaus.",
+          "Wie komme ich zum ___?"
+        ]
+      },
+      {
+        "type": "free",
+        "title_ar": "الطريق من بيتي",
+        "prompt_ar": "ارسمي خريطة صغيرة من بيتك للمحطة، وبعدين اكتبي الطريق في 4 جمل.",
+        "lines": 5
+      },
+      {
+        "type": "dictation",
+        "title_ar": "إملاء",
+        "words": [
+          "der Arzt",
+          "die Ampel",
+          "dort"
+        ]
+      },
+      {
+        "type": "read",
+        "title_ar": "اقري وسجّلي",
+        "sentences": [
+          "Wo ist der Bahnhof?",
+          "Gehen Sie links.",
+          "Ich fahre mit dem Bus.",
+          "Die Bank ist rechts."
+        ]
+      }
+    ],
+    "check_ar": [
+      "الأمر: الفعل في الأول",
+      "zum / zur صح"
+    ]
+  }
+}

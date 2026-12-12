@@ -1,0 +1,514 @@
+{
+  "id": "a1-1-u1",
+  "level": "A1.1",
+  "title_de": "Hallo! Ich bin {name}",
+  "title_ar": "أهلاً! أنا {name}",
+  "minutes": 25,
+  "goal_ar": "تسلّمي على الناس، وتعرّفي بنفسك، وتسألي «اسمك إيه؟» و«منين إنتي؟» بجمل صح.",
+  "vocab": [
+    {
+      "de": "Hallo",
+      "ar": "أهلاً",
+      "ex_de": "Hallo, ich bin {name}.",
+      "ex_ar": "أهلاً، أنا {name}."
+    },
+    {
+      "de": "Guten Morgen",
+      "ar": "صباح الخير",
+      "ex_de": "Guten Morgen, {name}!",
+      "ex_ar": "صباح الخير يا {name}!"
+    },
+    {
+      "de": "Guten Tag",
+      "ar": "نهارك سعيد (بعد الضهر)",
+      "ex_de": "Guten Tag, Frau Müller.",
+      "ex_ar": "نهارك سعيد يا مدام مولر."
+    },
+    {
+      "de": "Guten Abend",
+      "ar": "مساء الخير",
+      "ex_de": "Guten Abend, {child}.",
+      "ex_ar": "مساء الخير يا {child}."
+    },
+    {
+      "de": "Tschüss",
+      "ar": "سلام (بين الأصحاب)",
+      "ex_de": "Tschüss, bis morgen!",
+      "ex_ar": "سلام، لحد بكره!"
+    },
+    {
+      "de": "Auf Wiedersehen",
+      "ar": "مع السلامة (رسمي)",
+      "ex_de": "Auf Wiedersehen!",
+      "ex_ar": "مع السلامة!"
+    },
+    {
+      "de": "Danke",
+      "ar": "شكراً",
+      "ex_de": "Danke schön!",
+      "ex_ar": "شكراً جزيلاً!"
+    },
+    {
+      "de": "Bitte",
+      "ar": "من فضلك / العفو",
+      "ex_de": "Bitte schön.",
+      "ex_ar": "اتفضلي / العفو."
+    },
+    {
+      "de": "Entschuldigung",
+      "ar": "آسفة / لو سمحت",
+      "ex_de": "Entschuldigung, wie bitte?",
+      "ex_ar": "لو سمحت، بتقول إيه؟"
+    },
+    {
+      "de": "Wie geht's?",
+      "ar": "عاملة إيه؟",
+      "ex_de": "Hallo! Wie geht's?",
+      "ex_ar": "أهلاً! عاملة إيه؟"
+    },
+    {
+      "de": "Gut",
+      "ar": "كويس",
+      "ex_de": "Mir geht's gut, danke.",
+      "ex_ar": "أنا كويسة، شكراً."
+    },
+    {
+      "de": "heißen",
+      "ar": "اسمه / اسمها",
+      "ex_de": "Ich heiße {name}.",
+      "ex_ar": "اسمي {name}."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "text",
+      "title_ar": "إمتى أقول إيه؟",
+      "body_ar": "في الألماني التحية بتتغير حسب الوقت:\n• Guten Morgen للصبح لحد حوالي 11.\n• Guten Tag من الضهر لحد العصر، وهي التحية الرسمية العادية.\n• Guten Abend بعد المغرب.\n• Hallo للكل في أي وقت، وبتتقال بين الناس العادية.",
+      "examples": [
+        [
+          "Guten Morgen!",
+          "صباح الخير!"
+        ],
+        [
+          "Guten Tag!",
+          "نهارك سعيد!"
+        ],
+        [
+          "Guten Abend!",
+          "مساء الخير!"
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "الفعل الأهم: sein (يكون)",
+      "body_ar": "في العربي بنقول «أنا معلمة» من غير فعل. في الألماني لازم فعل اسمه sein، وبيتغير حسب الشخص. احفظيه كده زي ما هو:",
+      "table": [
+        [
+          "ich bin",
+          "أنا (بكون)"
+        ],
+        [
+          "du bist",
+          "إنتي"
+        ],
+        [
+          "er / sie / es ist",
+          "هو / هي / ده"
+        ],
+        [
+          "wir sind",
+          "إحنا"
+        ],
+        [
+          "ihr seid",
+          "إنتو"
+        ],
+        [
+          "sie / Sie sind",
+          "هم / حضرتك (رسمي)"
+        ]
+      ],
+      "examples": [
+        [
+          "Ich bin {name}.",
+          "أنا {name}."
+        ],
+        [
+          "Karim ist hier.",
+          "كريم هنا."
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "ترتيب الجملة: الفعل في المكان التاني",
+      "body_ar": "أهم قاعدة في الألماني: الفعل بيبقى دايماً في المكان التاني في الجملة.\nالمكان الأول: الشخص (أنا / إنتي / {name}). التاني: الفعل. وبعدهم الباقي.",
+      "table": [
+        [
+          "Ich | komme | aus Ägypten.",
+          "1 شخص | 2 فعل | 3 الباقي"
+        ],
+        [
+          "Ich | wohne | in Deutschland.",
+          "أنا باسكن في ألمانيا"
+        ],
+        [
+          "Ich | heiße | {name}.",
+          "اسمي {name}"
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "أسئلة بكلمة السؤال (W-Fragen)",
+      "body_ar": "كلمة السؤال في الأول، والفعل بعدها على طول:",
+      "table": [
+        [
+          "Wie heißt du?",
+          "اسمك إيه؟"
+        ],
+        [
+          "Woher kommst du?",
+          "منين إنتي؟"
+        ],
+        [
+          "Wo wohnst du?",
+          "بتسكني فين؟"
+        ]
+      ]
+    },
+    {
+      "kind": "tip",
+      "title_ar": "du ولا Sie؟",
+      "body_ar": "مع الأصحاب والأطفال بنقول du. مع الغريب أو الموظف أو الدكتور بنقول Sie (بحرف كبير). في الشغل والمكاتب استخدمي Sie لحد ما الطرف التاني يعرض عليكي du."
+    }
+  ],
+  "reading": {
+    "de": "Das ist {name}. {name} kommt aus {origin}. {He_She} wohnt jetzt in Deutschland. {He_She} hat einen Sohn. Er heißt {child}.",
+    "ar": "دي {name}. {name} جاية من {origin_ar}. بتسكن دلوقتي في ألمانيا. عندها ابن. اسمه {child}."
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "q": "إزاي بتقولي «صباح الخير» بالألماني؟",
+      "options": [
+        "Guten Abend",
+        "Guten Morgen",
+        "Tschüss",
+        "Danke"
+      ],
+      "answer": 1,
+      "why": "Morgen = الصبح."
+    },
+    {
+      "id": "p2",
+      "type": "mcq",
+      "q": "الساعة 8 بالليل وقابلتي جارتك. بتقولي:",
+      "options": [
+        "Guten Morgen",
+        "Guten Abend",
+        "Danke",
+        "Entschuldigung"
+      ],
+      "answer": 1,
+      "why": "Abend = المساء."
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "q": "Ich ___ {name}. (sein)",
+      "answer": "bin",
+      "why": "ich bin"
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "q": "Karim ___ hier. (sein)",
+      "answer": "ist",
+      "why": "er ist"
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "q": "Wir ___ in Deutschland. (sein)",
+      "answer": "sind",
+      "why": "wir sind"
+    },
+    {
+      "id": "p6",
+      "type": "fill",
+      "q": "Du ___ aus {origin}. (sein)",
+      "answer": "bist",
+      "why": "du bist"
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "q": "رتّبي الكلمات في جملة صح",
+      "words": [
+        "Ich",
+        "komme",
+        "aus",
+        "Ägypten"
+      ],
+      "answer": "Ich komme aus Ägypten",
+      "why": "الفعل في المكان التاني: Ich komme ..."
+    },
+    {
+      "id": "p8",
+      "type": "order",
+      "q": "رتّبي السؤال: «اسمك إيه؟»",
+      "words": [
+        "Wie",
+        "heißt",
+        "du"
+      ],
+      "answer": "Wie heißt du",
+      "why": "كلمة السؤال + الفعل + du."
+    },
+    {
+      "id": "p9",
+      "type": "match",
+      "q": "وصّلي كل كلمة بمعناها",
+      "pairs": [
+        {
+          "l": "Hallo",
+          "r": "أهلاً"
+        },
+        {
+          "l": "Danke",
+          "r": "شكراً"
+        },
+        {
+          "l": "Tschüss",
+          "r": "سلام"
+        },
+        {
+          "l": "Bitte",
+          "r": "من فضلك"
+        }
+      ]
+    },
+    {
+      "id": "p10",
+      "type": "fill",
+      "say": "Danke",
+      "fallback_ar": "شكراً",
+      "q": "اسمعي واكتبي الكلمة",
+      "answer": "Danke",
+      "caseMatters": true,
+      "why": "Danke = شكراً"
+    },
+    {
+      "id": "p11",
+      "type": "mcq",
+      "passage": "Das ist {name}. {name} kommt aus {origin}. {He_She} wohnt jetzt in Deutschland. {He_She} hat einen Sohn. Er heißt {child}.",
+      "q": "Woher kommt {name}?",
+      "options": [
+        "aus Deutschland",
+        "aus {origin}",
+        "aus Syrien",
+        "aus Italien"
+      ],
+      "answer": 1,
+      "why": "kommt aus {origin} = جاية من {origin_ar}."
+    },
+    {
+      "id": "p12",
+      "type": "mcq",
+      "passage": "Das ist {name}. {name} kommt aus {origin}. {He_She} wohnt jetzt in Deutschland. {He_She} hat einen Sohn. Er heißt {child}.",
+      "q": "Wie heißt der Sohn?",
+      "options": [
+        "{name}",
+        "{child}",
+        "Ahmed",
+        "Tim"
+      ],
+      "answer": 1,
+      "why": "Er heißt {child}."
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "q": "إزاي بتقولي «مع السلامة» بشكل رسمي؟",
+      "options": [
+        "Auf Wiedersehen",
+        "Guten Morgen",
+        "Hallo",
+        "Bitte"
+      ],
+      "answer": 0,
+      "why": "Auf Wiedersehen = مع السلامة (رسمي)."
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "q": "حد قالك: Danke! بترُدّي:",
+      "options": [
+        "Guten Tag",
+        "Bitte",
+        "Tschüss",
+        "Ich bin"
+      ],
+      "answer": 1,
+      "why": "Bitte = العفو."
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "q": "Sie ___ aus {origin}. (sein)",
+      "answer": "ist",
+      "why": "sie ist"
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "q": "Du ___ in Deutschland. (sein)",
+      "answer": "bist",
+      "why": "du bist"
+    },
+    {
+      "id": "t5",
+      "type": "fill",
+      "q": "Wir ___ aus {origin}. (sein)",
+      "answer": "sind",
+      "why": "wir sind"
+    },
+    {
+      "id": "t6",
+      "type": "fill",
+      "q": "اكتبي بالألماني: «اسمي {name}»",
+      "answer": "Ich heiße {name}",
+      "caseMatters": true,
+      "why": "Ich heiße {name}."
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "q": "رتّبي السؤال: «منين إنتي؟»",
+      "words": [
+        "Woher",
+        "kommst",
+        "du"
+      ],
+      "answer": "Woher kommst du",
+      "why": "Woher + kommst + du"
+    },
+    {
+      "id": "t8",
+      "type": "order",
+      "q": "رتّبي الجملة: «أنا باسكن في ألمانيا»",
+      "words": [
+        "Ich",
+        "wohne",
+        "in",
+        "Deutschland"
+      ],
+      "answer": "Ich wohne in Deutschland",
+      "why": "الفعل في المكان التاني."
+    },
+    {
+      "id": "t9",
+      "type": "match",
+      "q": "وصّلي كل كلمة بمعناها",
+      "pairs": [
+        {
+          "l": "Guten Morgen",
+          "r": "صباح الخير"
+        },
+        {
+          "l": "Guten Abend",
+          "r": "مساء الخير"
+        },
+        {
+          "l": "Entschuldigung",
+          "r": "لو سمحت"
+        },
+        {
+          "l": "Gut",
+          "r": "كويس"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "mcq",
+      "passage": "Das ist {name}. {name} kommt aus {origin}. {He_She} wohnt jetzt in Deutschland. {He_She} hat einen Sohn. Er heißt {child}.",
+      "q": "Wo wohnt {name} jetzt?",
+      "options": [
+        "in {origin}",
+        "in Deutschland",
+        "in der Schule",
+        "in Syrien"
+      ],
+      "answer": 1,
+      "why": "wohnt jetzt in Deutschland."
+    }
+  ],
+  "writing": {
+    "prompt_ar": "اكتبي 3 جمل بالألماني: اسمك، منين إنتي، واسم ابنك.",
+    "example_de": "Ich heiße {name}. Ich komme aus {origin}. Mein Sohn heißt {child}.",
+    "checklist_ar": [
+      "الفعل في المكان التاني",
+      "الأسماء والأعلام بحرف كبير",
+      "كل جملة بتنتهي بنقطة"
+    ]
+  },
+  "paper": {
+    "title_ar": "ورقة التحيات والتعريف",
+    "minutes": 20,
+    "required": true,
+    "about_ar": "اكتبي التحيات والتعريف بنفسك بإيدك، وبعدين اقريهم بصوت عالي.",
+    "sections": [
+      {
+        "type": "copy",
+        "title_ar": "انسخي التحيات",
+        "words": [
+          "Hallo",
+          "Guten Morgen",
+          "Guten Tag",
+          "Danke",
+          "Bitte",
+          "Entschuldigung"
+        ]
+      },
+      {
+        "type": "complete",
+        "title_ar": "كمّلي عن نفسك",
+        "lines": [
+          "Hallo, ich heiße {name}.",
+          "Ich komme aus {origin}.",
+          "Mein Sohn heißt ___."
+        ]
+      },
+      {
+        "type": "dictation",
+        "title_ar": "إملاء",
+        "words": [
+          "Guten Abend",
+          "Tschüss",
+          "Auf Wiedersehen",
+          "heißen"
+        ]
+      },
+      {
+        "type": "read",
+        "title_ar": "اقري وسجّلي",
+        "sentences": [
+          "Guten Morgen! Ich heiße {name}.",
+          "Wie geht's? Gut, danke.",
+          "Entschuldigung, wie bitte?",
+          "Danke und bis morgen!"
+        ]
+      }
+    ],
+    "check_ar": [
+      "الأسماء والأعلام بحرف كبير",
+      "كل جملة بتنتهي بنقطة"
+    ]
+  }
+}

@@ -1,0 +1,466 @@
+{
+  "id": "b1-2-u4",
+  "level": "B1.2",
+  "title_de": "Hören und Sprechen",
+  "title_ar": "الاستماع والمحادثة (استراتيجية الامتحان)",
+  "minutes": 45,
+  "goal_ar": "تفهمي الرسائل الصوتية والإعلانات، وتحضّري جمل جاهزة للمحادثة الشفوية (تعارف، موضوع، تخطيط مشترك).",
+  "vocab": [
+    {
+      "de": "Meiner Meinung nach ...",
+      "ar": "في رأيي ...",
+      "ex_de": "Meiner Meinung nach ist Sport wichtig.",
+      "ex_ar": "في رأيي الرياضة مهمة."
+    },
+    {
+      "de": "Ich bin der Meinung, dass ...",
+      "ar": "أنا أرى إن ...",
+      "ex_de": "Ich bin der Meinung, dass das gut ist.",
+      "ex_ar": "أنا أرى إن ده كويس."
+    },
+    {
+      "de": "Einerseits ..., andererseits ...",
+      "ar": "من ناحية ... ومن ناحية تانية ...",
+      "ex_de": "Einerseits ist es teuer, andererseits ist es bequem.",
+      "ex_ar": "من ناحية غالي، ومن ناحية مريح."
+    },
+    {
+      "de": "Ich stimme Ihnen zu.",
+      "ar": "أوافق حضرتك.",
+      "ex_de": "Ich stimme Ihnen zu.",
+      "ex_ar": "أوافق حضرتك."
+    },
+    {
+      "de": "Da bin ich anderer Meinung.",
+      "ar": "أنا رأيي مختلف.",
+      "ex_de": "Da bin ich anderer Meinung.",
+      "ex_ar": "أنا رأيي مختلف هنا."
+    },
+    {
+      "de": "Wie wäre es mit ...?",
+      "ar": "إيه رأيك في ...؟",
+      "ex_de": "Wie wäre es mit einem Ausflug?",
+      "ex_ar": "إيه رأيك في خروجة؟"
+    },
+    {
+      "de": "Was halten Sie davon?",
+      "ar": "إيه رأي حضرتك؟",
+      "ex_de": "Was halten Sie davon?",
+      "ex_ar": "إيه رأي حضرتك في ده؟"
+    },
+    {
+      "de": "Zum Beispiel ...",
+      "ar": "مثلاً ...",
+      "ex_de": "Zum Beispiel Obst und Gemüse.",
+      "ex_ar": "مثلاً فواكه وخضار."
+    },
+    {
+      "de": "Können Sie das bitte wiederholen?",
+      "ar": "ممكن حضرتك تعيد؟",
+      "ex_de": "Entschuldigung, können Sie das bitte wiederholen?",
+      "ex_ar": "لو سمحت ممكن تعيد؟"
+    },
+    {
+      "de": "Ich habe das nicht verstanden.",
+      "ar": "ما فهمتش.",
+      "ex_de": "Entschuldigung, ich habe das nicht verstanden.",
+      "ex_ar": "آسفة، ما فهمتش."
+    },
+    {
+      "de": "Ich komme aus ... und wohne seit ... in ...",
+      "ar": "أنا من ... وساكنة من ... في ...",
+      "ex_de": "Ich komme aus Ägypten und wohne seit fünf Jahren in Eichwalde.",
+      "ex_ar": "أنا من مصر وساكنة من خمس سنين في إيشفالده."
+    },
+    {
+      "de": "Vielen Dank für Ihre Aufmerksamkeit.",
+      "ar": "شكراً لانتباهكم.",
+      "ex_de": "Vielen Dank für Ihre Aufmerksamkeit.",
+      "ex_ar": "شكراً لانتباهكم."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "rule",
+      "title_ar": "امتحان المحادثة: 3 أجزاء",
+      "body_ar": "التعارف (تحكي عن نفسك)، حديث عن موضوع (تعرضي تجربتك ورأيك)، وتخطيط مشترك (بتتفقي مع الممتحن/الشريك على حاجة). التفاصيل الدقيقة تتأكد من مركز الامتحان.",
+      "table": [
+        [
+          "1) Kontaktaufnahme",
+          "اسم، بلد، سكن، شغل، عيلة، هوايات"
+        ],
+        [
+          "2) Thema präsentieren",
+          "مقدمة + تجربتك + رأيك + مزايا/عيوب + ختام"
+        ],
+        [
+          "3) Gemeinsam planen",
+          "اقتراح، موافقة، اقتراح بديل، اتفاق"
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "جمل ما بتفشليش بيها",
+      "body_ar": "احفظي جمل المقدمة والرأي والموافقة والاعتراض والتوضيح. حتى لو نسيتي كلمة، قولي: «Wie sagt man ...?» أو اشرحي بكلمات تانية.",
+      "table": [
+        [
+          "المقدمة",
+          "Ich möchte über das Thema ... sprechen."
+        ],
+        [
+          "الرأي",
+          "Meiner Meinung nach ... / Ich finde, dass ..."
+        ],
+        [
+          "الموافقة",
+          "Da stimme ich Ihnen zu."
+        ],
+        [
+          "الاعتراض",
+          "Da bin ich anderer Meinung, weil ..."
+        ],
+        [
+          "لو ما فهمتيش",
+          "Können Sie das bitte wiederholen?"
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "الاستماع: خطة",
+      "body_ar": "1) اقرئي الأسئلة قبل ما الصوت يبدأ. 2) اكتبي كلمات مفتاحية وأرقام وأوقات وأسماء. 3) ما توقفيش عند كلمة ما فهمتهاش. 4) الإعلانات بتصحّح نفسها: «nicht um ... sondern um ...». السؤال غالباً على المعلومة الأخيرة.",
+      "table": [
+        [
+          "Zahlen",
+          "dreißig = 30 · dreizehn = 13"
+        ],
+        [
+          "Korrektur",
+          "nicht ... sondern ... = الأخير هو الصح"
+        ],
+        [
+          "Wiederholung",
+          "غالباً هتسمعي النص مرتين"
+        ]
+      ]
+    },
+    {
+      "kind": "tip",
+      "title_ar": "الصوت هنا بصوت الجهاز",
+      "body_ar": "الاستماع في المنصة بصوت الجهاز (للتدريب). لما تحلّي نموذج telc رسمي، استخدمي ملفاته الصوتية لأنها أقرب للامتحان الحقيقي."
+    }
+  ],
+  "reading": {
+    "de": "Ich heiße {name}. Ich komme aus {origin} und wohne seit einigen Jahren in Deutschland. Ich arbeite und lerne Deutsch, weil ich die Prüfung bestehen möchte. Meine Hobbys sind Kochen und Spazierengehen.",
+    "ar": "اسمي {name}. أنا من {origin_ar} وساكنة في ألمانيا من كام سنة. باشتغل وباتعلم ألماني لأني عايزة أنجح في الامتحان. هواياتي الطبخ والمشي."
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "q": "Wann ist der neue Termin?",
+      "options": [
+        "Donnerstag, 10:30 Uhr",
+        "Dienstag, 10:30 Uhr",
+        "Donnerstag, 13:00 Uhr",
+        "Mittwoch, 10:00 Uhr"
+      ],
+      "answer": 0,
+      "why": "Der neue Termin ist am Donnerstag um zehn Uhr dreißig.",
+      "listen": "Guten Tag, hier ist die Praxis von Doktor Weber. Ihr Termin am Dienstag muss leider verschoben werden. Der neue Termin ist am Donnerstag um zehn Uhr dreißig. Bitte bestätigen Sie den Termin telefonisch bis morgen Mittag."
+    },
+    {
+      "id": "p2",
+      "type": "mcq",
+      "q": "Was soll die Patientin tun?",
+      "options": [
+        "Den Termin telefonisch bestätigen",
+        "In die Praxis kommen",
+        "Eine E-Mail schreiben",
+        "Nichts tun"
+      ],
+      "answer": 0,
+      "why": "Bitte bestätigen Sie den Termin telefonisch.",
+      "listen": "Guten Tag, hier ist die Praxis von Doktor Weber. Ihr Termin am Dienstag muss leider verschoben werden. Der neue Termin ist am Donnerstag um zehn Uhr dreißig. Bitte bestätigen Sie den Termin telefonisch bis morgen Mittag."
+    },
+    {
+      "id": "p3",
+      "type": "mcq",
+      "q": "Wann fährt der Zug ab?",
+      "options": [
+        "14:25 Uhr",
+        "14:05 Uhr",
+        "14:20 Uhr",
+        "15:25 Uhr"
+      ],
+      "answer": 0,
+      "why": "... sondern um vierzehn Uhr fünfundzwanzig.",
+      "listen": "Achtung an Gleis drei. Der Zug nach Hamburg hat zwanzig Minuten Verspätung. Er fährt nicht um vierzehn Uhr fünf, sondern um vierzehn Uhr fünfundzwanzig ab. Wir bitten um Entschuldigung."
+    },
+    {
+      "id": "p4",
+      "type": "mcq",
+      "q": "Wo treffen sich Lena und Tom?",
+      "options": [
+        "Im Park",
+        "Im Café",
+        "Bei Tom",
+        "Im Kino"
+      ],
+      "answer": 0,
+      "why": "... nicht im Café, sondern im Park.",
+      "listen": "Hallo Tom, hier ist Lena. Wir treffen uns heute nicht im Café, sondern im Park, weil das Wetter so schön ist. Ich bringe etwas zu essen mit. Kannst du Getränke mitbringen? Bis später!"
+    },
+    {
+      "id": "p5",
+      "type": "mcq",
+      "q": "Was soll Tom mitbringen?",
+      "options": [
+        "Getränke",
+        "Essen",
+        "Ein Buch",
+        "Nichts"
+      ],
+      "answer": 0,
+      "why": "Kannst du Getränke mitbringen?",
+      "listen": "Hallo Tom, hier ist Lena. Wir treffen uns heute nicht im Café, sondern im Park, weil das Wetter so schön ist. Ich bringe etwas zu essen mit. Kannst du Getränke mitbringen? Bis später!"
+    },
+    {
+      "id": "p6",
+      "type": "mcq",
+      "q": "Du hast etwas nicht verstanden. Was sagst du?",
+      "options": [
+        "Entschuldigung, können Sie das bitte wiederholen?",
+        "Was?",
+        "Das ist falsch.",
+        "Ja, ja."
+      ],
+      "answer": 0,
+      "why": "جملة مهذّبة وجاهزة."
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "q": "رتّبي: «في رأيي الرياضة مهمة»",
+      "words": [
+        "Meiner",
+        "Meinung",
+        "nach",
+        "ist",
+        "Sport",
+        "wichtig"
+      ],
+      "answer": "Meiner Meinung nach ist Sport wichtig",
+      "why": "بعد Meiner Meinung nach الفعل على طول."
+    },
+    {
+      "id": "p8",
+      "type": "order",
+      "q": "رتّبي: «إيه رأيك لو نتقابل الساعة 4؟»",
+      "words": [
+        "Wie",
+        "wäre",
+        "es,",
+        "wenn",
+        "wir",
+        "uns",
+        "um",
+        "vier",
+        "Uhr",
+        "treffen"
+      ],
+      "answer": "Wie wäre es, wenn wir uns um vier Uhr treffen",
+      "why": "treffen في الآخر."
+    },
+    {
+      "id": "p9",
+      "type": "fill",
+      "q": "Ich bin der ___, dass Sport wichtig ist. (رأي)",
+      "answer": "Meinung",
+      "why": "der Meinung sein",
+      "caseMatters": true
+    },
+    {
+      "id": "p10",
+      "type": "match",
+      "q": "وصّلي الجملة بوظيفتها",
+      "pairs": [
+        {
+          "l": "Da stimme ich Ihnen zu.",
+          "r": "موافقة"
+        },
+        {
+          "l": "Da bin ich anderer Meinung.",
+          "r": "اعتراض"
+        },
+        {
+          "l": "Wie wäre es mit ...?",
+          "r": "اقتراح"
+        },
+        {
+          "l": "Zum Beispiel ...",
+          "r": "مثال"
+        }
+      ]
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "q": "Welche Zahl hörst du? «dreißig»",
+      "options": [
+        "30",
+        "13",
+        "3",
+        "300"
+      ],
+      "answer": 0,
+      "why": "dreißig = 30",
+      "listen": "Der Kurs kostet dreißig Euro.",
+      "plays": 2
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "q": "Wann schließt das Geschäft heute?",
+      "options": [
+        "17 Uhr",
+        "15 Uhr",
+        "19 Uhr",
+        "20 Uhr"
+      ],
+      "answer": 0,
+      "why": "... schon um siebzehn Uhr.",
+      "listen": "Liebe Kunden, unser Geschäft schließt heute wegen einer Inventur schon um siebzehn Uhr. Morgen sind wir wie gewohnt ab neun Uhr für Sie da."
+    },
+    {
+      "id": "t3",
+      "type": "mcq",
+      "q": "Warum schließt das Geschäft früher?",
+      "options": [
+        "Wegen einer Inventur",
+        "Wegen Regen",
+        "Wegen eines Festes",
+        "Wegen Urlaub"
+      ],
+      "answer": 0,
+      "why": "wegen einer Inventur",
+      "listen": "Liebe Kunden, unser Geschäft schließt heute wegen einer Inventur schon um siebzehn Uhr. Morgen sind wir wie gewohnt ab neun Uhr für Sie da."
+    },
+    {
+      "id": "t4",
+      "type": "mcq",
+      "q": "Wann ist der Zug jetzt?",
+      "options": [
+        "Er hat zwanzig Minuten Verspätung.",
+        "Er ist pünktlich.",
+        "Er fällt aus.",
+        "Er fährt früher."
+      ],
+      "answer": 0,
+      "why": "Verspätung = تأخير",
+      "listen": "Achtung an Gleis drei. Der Zug nach Hamburg hat zwanzig Minuten Verspätung. Er fährt nicht um vierzehn Uhr fünf, sondern um vierzehn Uhr fünfundzwanzig ab. Wir bitten um Entschuldigung."
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "q": "Du möchtest eine Meinung sagen. Was passt?",
+      "options": [
+        "Meiner Meinung nach ist das sehr nützlich.",
+        "Ich weiß nicht.",
+        "Das stimmt nicht!",
+        "Nein."
+      ],
+      "answer": 0,
+      "why": "جملة رأي مهذّبة."
+    },
+    {
+      "id": "t6",
+      "type": "order",
+      "q": "رتّبي: «أوافق حضرتك»",
+      "words": [
+        "Ich",
+        "stimme",
+        "Ihnen",
+        "zu"
+      ],
+      "answer": "Ich stimme Ihnen zu",
+      "why": "zustimmen منفصل: stimme ... zu."
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "q": "رتّبي: «أنا من مصر وساكنة هنا من خمس سنين»",
+      "words": [
+        "Ich",
+        "komme",
+        "aus",
+        "Ägypten",
+        "und",
+        "wohne",
+        "seit",
+        "fünf",
+        "Jahren",
+        "hier"
+      ],
+      "answer": "Ich komme aus Ägypten und wohne seit fünf Jahren hier",
+      "why": "seit + Dativ: fünf Jahren."
+    },
+    {
+      "id": "t8",
+      "type": "fill",
+      "q": "Entschuldigung, ich habe das nicht ___. (verstanden)",
+      "answer": "verstanden",
+      "why": "verstehen → verstanden"
+    },
+    {
+      "id": "t9",
+      "type": "match",
+      "q": "وصّلي الجملة بمعناها",
+      "pairs": [
+        {
+          "l": "Was halten Sie davon?",
+          "r": "إيه رأي حضرتك؟"
+        },
+        {
+          "l": "Zum Beispiel ...",
+          "r": "مثلاً"
+        },
+        {
+          "l": "Ich habe das nicht verstanden.",
+          "r": "ما فهمتش"
+        },
+        {
+          "l": "Meiner Meinung nach ...",
+          "r": "في رأيي"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "mcq",
+      "q": "إيه الأفضل لو ما فهمتيش سؤال الممتحن؟",
+      "options": [
+        "أسأل بأدب: Können Sie das bitte wiederholen?",
+        "أسكت",
+        "أقول Ja",
+        "أضحك"
+      ],
+      "answer": 0,
+      "why": "السؤال المهذّب مش عيب."
+    }
+  ],
+  "writing": {
+    "prompt_ar": "اكتبي نص التعارف اللي هتقوليه في امتحان المحادثة (6 جمل).",
+    "example_de": "Ich heiße {name} und komme aus {origin}. Ich wohne seit einigen Jahren in Deutschland. Ich arbeite im sozialen Bereich. Ich habe einen Sohn. In meiner Freizeit koche ich gern und gehe spazieren. Ich lerne Deutsch, weil ich die Prüfung bestehen möchte.",
+    "checklist_ar": [
+      "اسم وبلد وسكن",
+      "شغل وعيلة",
+      "هوايات",
+      "weil + فعل في الآخر",
+      "جمل قصيرة تقدري تقوليها بسهولة"
+    ]
+  }
+}

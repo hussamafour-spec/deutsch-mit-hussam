@@ -1,0 +1,582 @@
+{
+  "id": "b1-2-u1",
+  "level": "B1.2",
+  "title_de": "Eine E-Mail an Freunde schreiben",
+  "title_ar": "رسالة لصاحبك (غير رسمية)",
+  "minutes": 45,
+  "goal_ar": "تكتبي رسالة امتحان غير رسمية: تحية، 4 نقاط مطلوبة، ختام. وتعرفي تقسّمي وقتك.",
+  "vocab": [
+    {
+      "de": "Liebe Anna, / Lieber Tom,",
+      "ar": "عزيزتي آنا / عزيزي توم",
+      "ex_de": "Liebe Anna, wie geht es dir?",
+      "ex_ar": "عزيزتي آنا، عاملة إيه؟"
+    },
+    {
+      "de": "Vielen Dank für deine Nachricht.",
+      "ar": "شكراً على رسالتك.",
+      "ex_de": "Vielen Dank für deine Nachricht!",
+      "ex_ar": "شكراً على رسالتك!"
+    },
+    {
+      "de": "Ich freue mich auf ...",
+      "ar": "مبسوطة إني هشوف / منتظرة ...",
+      "ex_de": "Ich freue mich auf das Fest.",
+      "ex_ar": "منتظرة الحفلة."
+    },
+    {
+      "de": "Hast du Lust, ... zu ...?",
+      "ar": "عندك رغبة ...؟",
+      "ex_de": "Hast du Lust, ins Kino zu gehen?",
+      "ex_ar": "عايز تروح السينما؟"
+    },
+    {
+      "de": "Wie wäre es, wenn ...?",
+      "ar": "إيه رأيك لو ...؟",
+      "ex_de": "Wie wäre es, wenn wir uns am Sonntag treffen?",
+      "ex_ar": "إيه رأيك نتقابل الأحد؟"
+    },
+    {
+      "de": "Ich schlage vor, dass ...",
+      "ar": "أقترح إن ...",
+      "ex_de": "Ich schlage vor, dass wir früh anfangen.",
+      "ex_ar": "أقترح نبدأ بدري."
+    },
+    {
+      "de": "Leider kann ich nicht kommen, weil ...",
+      "ar": "للأسف مقدرش آجي لأن ...",
+      "ex_de": "Leider kann ich nicht kommen, weil ich arbeiten muss.",
+      "ex_ar": "للأسف مقدرش آجي لأني لازم أشتغل."
+    },
+    {
+      "de": "Entschuldige bitte, dass ...",
+      "ar": "اعذرني إن ...",
+      "ex_de": "Entschuldige bitte, dass ich so spät antworte.",
+      "ex_ar": "اعذرني إني بردّ متأخر."
+    },
+    {
+      "de": "Kannst du mir bitte sagen, ...?",
+      "ar": "ممكن تقولّي ...؟",
+      "ex_de": "Kannst du mir bitte sagen, wann das Fest beginnt?",
+      "ex_ar": "ممكن تقولّي الحفلة بتبدأ إمتى؟"
+    },
+    {
+      "de": "Ich würde gern ...",
+      "ar": "كنت أحب ...",
+      "ex_de": "Ich würde gern etwas mitbringen.",
+      "ex_ar": "كنت أحب أجيب حاجة معايا."
+    },
+    {
+      "de": "Schreib mir bald!",
+      "ar": "ابعتيلي قريب!",
+      "ex_de": "Schreib mir bald!",
+      "ex_ar": "ابعتيلي قريب!"
+    },
+    {
+      "de": "Viele Grüße / Liebe Grüße",
+      "ar": "تحياتي (ختام)",
+      "ex_de": "Viele Grüße, {name}",
+      "ex_ar": "تحياتي، {name}"
+    }
+  ],
+  "learn": [
+    {
+      "kind": "rule",
+      "title_ar": "هيكل الرسالة: 5 أجزاء",
+      "body_ar": "في الامتحان الرسالة ليها شكل ثابت. كل جزء له سطر أو أكتر، وبين الأجزاء سطر فاضي:",
+      "table": [
+        [
+          "1) Anrede",
+          "Liebe Anna,"
+        ],
+        [
+          "2) Einleitung",
+          "Vielen Dank für deine Nachricht. (سطر يربط بالرسالة)"
+        ],
+        [
+          "3) Hauptteil",
+          "كل نقطة مطلوبة في جملة أو اتنين + سبب"
+        ],
+        [
+          "4) Schluss",
+          "Ich freue mich auf ... / Schreib mir bald!"
+        ],
+        [
+          "5) Gruß + Name",
+          "Viele Grüße\n{name}"
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "جمل جاهزة حسب الوظيفة",
+      "body_ar": "بدل ما تفكّري من الصفر، احفظي جملة لكل وظيفة:",
+      "table": [
+        [
+          "شكر",
+          "Vielen Dank für deine Einladung."
+        ],
+        [
+          "دعوة",
+          "Hast du Lust, am Samstag zu kommen?"
+        ],
+        [
+          "قبول",
+          "Ich komme sehr gern."
+        ],
+        [
+          "اعتذار ورفض",
+          "Leider kann ich nicht kommen, weil ich arbeiten muss."
+        ],
+        [
+          "اقتراح",
+          "Wie wäre es, wenn wir uns am Sonntag treffen?"
+        ],
+        [
+          "سؤال",
+          "Kannst du mir bitte sagen, wann das Fest beginnt?"
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "خطّة الـ 30 دقيقة",
+      "body_ar": "5 دقايق: اقرئي المطلوب وحطّي لكل نقطة كلمة مفتاحية. 20 دقيقة: اكتبي. 5 دقايق: راجعي (فعل في آخر الجملة بعد weil، حروف كبيرة للأسماء، du مش Sie، عدد الكلمات).",
+      "table": [
+        [
+          "كل نقطة",
+          "جملة أو اتنين + سبب بـ weil"
+        ],
+        [
+          "لا تنسي",
+          "كل النقاط المطلوبة، حتى لو ببساطة"
+        ],
+        [
+          "عدد الكلمات",
+          "اكتبي أكتر شوية من الحد الأدنى"
+        ]
+      ]
+    },
+    {
+      "kind": "tip",
+      "title_ar": "أخطاء بتخسّر درجات",
+      "body_ar": "1) نقطة مطلوبة ناقصة. 2) خلط du و Sie. 3) الفعل مش في آخر الجملة بعد weil/dass. 4) ما فيش تحية أو ختام. 5) الأسماء بحرف صغير. راجعي الخمسة دول قبل التسليم."
+    }
+  ],
+  "reading": {
+    "de": "Liebe {name},\nich habe am Samstag Geburtstag und möchte ein kleines Fest machen. Hast du Lust zu kommen? Wir treffen uns um 18 Uhr bei mir. Bring bitte etwas zu trinken mit. Ich freue mich auf dich!\nLiebe Grüße\nAnna",
+    "ar": "عزيزتي {name}، يوم السبت عيد ميلادي وعايزة أعمل حفلة صغيرة. عندك رغبة تيجي؟ هنتقابل الساعة 6 عندي. هاتي حاجة للشرب معاكي. منتظراكي! تحياتي، آنا"
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "cloze",
+      "q": "املي الرد على الدعوة",
+      "text": "Liebe Anna,\n[1] Dank für deine Einladung! Ich [2] mich sehr darüber. Leider [3] ich am Samstag nicht kommen, [4] ich arbeiten muss. Wie [5] es mit Sonntag? Viele Grüße\n{name}",
+      "gaps": [
+        {
+          "answer": "Vielen",
+          "options": [
+            "Vielen",
+            "Viele",
+            "Viel"
+          ]
+        },
+        {
+          "answer": "freue",
+          "options": [
+            "freue",
+            "freust",
+            "freuen"
+          ]
+        },
+        {
+          "answer": "kann",
+          "options": [
+            "kann",
+            "kannst",
+            "können"
+          ]
+        },
+        {
+          "answer": "weil",
+          "options": [
+            "weil",
+            "denn",
+            "dass"
+          ]
+        },
+        {
+          "answer": "wäre",
+          "options": [
+            "wäre",
+            "wird",
+            "war"
+          ]
+        }
+      ],
+      "why": "Vielen Dank · ich freue mich · ich kann · weil ... muss · Wie wäre es ..."
+    },
+    {
+      "id": "p2",
+      "type": "mcq",
+      "q": "إيه التحية المناسبة لصاحبتك؟",
+      "options": [
+        "Sehr geehrte Frau Anna,",
+        "Liebe Anna,",
+        "Guten Tag Frau Anna,",
+        "An Anna"
+      ],
+      "answer": 1,
+      "why": "مع الأصحاب: Liebe / Lieber."
+    },
+    {
+      "id": "p3",
+      "type": "mcq",
+      "q": "إيه الختام المناسب لرسالة لصاحبك؟",
+      "options": [
+        "Hochachtungsvoll",
+        "Mit freundlichen Grüßen",
+        "Viele Grüße",
+        "Sehr geehrte Damen und Herren"
+      ],
+      "answer": 2,
+      "why": "Viele Grüße / Liebe Grüße للأصحاب."
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "q": "Vielen ___ für deine Nachricht.",
+      "answer": "Dank",
+      "why": "Vielen Dank",
+      "caseMatters": true
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "q": "Ich freue ___ auf dein Fest. (مع ich)",
+      "answer": "mich",
+      "why": "ich freue mich"
+    },
+    {
+      "id": "p6",
+      "type": "order",
+      "q": "رتّبي: «عندك رغبة تيجي يوم السبت؟»",
+      "words": [
+        "Hast",
+        "du",
+        "Lust,",
+        "am",
+        "Samstag",
+        "zu",
+        "kommen"
+      ],
+      "answer": "Hast du Lust, am Samstag zu kommen",
+      "why": "Hast du Lust, ... zu + Infinitiv."
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "q": "رتّبي: «للأسف مقدرش آجي لأني لازم أشتغل»",
+      "words": [
+        "Leider",
+        "kann",
+        "ich",
+        "nicht",
+        "kommen,",
+        "weil",
+        "ich",
+        "arbeiten",
+        "muss"
+      ],
+      "answer": "Leider kann ich nicht kommen, weil ich arbeiten muss",
+      "why": "muss في آخر الجملة الفرعية."
+    },
+    {
+      "id": "p8",
+      "type": "match",
+      "q": "وصّلي الجملة بوظيفتها",
+      "pairs": [
+        {
+          "l": "Vielen Dank für deine Nachricht.",
+          "r": "شكر"
+        },
+        {
+          "l": "Hast du Lust, ... zu ...?",
+          "r": "دعوة"
+        },
+        {
+          "l": "Wie wäre es, wenn ...?",
+          "r": "اقتراح"
+        },
+        {
+          "l": "Leider kann ich nicht kommen.",
+          "r": "اعتذار / رفض"
+        }
+      ]
+    },
+    {
+      "id": "p9",
+      "type": "mcq",
+      "q": "Wann beginnt das Fest?",
+      "options": [
+        "Um 18 Uhr",
+        "Um 16 Uhr",
+        "Um 20 Uhr",
+        "Am Sonntag"
+      ],
+      "answer": 0,
+      "why": "Wir treffen uns um 18 Uhr bei mir.",
+      "passage": "Liebe {name},\nich habe am Samstag Geburtstag und möchte ein kleines Fest machen. Hast du Lust zu kommen? Wir treffen uns um 18 Uhr bei mir. Bring bitte etwas zu trinken mit. Ich freue mich auf dich!\nLiebe Grüße\nAnna"
+    },
+    {
+      "id": "p10",
+      "type": "mcq",
+      "q": "Was soll {name} mitbringen?",
+      "options": [
+        "Etwas zu trinken",
+        "Etwas zu essen",
+        "Ein Geschenk",
+        "Nichts"
+      ],
+      "answer": 0,
+      "why": "Bring bitte etwas zu trinken mit.",
+      "passage": "Liebe {name},\nich habe am Samstag Geburtstag und möchte ein kleines Fest machen. Hast du Lust zu kommen? Wir treffen uns um 18 Uhr bei mir. Bring bitte etwas zu trinken mit. Ich freue mich auf dich!\nLiebe Grüße\nAnna"
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "cloze",
+      "q": "املي الرسالة",
+      "text": "Lieber Tom,\nvielen Dank [1] deine Nachricht! Ich [2] sehr, dass du mich besuchst. Hast du Lust, am Freitag ins Kino zu [3]? Wir können uns um 19 Uhr [4]. Schreib mir [5]!\nLiebe Grüße\n{name}",
+      "gaps": [
+        {
+          "answer": "für",
+          "options": [
+            "für",
+            "von",
+            "an"
+          ]
+        },
+        {
+          "answer": "freue mich",
+          "options": [
+            "freue mich",
+            "freust dich",
+            "freuen mich"
+          ]
+        },
+        {
+          "answer": "gehen",
+          "options": [
+            "gehen",
+            "gegangen",
+            "geht"
+          ]
+        },
+        {
+          "answer": "treffen",
+          "options": [
+            "treffen",
+            "trifft",
+            "getroffen"
+          ]
+        },
+        {
+          "answer": "bald",
+          "options": [
+            "bald",
+            "früh",
+            "lang"
+          ]
+        }
+      ],
+      "why": "für deine Nachricht · ich freue mich · zu gehen · wir können ... treffen · Schreib mir bald"
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "q": "إيه الجملة اللي بتعتذر؟",
+      "options": [
+        "Leider kann ich nicht kommen.",
+        "Hast du Lust zu kommen?",
+        "Ich freue mich auf dich.",
+        "Vielen Dank für alles."
+      ],
+      "answer": 0,
+      "why": "Leider kann ich nicht ... = اعتذار."
+    },
+    {
+      "id": "t3",
+      "type": "mcq",
+      "q": "إيه الجملة اللي بتقترح؟",
+      "options": [
+        "Wie wäre es, wenn wir ins Kino gehen?",
+        "Ich muss arbeiten.",
+        "Entschuldige bitte.",
+        "Liebe Grüße"
+      ],
+      "answer": 0,
+      "why": "Wie wäre es, wenn ...?"
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "q": "Entschuldige bitte, ___ ich so spät antworte. (إن)",
+      "answer": "dass",
+      "why": "dass + فعل في الآخر"
+    },
+    {
+      "id": "t5",
+      "type": "fill",
+      "q": "Ich schlage ___, dass wir früh anfangen. (أقترح)",
+      "answer": "vor",
+      "why": "vorschlagen: ich schlage ... vor"
+    },
+    {
+      "id": "t6",
+      "type": "order",
+      "q": "رتّبي: «ممكن تقولّي الحفلة بتبدأ إمتى؟»",
+      "words": [
+        "Kannst",
+        "du",
+        "mir",
+        "bitte",
+        "sagen,",
+        "wann",
+        "das",
+        "Fest",
+        "beginnt"
+      ],
+      "answer": "Kannst du mir bitte sagen, wann das Fest beginnt",
+      "why": "beginnt في آخر الجملة الفرعية (wann)."
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "q": "رتّبي: «كنت أحب أجيب حاجة معايا»",
+      "words": [
+        "Ich",
+        "würde",
+        "gern",
+        "etwas",
+        "mitbringen"
+      ],
+      "answer": "Ich würde gern etwas mitbringen",
+      "why": "würde ... gern + Infinitiv في الآخر."
+    },
+    {
+      "id": "t8",
+      "type": "match",
+      "q": "وصّلي الجملة بوظيفتها",
+      "pairs": [
+        {
+          "l": "Ich komme sehr gern.",
+          "r": "قبول"
+        },
+        {
+          "l": "Entschuldige bitte, dass ...",
+          "r": "اعتذار"
+        },
+        {
+          "l": "Ich schlage vor, dass ...",
+          "r": "اقتراح"
+        },
+        {
+          "l": "Schreib mir bald!",
+          "r": "ختام"
+        }
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "mcq",
+      "q": "Wo ist das Fest?",
+      "options": [
+        "Bei Anna",
+        "Im Park",
+        "Im Restaurant",
+        "Im Kino"
+      ],
+      "answer": 0,
+      "why": "Wir treffen uns um 18 Uhr bei mir.",
+      "passage": "Liebe {name},\nich habe am Samstag Geburtstag und möchte ein kleines Fest machen. Hast du Lust zu kommen? Wir treffen uns um 18 Uhr bei mir. Bring bitte etwas zu trinken mit. Ich freue mich auf dich!\nLiebe Grüße\nAnna"
+    },
+    {
+      "id": "t10",
+      "type": "mcq",
+      "q": "Wie endet die Nachricht von Anna?",
+      "options": [
+        "Liebe Grüße",
+        "Mit freundlichen Grüßen",
+        "Hochachtungsvoll",
+        "Guten Tag"
+      ],
+      "answer": 0,
+      "why": "Liebe Grüße.",
+      "passage": "Liebe {name},\nich habe am Samstag Geburtstag und möchte ein kleines Fest machen. Hast du Lust zu kommen? Wir treffen uns um 18 Uhr bei mir. Bring bitte etwas zu trinken mit. Ich freue mich auf dich!\nLiebe Grüße\nAnna"
+    }
+  ],
+  "writing": {
+    "prompt_ar": "ردّي على دعوة صاحبتك آنا (على نمط الامتحان).",
+    "example_de": "Liebe Anna,\nvielen Dank für deine Einladung! Ich freue mich sehr, dass du mich zu deinem Geburtstag eingeladen hast.\nLeider kann ich am Samstag nicht kommen, weil ich arbeiten muss. Das tut mir sehr leid.\nWie wäre es, wenn wir am Sonntag zusammen Kaffee trinken? Ich würde dir gern ein kleines Geschenk mitbringen.\nKannst du mir bitte sagen, ob dir der Sonntag passt?\nViele Grüße\n{name}",
+    "checklist_ar": [
+      "تحية Liebe Anna",
+      "شكر في الأول",
+      "كل النقاط المطلوبة",
+      "weil + فعل في الآخر",
+      "du مش Sie",
+      "Viele Grüße + اسمك"
+    ],
+    "task": {
+      "title_ar": "الرد على دعوة عيد ميلاد",
+      "register": "informal",
+      "min_words": 60,
+      "time_min": 30,
+      "situation_de": "Ihre Freundin Anna hat Sie zu ihrem Geburtstag am Samstag eingeladen. Sie können nicht kommen. Schreiben Sie Anna eine E-Mail.",
+      "situation_ar": "آنا صاحبتك دعتك لعيد ميلادها يوم السبت. مش هتقدري تيجي. اكتبيلها إيميل.",
+      "points": [
+        {
+          "text_de": "Bedanken Sie sich für die Einladung.",
+          "text_ar": "اشكريها على الدعوة",
+          "kw": [
+            "danke",
+            "dank"
+          ]
+        },
+        {
+          "text_de": "Erklären Sie, warum Sie nicht kommen können.",
+          "text_ar": "اشرحي ليه مش جاية",
+          "kw": [
+            "weil",
+            "leider",
+            "muss"
+          ]
+        },
+        {
+          "text_de": "Machen Sie einen Vorschlag für ein anderes Treffen.",
+          "text_ar": "اقترحي ميعاد تاني",
+          "kw": [
+            "wie wäre",
+            "schlage",
+            "vorschlag",
+            "sonntag",
+            "wochenende",
+            "nächste"
+          ]
+        },
+        {
+          "text_de": "Fragen Sie nach einem Geschenk oder bieten Sie etwas an.",
+          "text_ar": "اسألي عن هدية أو اعرضي حاجة",
+          "kw": [
+            "geschenk",
+            "mitbringen",
+            "wünschen",
+            "schenken"
+          ]
+        }
+      ]
+    }
+  }
+}

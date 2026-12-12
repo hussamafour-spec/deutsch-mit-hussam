@@ -1,0 +1,573 @@
+{
+  "id": "a1-1-u5",
+  "level": "A1.1",
+  "title_de": "Zahlen und Alter",
+  "title_ar": "الأرقام والعمر",
+  "minutes": 25,
+  "goal_ar": "تعدّي وتكتبي الأرقام بالألماني، وتقولي عمرك وعمر ابنك ورقم تليفونك.",
+  "vocab": [
+    {
+      "de": "die Zahl",
+      "ar": "الرقم",
+      "ex_de": "Sieben ist eine Zahl.",
+      "ex_ar": "سبعة رقم."
+    },
+    {
+      "de": "null",
+      "ar": "صفر",
+      "ex_de": "Null Grad.",
+      "ex_ar": "صفر درجة."
+    },
+    {
+      "de": "eins",
+      "ar": "واحد",
+      "ex_de": "Eins, zwei, drei!",
+      "ex_ar": "واحد، اتنين، تلاتة!"
+    },
+    {
+      "de": "zwei",
+      "ar": "اتنين",
+      "ex_de": "Ich habe zwei Kinder.",
+      "ex_ar": "عندي طفلين."
+    },
+    {
+      "de": "drei",
+      "ar": "تلاتة",
+      "ex_de": "Das sind drei Bücher.",
+      "ex_ar": "دول تلات كتب."
+    },
+    {
+      "de": "vier",
+      "ar": "أربعة",
+      "ex_de": "Wir sind vier Personen.",
+      "ex_ar": "إحنا أربع أشخاص."
+    },
+    {
+      "de": "fünf",
+      "ar": "خمسة",
+      "ex_de": "Fünf Minuten, bitte.",
+      "ex_ar": "خمس دقايق، لو سمحتي."
+    },
+    {
+      "de": "sechs",
+      "ar": "ستة",
+      "ex_de": "Es ist sechs Uhr.",
+      "ex_ar": "الساعة ستة."
+    },
+    {
+      "de": "sieben",
+      "ar": "سبعة",
+      "ex_de": "Ich habe sieben Euro.",
+      "ex_ar": "معايا سبع يوروهات."
+    },
+    {
+      "de": "acht",
+      "ar": "تمانية",
+      "ex_de": "Das Kind ist acht Jahre alt.",
+      "ex_ar": "الطفل عنده تمان سنين."
+    },
+    {
+      "de": "neun",
+      "ar": "تسعة",
+      "ex_de": "Karim ist neun Jahre alt.",
+      "ex_ar": "كريم عنده تسع سنين."
+    },
+    {
+      "de": "zehn",
+      "ar": "عشرة",
+      "ex_de": "Zehn Euro, bitte.",
+      "ex_ar": "عشرة يورو، لو سمحتي."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "rule",
+      "title_ar": "الأرقام من 0 لـ 12",
+      "body_ar": "احفظيهم بالترتيب واقريهم بصوت عالي. الأرقام دي أساس كل حاجة بعد كده.",
+      "table": [
+        [
+          "null",
+          "0"
+        ],
+        [
+          "eins",
+          "1"
+        ],
+        [
+          "zwei",
+          "2"
+        ],
+        [
+          "drei",
+          "3"
+        ],
+        [
+          "vier",
+          "4"
+        ],
+        [
+          "fünf",
+          "5"
+        ],
+        [
+          "sechs",
+          "6"
+        ],
+        [
+          "sieben",
+          "7"
+        ],
+        [
+          "acht",
+          "8"
+        ],
+        [
+          "neun",
+          "9"
+        ],
+        [
+          "zehn",
+          "10"
+        ],
+        [
+          "elf",
+          "11"
+        ],
+        [
+          "zwölf",
+          "12"
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "من 13 لـ 20",
+      "body_ar": "من 13 لـ 19 بنقول الرقم + zehn. انتبهي: sechs بتبقى sech-zehn وsieben بتبقى sieb-zehn (بيفقدوا حرف).",
+      "table": [
+        [
+          "dreizehn",
+          "13"
+        ],
+        [
+          "vierzehn",
+          "14"
+        ],
+        [
+          "fünfzehn",
+          "15"
+        ],
+        [
+          "sechzehn",
+          "16"
+        ],
+        [
+          "siebzehn",
+          "17"
+        ],
+        [
+          "achtzehn",
+          "18"
+        ],
+        [
+          "neunzehn",
+          "19"
+        ],
+        [
+          "zwanzig",
+          "20"
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "العشرات والأرقام الكبيرة",
+      "body_ar": "العشرات: zwanzig 20، dreißig 30، vierzig 40، fünfzig 50، sechzig 60، siebzig 70، achtzig 80، neunzig 90. ولما يبقى فيه آحاد، بنقول الآحاد الأول: 21 = einundzwanzig (واحد وعشرين).",
+      "table": [
+        [
+          "einundzwanzig",
+          "21"
+        ],
+        [
+          "fünfunddreißig",
+          "35"
+        ],
+        [
+          "achtundvierzig",
+          "48"
+        ],
+        [
+          "neunundneunzig",
+          "99"
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "العمر ورقم التليفون",
+      "body_ar": "بنسأل Wie alt bist du؟ ونجاوب Ich bin … Jahre alt. ورقم التليفون بنقراه رقم رقم.",
+      "table": [
+        [
+          "Wie alt bist du?",
+          "عندك كام سنة؟"
+        ],
+        [
+          "Ich bin dreißig Jahre alt.",
+          "عندي 30 سنة."
+        ],
+        [
+          "Mein Sohn ist neun Jahre alt.",
+          "ابني عنده 9 سنين."
+        ],
+        [
+          "Meine Nummer ist null, eins, fünf, zwei.",
+          "رقمي 0152."
+        ]
+      ]
+    },
+    {
+      "kind": "tip",
+      "title_ar": "الأرقام على التليفون",
+      "body_ar": "على التليفون كتير بيقولوا zwo بدل zwei عشان ما تتلخبطش مع drei."
+    }
+  ],
+  "reading": {
+    "de": "Das ist {name}. {name} hat einen Sohn. Er heißt {child}. {child} ist neun Jahre alt. {name} hat die Nummer null, eins, fünf, zwei, drei.",
+    "ar": "دي {name}. عندها ابن اسمه {child}. {child} عنده تسع سنين. رقم {name} هو 01523."
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "fill",
+      "q": "اكتبي بالألماني: 7",
+      "answer": "sieben",
+      "why": "7 = sieben"
+    },
+    {
+      "id": "p2",
+      "type": "fill",
+      "q": "اكتبي بالألماني: 12",
+      "answer": "zwölf",
+      "why": "12 = zwölf (فيها ö)"
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "q": "اكتبي بالألماني: 15",
+      "answer": "fünfzehn",
+      "why": "fünf + zehn"
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "q": "اكتبي بالألماني: 16",
+      "answer": "sechzehn",
+      "why": "sech + zehn (من غير s التانية)"
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "q": "اكتبي بالألماني: 17",
+      "answer": "siebzehn",
+      "why": "sieb + zehn (من غير en)"
+    },
+    {
+      "id": "p6",
+      "type": "fill",
+      "q": "اكتبي بالألماني: 20",
+      "answer": "zwanzig",
+      "why": "20 = zwanzig"
+    },
+    {
+      "id": "p7",
+      "type": "fill",
+      "q": "اكتبي بالألماني: 21",
+      "answer": "einundzwanzig",
+      "why": "ein + und + zwanzig"
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "q": "fünf = ؟",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "15"
+      ],
+      "answer": 1,
+      "why": "fünf = 5"
+    },
+    {
+      "id": "p9",
+      "type": "mcq",
+      "q": "dreizehn = ؟",
+      "options": [
+        "3",
+        "13",
+        "30",
+        "33"
+      ],
+      "answer": 1,
+      "why": "drei + zehn = 13"
+    },
+    {
+      "id": "p10",
+      "type": "mcq",
+      "q": "Wie alt bist du? إجابة صح:",
+      "options": [
+        "Ich wohne in Berlin.",
+        "Ich bin dreißig Jahre alt.",
+        "Ich komme aus Syrien.",
+        "Ich heiße Karim."
+      ],
+      "answer": 1,
+      "why": "السؤال عن العمر: Ich bin … Jahre alt."
+    },
+    {
+      "id": "p11",
+      "type": "match",
+      "q": "وصّلي كل رقم بكلمته",
+      "pairs": [
+        {
+          "l": "acht",
+          "r": "8"
+        },
+        {
+          "l": "vier",
+          "r": "4"
+        },
+        {
+          "l": "zehn",
+          "r": "10"
+        },
+        {
+          "l": "elf",
+          "r": "11"
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "type": "order",
+      "q": "رتّبي الجملة: «ابني عنده 9 سنين»",
+      "words": [
+        "Mein",
+        "Sohn",
+        "ist",
+        "neun",
+        "Jahre",
+        "alt"
+      ],
+      "answer": "Mein Sohn ist neun Jahre alt",
+      "why": "الفعل ist في المكان التاني."
+    },
+    {
+      "id": "p13",
+      "type": "mcq",
+      "q": "Wie alt ist Karim?",
+      "options": [
+        "sieben",
+        "neun",
+        "zehn",
+        "zwölf"
+      ],
+      "answer": 1,
+      "why": "Karim ist neun Jahre alt.",
+      "passage": "Das ist Karim. Karim ist neun Jahre alt. Er hat zwei Brüder und eine Schwester."
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "fill",
+      "q": "اكتبي بالألماني: 5",
+      "answer": "fünf",
+      "why": "5 = fünf"
+    },
+    {
+      "id": "t2",
+      "type": "fill",
+      "q": "اكتبي بالألماني: 11",
+      "answer": "elf",
+      "why": "11 = elf"
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "q": "اكتبي بالألماني: 14",
+      "answer": "vierzehn",
+      "why": "vier + zehn"
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "q": "اكتبي بالألماني: 30",
+      "answer": "dreißig",
+      "why": "30 = dreißig (فيها ß)",
+      "alt": [
+        "dreissig"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "fill",
+      "q": "اكتبي بالألماني: 22",
+      "answer": "zweiundzwanzig",
+      "why": "zwei + und + zwanzig"
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "q": "sechs = ؟",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "16"
+      ],
+      "answer": 1,
+      "why": "sechs = 6"
+    },
+    {
+      "id": "t7",
+      "type": "mcq",
+      "q": "siebzehn = ؟",
+      "options": [
+        "7",
+        "17",
+        "70",
+        "71"
+      ],
+      "answer": 1,
+      "why": "sieb + zehn = 17"
+    },
+    {
+      "id": "t8",
+      "type": "mcq",
+      "q": "Ich bin ___ Jahre alt. (عندي 18 سنة)",
+      "options": [
+        "acht",
+        "achtzehn",
+        "achtzig",
+        "neunzehn"
+      ],
+      "answer": 1,
+      "why": "18 = achtzehn"
+    },
+    {
+      "id": "t9",
+      "type": "match",
+      "q": "وصّلي كل رقم بكلمته",
+      "pairs": [
+        {
+          "l": "neun",
+          "r": "9"
+        },
+        {
+          "l": "drei",
+          "r": "3"
+        },
+        {
+          "l": "zwölf",
+          "r": "12"
+        },
+        {
+          "l": "zwanzig",
+          "r": "20"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "mcq",
+      "q": "Wie alt ist Karim?",
+      "options": [
+        "acht",
+        "neun",
+        "zehn",
+        "elf"
+      ],
+      "answer": 1,
+      "why": "Karim ist neun Jahre alt.",
+      "passage": "Das ist Karim. Karim ist neun Jahre alt. Er hat zwei Brüder und eine Schwester."
+    }
+  ],
+  "writing": {
+    "prompt_ar": "اكتبي 3 جمل: عمرك، وعمر ابنك، ورقم تليفونك بالكلام (رقم رقم).",
+    "example_de": "Ich bin zwanzig Jahre alt. Mein Sohn ist neun Jahre alt. Meine Nummer ist null, eins, fünf, zwei, drei, vier.",
+    "checklist_ar": [
+      "الرقم بالحروف مش بالأرقام",
+      "Jahre alt بعد العمر",
+      "الفعل ist/bin في المكان التاني"
+    ]
+  },
+  "paper": {
+    "title_ar": "ورقة: الأرقام",
+    "minutes": 20,
+    "required": true,
+    "sections": [
+      {
+        "type": "copy",
+        "title_ar": "انسخي الأرقام",
+        "words": [
+          "null",
+          "eins",
+          "zwei",
+          "drei",
+          "vier",
+          "fünf"
+        ]
+      },
+      {
+        "type": "trace",
+        "title_ar": "من 13 لـ 20",
+        "free": 1,
+        "lines": [
+          "dreizehn  vierzehn",
+          "fünfzehn  sechzehn",
+          "siebzehn  achtzehn",
+          "neunzehn  zwanzig"
+        ]
+      },
+      {
+        "type": "complete",
+        "title_ar": "كمّلي عن نفسك",
+        "lines": [
+          "Ich bin ___ Jahre alt.",
+          "Mein Sohn ist ___ Jahre alt.",
+          "Meine Nummer ist ___."
+        ]
+      },
+      {
+        "type": "free",
+        "title_ar": "من الذاكرة",
+        "prompt_ar": "اكتبي الأرقام من 1 لـ 12 بالألماني من الذاكرة، وبعدين راجعي مع الجدول.",
+        "lines": 4
+      },
+      {
+        "type": "dictation",
+        "title_ar": "إملاء",
+        "words": [
+          "acht",
+          "sechzig",
+          "zwölf",
+          "neunzig"
+        ]
+      },
+      {
+        "type": "read",
+        "title_ar": "اقري وسجّلي",
+        "sentences": [
+          "Eins, zwei, drei, vier, fünf.",
+          "Ich bin vierzig Jahre alt.",
+          "Mein Sohn ist neun Jahre alt.",
+          "Meine Nummer ist null, eins, fünf, zwei."
+        ]
+      }
+    ],
+    "check_ar": [
+      "الرقم مكتوب بالحروف",
+      "fünf وzwölf بنقطتين"
+    ]
+  }
+}

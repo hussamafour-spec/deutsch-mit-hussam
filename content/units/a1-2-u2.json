@@ -1,0 +1,511 @@
+{
+  "id": "a1-2-u2",
+  "level": "A1.2",
+  "title_de": "Einkaufen",
+  "title_ar": "التسوق",
+  "minutes": 25,
+  "goal_ar": "تسألي عن السعر، وتقري الأسعار بالألماني، وتقولي «ده غالي» و«أنا باخد ده».",
+  "vocab": [
+    {
+      "de": "kaufen",
+      "ar": "يشتري",
+      "ex_de": "Ich kaufe Brot.",
+      "ex_ar": "باشتري عيش."
+    },
+    {
+      "de": "kosten",
+      "ar": "يكلّف",
+      "ex_de": "Das Brot kostet zwei Euro.",
+      "ex_ar": "العيش بـ 2 يورو."
+    },
+    {
+      "de": "der Preis",
+      "ar": "السعر",
+      "ex_de": "Der Preis ist gut.",
+      "ex_ar": "السعر كويس."
+    },
+    {
+      "de": "der Euro",
+      "ar": "اليورو",
+      "ex_de": "Das kostet fünf Euro.",
+      "ex_ar": "ده بـ 5 يورو."
+    },
+    {
+      "de": "der Cent",
+      "ar": "السنت",
+      "ex_de": "Ein Ei kostet zwanzig Cent.",
+      "ex_ar": "البيضة بـ 20 سنت."
+    },
+    {
+      "de": "das Geld",
+      "ar": "الفلوس",
+      "ex_de": "Ich habe kein Geld.",
+      "ex_ar": "معنديش فلوس."
+    },
+    {
+      "de": "der Supermarkt",
+      "ar": "السوبر ماركت",
+      "ex_de": "Der Supermarkt ist groß.",
+      "ex_ar": "السوبر ماركت كبير."
+    },
+    {
+      "de": "die Tasche",
+      "ar": "الشنطة",
+      "ex_de": "Ich habe eine Tasche.",
+      "ex_ar": "معايا شنطة."
+    },
+    {
+      "de": "teuer",
+      "ar": "غالي",
+      "ex_de": "Das ist teuer.",
+      "ex_ar": "ده غالي."
+    },
+    {
+      "de": "billig",
+      "ar": "رخيص",
+      "ex_de": "Der Tee ist billig.",
+      "ex_ar": "الشاي رخيص."
+    },
+    {
+      "de": "nehmen",
+      "ar": "ياخد",
+      "ex_de": "Ich nehme das.",
+      "ex_ar": "باخد ده."
+    },
+    {
+      "de": "bezahlen",
+      "ar": "يدفع",
+      "ex_de": "Ich bezahle fünf Euro.",
+      "ex_ar": "هادفع 5 يورو."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "rule",
+      "title_ar": "بكام ده؟",
+      "body_ar": "السؤال الأهم في أي محل:",
+      "table": [
+        [
+          "Wie viel kostet das?",
+          "بكام ده؟"
+        ],
+        [
+          "Das kostet zwei Euro.",
+          "ده بـ 2 يورو."
+        ],
+        [
+          "Was kostet der Tee?",
+          "الشاي بكام؟"
+        ],
+        [
+          "Das macht fünf Euro.",
+          "الحساب 5 يورو."
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "إزاي نقرا الأسعار",
+      "body_ar": "بنقول اليورو الأول وبعدين السنت:",
+      "table": [
+        [
+          "2,50 €",
+          "zwei Euro fünfzig"
+        ],
+        [
+          "1,20 €",
+          "ein Euro zwanzig"
+        ],
+        [
+          "0,80 €",
+          "achtzig Cent"
+        ],
+        [
+          "10 €",
+          "zehn Euro"
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "الفعل nehmen",
+      "body_ar": "الفعل nehmen بيغيّر حرفه مع du و er/sie:",
+      "table": [
+        [
+          "ich nehme",
+          "باخد"
+        ],
+        [
+          "du nimmst",
+          "بتاخدي"
+        ],
+        [
+          "er / sie nimmt",
+          "بياخد / بتاخد"
+        ],
+        [
+          "wir nehmen",
+          "بناخد"
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "غالي ورخيص",
+      "body_ar": "بنستخدم zu قبل الصفة لو الحاجة زيادة عن اللزوم:",
+      "table": [
+        [
+          "Das ist teuer.",
+          "ده غالي."
+        ],
+        [
+          "Das ist zu teuer.",
+          "ده غالي قوي."
+        ],
+        [
+          "Das ist billig.",
+          "ده رخيص."
+        ],
+        [
+          "Ich nehme das.",
+          "باخد ده."
+        ]
+      ]
+    }
+  ],
+  "reading": {
+    "de": "{name} kauft Brot und Milch im Supermarkt. Das Brot kostet zwei Euro. Die Milch kostet einen Euro. Das macht drei Euro. {child} möchte auch einen Apfel.",
+    "ar": "{name} بتشتري عيش ولبن من السوبر ماركت. العيش بـ 2 يورو واللبن بـ 1 يورو. الحساب 3 يورو."
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "q": "إيه معنى Wie viel kostet das؟",
+      "options": [
+        "إنتي منين؟",
+        "بكام ده؟",
+        "الساعة كام؟",
+        "عندك إيه؟"
+      ],
+      "answer": 1,
+      "why": "Wie viel kostet das? = بكام ده؟"
+    },
+    {
+      "id": "p2",
+      "type": "fill",
+      "q": "Ich ___ das. (nehmen)",
+      "answer": "nehme",
+      "why": "ich → nehme"
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "q": "Du ___ den Tee. (nehmen)",
+      "answer": "nimmst",
+      "why": "du → nimmst"
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "q": "Er ___ das Brot. (nehmen)",
+      "answer": "nimmt",
+      "why": "er → nimmt"
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "q": "Wir ___ Brot. (kaufen)",
+      "answer": "kaufen",
+      "why": "wir → kaufen"
+    },
+    {
+      "id": "p6",
+      "type": "mcq",
+      "q": "2,50 € = ؟",
+      "options": [
+        "zwei Euro fünfzig",
+        "zwölf Euro fünf",
+        "zwei Euro fünf",
+        "fünfzig Euro zwei"
+      ],
+      "answer": 0,
+      "why": "zwei Euro + fünfzig"
+    },
+    {
+      "id": "p7",
+      "type": "mcq",
+      "q": "0,80 € = ؟",
+      "options": [
+        "achtzig Cent",
+        "achtzehn Cent",
+        "acht Euro",
+        "achtzig Euro"
+      ],
+      "answer": 0,
+      "why": "achtzig Cent"
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "q": "Ein Ei kostet zwanzig Cent. Das ist ___.",
+      "options": [
+        "billig",
+        "teuer",
+        "müde",
+        "groß"
+      ],
+      "answer": 0,
+      "why": "20 سنت = رخيص."
+    },
+    {
+      "id": "p9",
+      "type": "order",
+      "q": "رتّبي الجملة: «ده غالي قوي»",
+      "words": [
+        "Das",
+        "ist",
+        "zu",
+        "teuer"
+      ],
+      "answer": "Das ist zu teuer",
+      "why": "zu قبل الصفة."
+    },
+    {
+      "id": "p10",
+      "type": "order",
+      "q": "رتّبي السؤال: «الشاي بكام؟»",
+      "words": [
+        "Wie",
+        "viel",
+        "kostet",
+        "der",
+        "Tee"
+      ],
+      "answer": "Wie viel kostet der Tee",
+      "why": "الفعل kostet بعد wie viel."
+    },
+    {
+      "id": "p11",
+      "type": "match",
+      "q": "وصّلي كل كلمة بمعناها",
+      "pairs": [
+        {
+          "l": "teuer",
+          "r": "غالي"
+        },
+        {
+          "l": "billig",
+          "r": "رخيص"
+        },
+        {
+          "l": "der Preis",
+          "r": "السعر"
+        },
+        {
+          "l": "das Geld",
+          "r": "الفلوس"
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "type": "mcq",
+      "q": "Wie viel macht das zusammen?",
+      "options": [
+        "zwei Euro",
+        "drei Euro",
+        "vier Euro",
+        "ein Euro"
+      ],
+      "answer": 1,
+      "why": "2 + 1 = drei Euro.",
+      "passage": "{name} kauft Brot und Milch im Supermarkt. Das Brot kostet zwei Euro. Die Milch kostet einen Euro. Das macht drei Euro."
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "fill",
+      "q": "Ich ___ das Brot. (kaufen)",
+      "answer": "kaufe",
+      "why": "ich → kaufe"
+    },
+    {
+      "id": "t2",
+      "type": "fill",
+      "q": "Du ___ die Milch. (nehmen)",
+      "answer": "nimmst",
+      "why": "du → nimmst"
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "q": "Das ___ zwei Euro. (kosten)",
+      "answer": "kostet",
+      "why": "das → kostet"
+    },
+    {
+      "id": "t4",
+      "type": "mcq",
+      "q": "1,50 € = ؟",
+      "options": [
+        "ein Euro fünfzig",
+        "fünfzehn Euro",
+        "ein Euro fünf",
+        "fünfzig Euro eins"
+      ],
+      "answer": 0,
+      "why": "ein Euro + fünfzig"
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "q": "Das ist nicht billig. Das ist ___.",
+      "options": [
+        "teuer",
+        "gut",
+        "müde",
+        "schön"
+      ],
+      "answer": 0,
+      "why": "عكس billig = teuer"
+    },
+    {
+      "id": "t6",
+      "type": "order",
+      "q": "رتّبي السؤال: «العيش بكام؟»",
+      "words": [
+        "Wie",
+        "viel",
+        "kostet",
+        "das",
+        "Brot"
+      ],
+      "answer": "Wie viel kostet das Brot",
+      "why": "الفعل بعد wie viel."
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "q": "رتّبي الجملة: «باخد ده»",
+      "words": [
+        "Ich",
+        "nehme",
+        "das"
+      ],
+      "answer": "Ich nehme das",
+      "why": "الفعل nehme في المكان التاني."
+    },
+    {
+      "id": "t8",
+      "type": "match",
+      "q": "وصّلي كل فعل بمعناه",
+      "pairs": [
+        {
+          "l": "kaufen",
+          "r": "يشتري"
+        },
+        {
+          "l": "nehmen",
+          "r": "ياخد"
+        },
+        {
+          "l": "bezahlen",
+          "r": "يدفع"
+        },
+        {
+          "l": "kosten",
+          "r": "يكلّف"
+        }
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "mcq",
+      "q": "Was kostet die Milch?",
+      "options": [
+        "einen Euro",
+        "zwei Euro",
+        "drei Euro",
+        "fünf Euro"
+      ],
+      "answer": 0,
+      "why": "Die Milch kostet einen Euro.",
+      "passage": "{name} kauft Brot und Milch im Supermarkt. Das Brot kostet zwei Euro. Die Milch kostet einen Euro. Das macht drei Euro."
+    },
+    {
+      "id": "t10",
+      "type": "fill",
+      "q": "Das ist zu ___. (غالي)",
+      "answer": "teuer",
+      "why": "teuer = غالي"
+    }
+  ],
+  "writing": {
+    "prompt_ar": "اكتبي 4 جمل: إيه اشتريتي النهارده، وبكام، وإيه رأيك في السعر.",
+    "example_de": "Ich kaufe Brot und Milch. Das Brot kostet zwei Euro. Das ist nicht teuer. Ich bezahle fünf Euro.",
+    "checklist_ar": [
+      "الفعل في المكان التاني",
+      "السعر بالحروف مش بالأرقام",
+      "الأسماء بحرف كبير"
+    ]
+  },
+  "paper": {
+    "title_ar": "ورقة: التسوق",
+    "minutes": 20,
+    "required": false,
+    "sections": [
+      {
+        "type": "copy",
+        "title_ar": "انسخي الكلمات",
+        "words": [
+          "der Supermarkt",
+          "der Preis",
+          "der Euro",
+          "das Geld",
+          "teuer",
+          "billig"
+        ]
+      },
+      {
+        "type": "complete",
+        "title_ar": "انسخي وكمّلي",
+        "lines": [
+          "Wie viel kostet das Brot?",
+          "Das Brot kostet zwei Euro.",
+          "Das ist zu ___."
+        ]
+      },
+      {
+        "type": "free",
+        "title_ar": "حوار في المحل",
+        "prompt_ar": "اكتبي حوار قصير بينك وبين البايع من 4 سطور: إنتي بتسألي عن السعر وهو بيجاوب.",
+        "lines": 6
+      },
+      {
+        "type": "dictation",
+        "title_ar": "إملاء",
+        "words": [
+          "die Tasche",
+          "bezahlen",
+          "der Cent"
+        ]
+      },
+      {
+        "type": "read",
+        "title_ar": "اقري وسجّلي",
+        "sentences": [
+          "Wie viel kostet das?",
+          "Das kostet zwei Euro fünfzig.",
+          "Ich nehme das.",
+          "Das ist nicht teuer."
+        ]
+      }
+    ],
+    "check_ar": [
+      "السعر بالحروف",
+      "الفعل في المكان التاني"
+    ]
+  }
+}

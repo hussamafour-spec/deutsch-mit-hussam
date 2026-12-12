@@ -1,0 +1,470 @@
+{
+  "id": "a1-1-u2",
+  "level": "A1.1",
+  "title_de": "Meine Familie",
+  "title_ar": "عيلتي",
+  "minutes": 25,
+  "goal_ar": "تعرفي أداة الاسم (der / die / das)، وتقولي «ابني» و«أمي» و«عيلتي» صح.",
+  "vocab": [
+    {
+      "de": "die Familie",
+      "ar": "العيلة",
+      "ex_de": "Das ist meine Familie.",
+      "ex_ar": "دي عيلتي."
+    },
+    {
+      "de": "der Vater",
+      "ar": "الأب",
+      "ex_de": "Mein Vater ist nett.",
+      "ex_ar": "أبويا لطيف."
+    },
+    {
+      "de": "die Mutter",
+      "ar": "الأم",
+      "ex_de": "Meine Mutter kocht.",
+      "ex_ar": "أمي بتطبخ."
+    },
+    {
+      "de": "der Sohn",
+      "ar": "الابن",
+      "ex_de": "Mein Sohn heißt {child}.",
+      "ex_ar": "ابني اسمه {child}."
+    },
+    {
+      "de": "die Tochter",
+      "ar": "البنت (ابنة)",
+      "ex_de": "Meine Tochter lernt.",
+      "ex_ar": "بنتي بتذاكر."
+    },
+    {
+      "de": "der Bruder",
+      "ar": "الأخ",
+      "ex_de": "Mein Bruder wohnt hier.",
+      "ex_ar": "أخويا ساكن هنا."
+    },
+    {
+      "de": "die Schwester",
+      "ar": "الأخت",
+      "ex_de": "Meine Schwester arbeitet.",
+      "ex_ar": "أختي بتشتغل."
+    },
+    {
+      "de": "das Kind",
+      "ar": "الطفل",
+      "ex_de": "Das Kind spielt.",
+      "ex_ar": "الطفل بيلعب."
+    },
+    {
+      "de": "die Eltern",
+      "ar": "الأهل (الأب والأم)",
+      "ex_de": "Meine Eltern sind nett.",
+      "ex_ar": "أهلي لطاف."
+    },
+    {
+      "de": "der Mann",
+      "ar": "الراجل / الزوج",
+      "ex_de": "Das ist mein Mann.",
+      "ex_ar": "ده جوزي."
+    },
+    {
+      "de": "die Frau",
+      "ar": "الست / الزوجة",
+      "ex_de": "Das ist meine Frau.",
+      "ex_ar": "دي مراتي."
+    },
+    {
+      "de": "der Freund",
+      "ar": "الصديق",
+      "ex_de": "Das ist mein Freund.",
+      "ex_ar": "ده صاحبي."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "rule",
+      "title_ar": "كل اسم له «جنس»: der / die / das",
+      "body_ar": "في الألماني كل اسم ليه أداة قدامه، وبتبيّن جنسه:\n• der = مذكر\n• die = مؤنث\n• das = محايد (مش مذكر ولا مؤنث)\nالجنس في الألماني مش دايماً منطقي، فالأحسن تحفظي الاسم مع أداته كأنهم كلمة واحدة: die Mutter، مش Mutter بس.",
+      "table": [
+        [
+          "der Vater / der Sohn / der Bruder",
+          "مذكر"
+        ],
+        [
+          "die Mutter / die Tochter / die Schwester",
+          "مؤنث"
+        ],
+        [
+          "das Kind",
+          "محايد"
+        ],
+        [
+          "die Eltern",
+          "الجمع دايماً die"
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "mein ولا meine؟ (بتاعي)",
+      "body_ar": "كلمة «بتاعي» بتتغير حسب جنس الاسم:\n• مع der و das: mein\n• مع die: meine",
+      "table": [
+        [
+          "mein Sohn",
+          "ابني (der)"
+        ],
+        [
+          "mein Kind",
+          "طفلي (das)"
+        ],
+        [
+          "meine Tochter",
+          "بنتي (die)"
+        ],
+        [
+          "meine Familie",
+          "عيلتي (die)"
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "عندي: ich habe",
+      "body_ar": "للتعبير عن «عندي» بنقول ich habe. وبعدها بنستخدم einen للمذكر، eine للمؤنث، ein للمحايد. دلوقتي احفظيهم كجمل جاهزة:",
+      "table": [
+        [
+          "Ich habe einen Sohn.",
+          "عندي ابن."
+        ],
+        [
+          "Ich habe eine Tochter.",
+          "عندي بنت."
+        ],
+        [
+          "Ich habe ein Kind.",
+          "عندي طفل."
+        ]
+      ]
+    },
+    {
+      "kind": "tip",
+      "title_ar": "احفظي بالألوان",
+      "body_ar": "لو بتكتبي كلماتك في كراسة، اكتبي der بالأزرق، die بالأحمر، das بالأخضر. العين بتفتكر اللون قبل ما تفتكر الكلمة."
+    }
+  ],
+  "reading": {
+    "de": "Das ist {name}. {He_She} hat einen Sohn. Der Sohn heißt {child}. {name} und {child} sind eine Familie.",
+    "ar": "دي {name}. عندها ابن. الابن اسمه {child}. {name} و{child} عيلة."
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "q": "___ Mutter",
+      "options": [
+        "der",
+        "die",
+        "das"
+      ],
+      "answer": 1,
+      "why": "die Mutter"
+    },
+    {
+      "id": "p2",
+      "type": "mcq",
+      "q": "___ Vater",
+      "options": [
+        "der",
+        "die",
+        "das"
+      ],
+      "answer": 0,
+      "why": "der Vater"
+    },
+    {
+      "id": "p3",
+      "type": "mcq",
+      "q": "___ Kind",
+      "options": [
+        "der",
+        "die",
+        "das"
+      ],
+      "answer": 2,
+      "why": "das Kind"
+    },
+    {
+      "id": "p4",
+      "type": "mcq",
+      "q": "___ Sohn",
+      "options": [
+        "der",
+        "die",
+        "das"
+      ],
+      "answer": 0,
+      "why": "der Sohn"
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "q": "___ Sohn heißt Karim. (mein / meine)",
+      "answer": "Mein",
+      "why": "der Sohn → mein Sohn"
+    },
+    {
+      "id": "p6",
+      "type": "fill",
+      "q": "Das ist ___ Tochter. (mein / meine)",
+      "answer": "meine",
+      "why": "die Tochter → meine Tochter"
+    },
+    {
+      "id": "p7",
+      "type": "fill",
+      "q": "Ich habe ___ Sohn. (einen / eine / ein)",
+      "answer": "einen",
+      "why": "Ich habe einen Sohn."
+    },
+    {
+      "id": "p8",
+      "type": "order",
+      "q": "رتّبي الجملة: «ابني اسمه كريم»",
+      "words": [
+        "Mein",
+        "Sohn",
+        "heißt",
+        "Karim"
+      ],
+      "answer": "Mein Sohn heißt Karim",
+      "why": "الفعل heißt في المكان التاني."
+    },
+    {
+      "id": "p9",
+      "type": "match",
+      "q": "وصّلي كل كلمة بمعناها",
+      "pairs": [
+        {
+          "l": "Vater",
+          "r": "الأب"
+        },
+        {
+          "l": "Mutter",
+          "r": "الأم"
+        },
+        {
+          "l": "Bruder",
+          "r": "الأخ"
+        },
+        {
+          "l": "Schwester",
+          "r": "الأخت"
+        }
+      ]
+    },
+    {
+      "id": "p10",
+      "type": "fill",
+      "say": "Familie",
+      "fallback_ar": "العيلة",
+      "q": "اسمعي واكتبي الكلمة",
+      "answer": "Familie",
+      "caseMatters": true,
+      "why": "die Familie"
+    },
+    {
+      "id": "p11",
+      "type": "mcq",
+      "passage": "Das ist {name}. {He_She} hat einen Sohn. Der Sohn heißt {child}. {name} und {child} sind eine Familie.",
+      "q": "Wie heißt der Sohn?",
+      "options": [
+        "{name}",
+        "{child}",
+        "Karim",
+        "Adam"
+      ],
+      "answer": 1,
+      "why": "Der Sohn heißt {child}."
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "q": "___ Schwester",
+      "options": [
+        "der",
+        "die",
+        "das"
+      ],
+      "answer": 1,
+      "why": "die Schwester"
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "q": "___ Bruder",
+      "options": [
+        "der",
+        "die",
+        "das"
+      ],
+      "answer": 0,
+      "why": "der Bruder"
+    },
+    {
+      "id": "t3",
+      "type": "mcq",
+      "q": "___ Eltern (الجمع)",
+      "options": [
+        "der",
+        "die",
+        "das"
+      ],
+      "answer": 1,
+      "why": "في الجمع دايماً die."
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "q": "Das ist ___ Familie. (mein / meine)",
+      "answer": "meine",
+      "why": "die Familie → meine Familie"
+    },
+    {
+      "id": "t5",
+      "type": "fill",
+      "q": "Das ist ___ Bruder. (mein / meine)",
+      "answer": "mein",
+      "why": "der Bruder → mein Bruder"
+    },
+    {
+      "id": "t6",
+      "type": "fill",
+      "q": "Ich habe eine ___. (ابنة)",
+      "answer": "Tochter",
+      "caseMatters": true,
+      "why": "die Tochter"
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "q": "رتّبي الجملة: «دي عيلتي»",
+      "words": [
+        "Das",
+        "ist",
+        "meine",
+        "Familie"
+      ],
+      "answer": "Das ist meine Familie",
+      "why": "الفعل ist في المكان التاني."
+    },
+    {
+      "id": "t8",
+      "type": "order",
+      "q": "رتّبي الجملة: «عندي أخت»",
+      "words": [
+        "Ich",
+        "habe",
+        "eine",
+        "Schwester"
+      ],
+      "answer": "Ich habe eine Schwester",
+      "why": "Ich habe eine ..."
+    },
+    {
+      "id": "t9",
+      "type": "match",
+      "q": "وصّلي كل كلمة بمعناها",
+      "pairs": [
+        {
+          "l": "Familie",
+          "r": "العيلة"
+        },
+        {
+          "l": "Kind",
+          "r": "الطفل"
+        },
+        {
+          "l": "Mann",
+          "r": "الراجل"
+        },
+        {
+          "l": "Frau",
+          "r": "الست"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "mcq",
+      "passage": "Das ist {name}. {He_She} hat einen Sohn. Der Sohn heißt {child}. {name} und {child} sind eine Familie.",
+      "q": "Wer ist {child}?",
+      "options": [
+        "Der Sohn von {name}",
+        "Der Bruder von {name}",
+        "Der Vater von {name}",
+        "Der Freund von {name}"
+      ],
+      "answer": 0,
+      "why": "Der Sohn heißt {child}."
+    }
+  ],
+  "writing": {
+    "prompt_ar": "اكتبي 4 جمل عن عيلتك: مين في عيلتك؟ استخدمي mein / meine و ich habe.",
+    "example_de": "Das ist meine Familie. Ich habe einen Sohn. Mein Sohn heißt {child}. Meine Schwester wohnt in {origin}.",
+    "checklist_ar": [
+      "mein للمذكر، meine للمؤنث",
+      "einen / eine / ein بعد ich habe",
+      "الأسماء بحرف كبير"
+    ]
+  },
+  "paper": {
+    "title_ar": "ورقة عيلتي",
+    "minutes": 20,
+    "required": false,
+    "sections": [
+      {
+        "type": "copy",
+        "title_ar": "انسخي كلمات العيلة",
+        "words": [
+          "die Familie",
+          "der Vater",
+          "die Mutter",
+          "der Sohn",
+          "die Tochter",
+          "der Bruder"
+        ]
+      },
+      {
+        "type": "complete",
+        "title_ar": "كمّلي عن عيلتك",
+        "lines": [
+          "Das ist meine Familie.",
+          "Ich habe einen Sohn.",
+          "Meine Mutter wohnt in ___."
+        ]
+      },
+      {
+        "type": "free",
+        "title_ar": "اكتبي من عندك",
+        "prompt_ar": "اكتبي 3 جمل عن حد من عيلتك: اسمه، وبيشتغل إيه، وساكن فين.",
+        "lines": 5
+      },
+      {
+        "type": "dictation",
+        "title_ar": "إملاء",
+        "words": [
+          "die Schwester",
+          "die Eltern",
+          "das Kind",
+          "der Mann",
+          "die Frau"
+        ]
+      }
+    ],
+    "check_ar": [
+      "mein للمذكر وmeine للمؤنث",
+      "الأسماء بحرف كبير"
+    ]
+  }
+}

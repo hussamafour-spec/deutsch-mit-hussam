@@ -1,0 +1,574 @@
+{
+  "id": "b1-2-u2",
+  "level": "B1.2",
+  "title_de": "Eine formelle E-Mail schreiben",
+  "title_ar": "رسالة رسمية",
+  "minutes": 45,
+  "goal_ar": "تكتبي رسالة رسمية بالأدب والشكل الصح: شكوى، استفسار، طلب موعد.",
+  "vocab": [
+    {
+      "de": "Sehr geehrte Damen und Herren,",
+      "ar": "السادة المحترمون (تحية)",
+      "ex_de": "Sehr geehrte Damen und Herren, ich schreibe Ihnen ...",
+      "ex_ar": "السادة المحترمون، أكتب لحضراتكم ..."
+    },
+    {
+      "de": "Sehr geehrte Frau ... / Sehr geehrter Herr ...",
+      "ar": "السيدة / السيد المحترم",
+      "ex_de": "Sehr geehrte Frau Müller,",
+      "ex_ar": "السيدة مولر المحترمة،"
+    },
+    {
+      "de": "Mit freundlichen Grüßen",
+      "ar": "مع خالص التحية (ختام رسمي)",
+      "ex_de": "Mit freundlichen Grüßen, {name}",
+      "ex_ar": "مع خالص التحية، {name}"
+    },
+    {
+      "de": "Ich schreibe Ihnen, weil ...",
+      "ar": "أكتب لحضرتك لأن ...",
+      "ex_de": "Ich schreibe Ihnen, weil ich eine Frage habe.",
+      "ex_ar": "أكتب لحضرتك لأن عندي سؤال."
+    },
+    {
+      "de": "Ich möchte mich beschweren.",
+      "ar": "عايزة أقدّم شكوى.",
+      "ex_de": "Ich möchte mich über den Kurs beschweren.",
+      "ex_ar": "عايزة أشتكي من الكورس."
+    },
+    {
+      "de": "Ich bitte Sie, ... zu ...",
+      "ar": "أرجو من حضرتك ...",
+      "ex_de": "Ich bitte Sie, mir zu antworten.",
+      "ex_ar": "أرجو منكم الرد."
+    },
+    {
+      "de": "Könnten Sie mir bitte mitteilen, ...?",
+      "ar": "ممكن تفيدوني ...؟",
+      "ex_de": "Könnten Sie mir bitte mitteilen, wann der Kurs beginnt?",
+      "ex_ar": "ممكن تفيدوني الكورس بيبدأ إمتى؟"
+    },
+    {
+      "de": "Vielen Dank im Voraus.",
+      "ar": "شكراً مقدّماً.",
+      "ex_de": "Vielen Dank im Voraus für Ihre Hilfe.",
+      "ex_ar": "شكراً مقدماً على مساعدتكم."
+    },
+    {
+      "de": "Ich würde mich über eine Antwort freuen.",
+      "ar": "هكون ممتنة لو وصلني رد.",
+      "ex_de": "Ich würde mich über eine schnelle Antwort freuen.",
+      "ex_ar": "هكون ممتنة لو وصلني رد سريع."
+    },
+    {
+      "de": "Bezüglich Ihrer Anzeige ...",
+      "ar": "بخصوص إعلانكم ...",
+      "ex_de": "Bezüglich Ihrer Anzeige habe ich eine Frage.",
+      "ex_ar": "بخصوص إعلانكم عندي سؤال."
+    },
+    {
+      "de": "die Rechnung",
+      "ar": "الفاتورة",
+      "ex_de": "Die Rechnung ist falsch.",
+      "ex_ar": "الفاتورة غلط."
+    },
+    {
+      "de": "die Beschwerde",
+      "ar": "الشكوى",
+      "ex_de": "Ich schreibe eine Beschwerde.",
+      "ex_ar": "باكتب شكوى."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "rule",
+      "title_ar": "الشكل الرسمي: Sie + تحية + ختام",
+      "body_ar": "في الرسالة الرسمية: Sie و Ihnen و Ihre دايماً بحرف كبير. التحية Sehr geehrte Damen und Herren, والختام Mit freundlichen Grüßen. وبعد التحية الجملة بتبدأ بحرف صغير (بعد الفاصلة).",
+      "table": [
+        [
+          "Sehr geehrte Damen und Herren,",
+          "لو ما تعرفيش الاسم"
+        ],
+        [
+          "Sehr geehrte Frau Berger,",
+          "لو تعرفي الاسم (مؤنث)"
+        ],
+        [
+          "Sehr geehrter Herr Weber,",
+          "لو تعرفي الاسم (مذكر)"
+        ],
+        [
+          "Mit freundlichen Grüßen",
+          "الختام"
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "أنواع الرسائل الرسمية الشائعة",
+      "body_ar": "كل نوع له هيكل ثابت:",
+      "table": [
+        [
+          "شكوى (Beschwerde)",
+          "المشكلة + إيه حصل + إيه المطلوب + مهلة"
+        ],
+        [
+          "استفسار (Anfrage)",
+          "سبب الكتابة + أسئلة محددة + شكر"
+        ],
+        [
+          "موعد (Termin)",
+          "أحدد/أؤجل/ألغي + بدائل + طلب تأكيد"
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "أدب اللغة: Konjunktiv II",
+      "body_ar": "للأدب استخدمي: Könnten Sie ...? Würden Sie ...? Ich hätte gern ... Ich würde mich freuen, wenn ... وتجنّبي الأوامر المباشرة.",
+      "table": [
+        [
+          "Könnten Sie mir bitte antworten?",
+          "ممكن ترد عليّ؟"
+        ],
+        [
+          "Ich würde mich über eine Antwort freuen.",
+          "هكون ممتنة لو وصلني رد."
+        ],
+        [
+          "Ich hätte gern Informationen zu ...",
+          "كنت أحب معلومات عن ..."
+        ]
+      ]
+    },
+    {
+      "kind": "tip",
+      "title_ar": "لا تكتبي زي الرسالة لصاحبك",
+      "body_ar": "ما فيش Hallo ولا Tschüss ولا اختصارات. كل جملة كاملة ومهذّبة. وما تخلطيش du و Sie أبداً. لو غلطتي هنا بتخسري درجات الشكل والأسلوب."
+    }
+  ],
+  "reading": {
+    "de": "Sehr geehrte Damen und Herren,\nich schreibe Ihnen, weil ich am 3. März eine Waschmaschine bestellt habe. Leider ist das Gerät kaputt angekommen. Ich bitte Sie, mir ein neues Gerät zu schicken. Könnten Sie mir bitte bis Freitag antworten?\nMit freundlichen Grüßen\nMaria Berger",
+    "ar": "السادة المحترمون، أكتب لكم لأني طلبت غسالة يوم 3 مارس. للأسف وصل الجهاز مكسور. أرجو أن ترسلوا لي جهاز جديد. ممكن ترد عليّ لحد الجمعة؟ مع خالص التحية، ماريا برجر"
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "cloze",
+      "q": "املي الرسالة الرسمية",
+      "text": "Sehr geehrte Damen und Herren,\nich [1] Ihnen, weil ich am 3. März eine Waschmaschine bestellt habe. Leider ist das Gerät [2] angekommen. Ich bitte Sie, mir ein [3] Gerät zu schicken. [4] Sie mir bitte bis Freitag antworten?\nMit freundlichen [5]\n{name}",
+      "gaps": [
+        {
+          "answer": "schreibe",
+          "options": [
+            "schreibe",
+            "schreiben",
+            "schreibst"
+          ]
+        },
+        {
+          "answer": "kaputt",
+          "options": [
+            "kaputt",
+            "klein",
+            "leise"
+          ]
+        },
+        {
+          "answer": "neues",
+          "options": [
+            "neues",
+            "neue",
+            "neuen"
+          ]
+        },
+        {
+          "answer": "Könnten",
+          "options": [
+            "Könnten",
+            "Kannst",
+            "Konnten"
+          ]
+        },
+        {
+          "answer": "Grüßen",
+          "options": [
+            "Grüßen",
+            "Grüße",
+            "Grüßt"
+          ]
+        }
+      ],
+      "why": "ich schreibe Ihnen · kaputt · ein neues Gerät · Könnten Sie ...? · Mit freundlichen Grüßen"
+    },
+    {
+      "id": "p2",
+      "type": "mcq",
+      "q": "إيه التحية الصح لجهة ما تعرفيش اسم الشخص فيها؟",
+      "options": [
+        "Hallo zusammen,",
+        "Sehr geehrte Damen und Herren,",
+        "Liebe Frau,",
+        "Guten Tag, Leute,"
+      ],
+      "answer": 1,
+      "why": "Sehr geehrte Damen und Herren,"
+    },
+    {
+      "id": "p3",
+      "type": "mcq",
+      "q": "إيه الأنسب في رسالة رسمية؟",
+      "options": [
+        "Schick mir bitte die Rechnung!",
+        "Könnten Sie mir bitte die Rechnung schicken?",
+        "Ich will die Rechnung.",
+        "Rechnung bitte."
+      ],
+      "answer": 1,
+      "why": "Könnten Sie ... bitte ...?"
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "q": "Mit freundlichen ___",
+      "answer": "Grüßen",
+      "why": "Mit freundlichen Grüßen (مش Grüße)",
+      "alt": [
+        "Gruessen"
+      ],
+      "caseMatters": true
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "q": "Ich schreibe ___, weil ich eine Frage habe. (حضرتك: Ihnen)",
+      "answer": "Ihnen",
+      "why": "Sie → Ihnen (بحرف كبير)",
+      "caseMatters": true
+    },
+    {
+      "id": "p6",
+      "type": "order",
+      "q": "رتّبي: «أرجو من حضرتك الرد»",
+      "words": [
+        "Ich",
+        "bitte",
+        "Sie,",
+        "mir",
+        "zu",
+        "antworten"
+      ],
+      "answer": "Ich bitte Sie, mir zu antworten",
+      "why": "Ich bitte Sie, ... zu + Infinitiv"
+    },
+    {
+      "id": "p7",
+      "type": "order",
+      "q": "رتّبي: «ممكن تفيدوني الكورس بيبدأ إمتى؟»",
+      "words": [
+        "Könnten",
+        "Sie",
+        "mir",
+        "bitte",
+        "mitteilen,",
+        "wann",
+        "der",
+        "Kurs",
+        "beginnt"
+      ],
+      "answer": "Könnten Sie mir bitte mitteilen, wann der Kurs beginnt",
+      "why": "beginnt في آخر الجملة الفرعية."
+    },
+    {
+      "id": "p8",
+      "type": "match",
+      "q": "وصّلي الجملة بوظيفتها",
+      "pairs": [
+        {
+          "l": "Ich möchte mich beschweren.",
+          "r": "شكوى"
+        },
+        {
+          "l": "Vielen Dank im Voraus.",
+          "r": "شكر مقدماً"
+        },
+        {
+          "l": "Bezüglich Ihrer Anzeige ...",
+          "r": "الإشارة لإعلان"
+        },
+        {
+          "l": "Mit freundlichen Grüßen",
+          "r": "ختام"
+        }
+      ]
+    },
+    {
+      "id": "p9",
+      "type": "mcq",
+      "q": "Was ist das Problem?",
+      "options": [
+        "Das Gerät ist kaputt.",
+        "Das Gerät ist zu teuer.",
+        "Das Gerät ist zu groß.",
+        "Das Gerät ist nicht bestellt."
+      ],
+      "answer": 0,
+      "why": "Leider ist das Gerät kaputt angekommen.",
+      "passage": "Sehr geehrte Damen und Herren,\nich schreibe Ihnen, weil ich am 3. März eine Waschmaschine bestellt habe. Leider ist das Gerät kaputt angekommen. Ich bitte Sie, mir ein neues Gerät zu schicken. Könnten Sie mir bitte bis Freitag antworten?\nMit freundlichen Grüßen\nMaria Berger"
+    },
+    {
+      "id": "p10",
+      "type": "mcq",
+      "q": "Was möchte Maria Berger?",
+      "options": [
+        "Ein neues Gerät",
+        "Ihr Geld zurück",
+        "Eine Reparatur",
+        "Einen Termin"
+      ],
+      "answer": 0,
+      "why": "Ich bitte Sie, mir ein neues Gerät zu schicken.",
+      "passage": "Sehr geehrte Damen und Herren,\nich schreibe Ihnen, weil ich am 3. März eine Waschmaschine bestellt habe. Leider ist das Gerät kaputt angekommen. Ich bitte Sie, mir ein neues Gerät zu schicken. Könnten Sie mir bitte bis Freitag antworten?\nMit freundlichen Grüßen\nMaria Berger"
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "cloze",
+      "q": "املي رسالة الاستفسار",
+      "text": "Sehr geehrte Damen und Herren,\n[1] Ihrer Anzeige habe ich eine Frage. Ich würde gern einen Deutschkurs [2]. Könnten Sie mir bitte [3], wann der Kurs beginnt und wie viel er [4]? Vielen Dank [5] Voraus.\nMit freundlichen Grüßen\n{name}",
+      "gaps": [
+        {
+          "answer": "Bezüglich",
+          "options": [
+            "Bezüglich",
+            "Wegen",
+            "Über"
+          ]
+        },
+        {
+          "answer": "besuchen",
+          "options": [
+            "besuchen",
+            "besucht",
+            "besuchte"
+          ]
+        },
+        {
+          "answer": "mitteilen",
+          "options": [
+            "mitteilen",
+            "mitgeteilt",
+            "mitteilt"
+          ]
+        },
+        {
+          "answer": "kostet",
+          "options": [
+            "kostet",
+            "kosten",
+            "kostest"
+          ]
+        },
+        {
+          "answer": "im",
+          "options": [
+            "im",
+            "in",
+            "am"
+          ]
+        }
+      ],
+      "why": "Bezüglich Ihrer Anzeige · besuchen · mitteilen · kostet · im Voraus"
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "q": "إيه الختام الصح؟",
+      "options": [
+        "Mit freundlichen Grüßen",
+        "Tschüss",
+        "Viele Grüße und Küsse",
+        "Bis später"
+      ],
+      "answer": 0,
+      "why": "Mit freundlichen Grüßen"
+    },
+    {
+      "id": "t3",
+      "type": "mcq",
+      "q": "إيه الضمير الصح في رسالة رسمية؟",
+      "options": [
+        "du",
+        "Sie",
+        "ihr",
+        "er"
+      ],
+      "answer": 1,
+      "why": "Sie (S كبيرة)"
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "q": "Vielen Dank im ___. (شكراً مقدماً)",
+      "answer": "Voraus",
+      "why": "im Voraus",
+      "caseMatters": true
+    },
+    {
+      "id": "t5",
+      "type": "fill",
+      "q": "Ich möchte ___ beschweren. (مع ich)",
+      "answer": "mich",
+      "why": "sich beschweren: ich beschwere mich"
+    },
+    {
+      "id": "t6",
+      "type": "order",
+      "q": "رتّبي: «هكون ممتنة لو وصلني رد سريع»",
+      "words": [
+        "Ich",
+        "würde",
+        "mich",
+        "über",
+        "eine",
+        "schnelle",
+        "Antwort",
+        "freuen"
+      ],
+      "answer": "Ich würde mich über eine schnelle Antwort freuen",
+      "why": "freuen في الآخر."
+    },
+    {
+      "id": "t7",
+      "type": "order",
+      "q": "رتّبي: «بخصوص إعلانكم عندي سؤال»",
+      "words": [
+        "Bezüglich",
+        "Ihrer",
+        "Anzeige",
+        "habe",
+        "ich",
+        "eine",
+        "Frage"
+      ],
+      "answer": "Bezüglich Ihrer Anzeige habe ich eine Frage",
+      "why": "habe في المكان التاني."
+    },
+    {
+      "id": "t8",
+      "type": "match",
+      "q": "وصّلي الكلمة بمعناها",
+      "pairs": [
+        {
+          "l": "die Rechnung",
+          "r": "الفاتورة"
+        },
+        {
+          "l": "die Beschwerde",
+          "r": "الشكوى"
+        },
+        {
+          "l": "die Anzeige",
+          "r": "الإعلان"
+        },
+        {
+          "l": "der Termin",
+          "r": "الموعد"
+        }
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "mcq",
+      "q": "Bis wann soll Frau Berger eine Antwort bekommen?",
+      "options": [
+        "Bis Freitag",
+        "Bis Montag",
+        "Bis März",
+        "Bis morgen"
+      ],
+      "answer": 0,
+      "why": "Könnten Sie mir bitte bis Freitag antworten?",
+      "passage": "Sehr geehrte Damen und Herren,\nich schreibe Ihnen, weil ich am 3. März eine Waschmaschine bestellt habe. Leider ist das Gerät kaputt angekommen. Ich bitte Sie, mir ein neues Gerät zu schicken. Könnten Sie mir bitte bis Freitag antworten?\nMit freundlichen Grüßen\nMaria Berger"
+    },
+    {
+      "id": "t10",
+      "type": "mcq",
+      "q": "Was hat Frau Berger am 3. März gemacht?",
+      "options": [
+        "Sie hat eine Waschmaschine bestellt.",
+        "Sie hat ein Gerät repariert.",
+        "Sie hat angerufen.",
+        "Sie ist umgezogen."
+      ],
+      "answer": 0,
+      "why": "... am 3. März eine Waschmaschine bestellt habe.",
+      "passage": "Sehr geehrte Damen und Herren,\nich schreibe Ihnen, weil ich am 3. März eine Waschmaschine bestellt habe. Leider ist das Gerät kaputt angekommen. Ich bitte Sie, mir ein neues Gerät zu schicken. Könnten Sie mir bitte bis Freitag antworten?\nMit freundlichen Grüßen\nMaria Berger"
+    }
+  ],
+  "writing": {
+    "prompt_ar": "اكتبي رسالة رسمية على نمط الامتحان: استفسار عن كورس.",
+    "example_de": "Sehr geehrte Damen und Herren,\nich schreibe Ihnen, weil ich mich für Ihren Deutschkurs im Herbst interessiere. Könnten Sie mir bitte mitteilen, wann der Kurs beginnt und wie viel er kostet?\nIch kann nur abends kommen, weil ich tagsüber arbeite. Gibt es auch Kurse am Abend?\nVielen Dank im Voraus. Ich würde mich über eine Antwort freuen.\nMit freundlichen Grüßen\n{name}",
+    "checklist_ar": [
+      "Sehr geehrte Damen und Herren,",
+      "Sie / Ihnen بحرف كبير",
+      "Könnten Sie ... bitte ...?",
+      "كل النقاط المطلوبة",
+      "Mit freundlichen Grüßen + اسمك"
+    ],
+    "task": {
+      "title_ar": "استفسار عن كورس ألماني",
+      "register": "formal",
+      "min_words": 55,
+      "time_min": 30,
+      "situation_de": "Sie haben im Internet die Anzeige eines Deutschkurses gesehen. Schreiben Sie eine E-Mail an die Sprachschule.",
+      "situation_ar": "شفتي إعلان كورس ألماني على النت. اكتبي إيميل لمدرسة اللغات.",
+      "points": [
+        {
+          "text_de": "Nennen Sie den Grund für Ihre E-Mail.",
+          "text_ar": "اذكري سبب الرسالة",
+          "kw": [
+            "schreibe",
+            "weil",
+            "anzeige",
+            "interessiere"
+          ]
+        },
+        {
+          "text_de": "Fragen Sie nach Beginn und Kosten.",
+          "text_ar": "اسألي عن البداية والتكلفة",
+          "kw": [
+            "beginn",
+            "kostet",
+            "kosten",
+            "wann",
+            "wie viel"
+          ]
+        },
+        {
+          "text_de": "Erklären Sie, wann Sie Zeit haben.",
+          "text_ar": "اشرحي إمتى عندك وقت",
+          "kw": [
+            "abend",
+            "vormittag",
+            "nachmittag",
+            "zeit",
+            "kann",
+            "tagsüber"
+          ]
+        },
+        {
+          "text_de": "Bitten Sie um eine Antwort.",
+          "text_ar": "اطلبي الرد",
+          "kw": [
+            "antwort",
+            "antworten",
+            "mitteilen",
+            "bestätig"
+          ]
+        }
+      ]
+    }
+  }
+}

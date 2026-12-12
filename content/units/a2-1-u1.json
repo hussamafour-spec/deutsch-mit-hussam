@@ -1,0 +1,518 @@
+{
+  "id": "a2-1-u1",
+  "level": "A2.1",
+  "title_de": "Was habe ich gemacht?",
+  "title_ar": "الماضي: Perfekt",
+  "minutes": 35,
+  "goal_ar": "تحكي اللي حصل امبارح أو الأسبوع اللي فات بجمل صح، وده أهم حاجة في رسائل الامتحان.",
+  "vocab": [
+    {
+      "de": "gestern",
+      "ar": "أمس",
+      "ex_de": "Gestern habe ich gearbeitet.",
+      "ex_ar": "امبارح اشتغلت."
+    },
+    {
+      "de": "letzte Woche",
+      "ar": "الأسبوع اللي فات",
+      "ex_de": "Letzte Woche bin ich nach Berlin gefahren.",
+      "ex_ar": "الأسبوع اللي فات سافرت برلين."
+    },
+    {
+      "de": "gemacht (machen)",
+      "ar": "عمل",
+      "ex_de": "Ich habe Kuchen gemacht.",
+      "ex_ar": "عملت كيك."
+    },
+    {
+      "de": "gelernt (lernen)",
+      "ar": "اتعلم",
+      "ex_de": "Wir haben Deutsch gelernt.",
+      "ex_ar": "اتعلمنا ألماني."
+    },
+    {
+      "de": "gekauft (kaufen)",
+      "ar": "اشترى",
+      "ex_de": "Ich habe Brot gekauft.",
+      "ex_ar": "اشتريت عيش."
+    },
+    {
+      "de": "gegessen (essen)",
+      "ar": "أكل",
+      "ex_de": "Er hat Pizza gegessen.",
+      "ex_ar": "هو أكل بيتزا."
+    },
+    {
+      "de": "gesehen (sehen)",
+      "ar": "شاف",
+      "ex_de": "Ich habe einen Film gesehen.",
+      "ex_ar": "شفت فيلم."
+    },
+    {
+      "de": "geschrieben (schreiben)",
+      "ar": "كتب",
+      "ex_de": "Ich habe eine E-Mail geschrieben.",
+      "ex_ar": "كتبت إيميل."
+    },
+    {
+      "de": "ist gefahren (fahren)",
+      "ar": "سافر / سواق",
+      "ex_de": "Sie ist nach Potsdam gefahren.",
+      "ex_ar": "هي سافرت بوتسدام."
+    },
+    {
+      "de": "ist gegangen (gehen)",
+      "ar": "راح",
+      "ex_de": "Er ist zur Schule gegangen.",
+      "ex_ar": "هو راح المدرسة."
+    },
+    {
+      "de": "ist aufgestanden (aufstehen)",
+      "ar": "صحي / قام",
+      "ex_de": "Ich bin früh aufgestanden.",
+      "ex_ar": "صحيت بدري."
+    },
+    {
+      "de": "besucht (besuchen)",
+      "ar": "زار",
+      "ex_de": "Wir haben Freunde besucht.",
+      "ex_ar": "زرنا أصحابنا."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "rule",
+      "title_ar": "الماضي في الكلام والرسائل: haben/sein + Partizip II",
+      "body_ar": "في الألماني اليومي والرسائل بنحكي اللي حصل بـ Perfekt. الفعل المساعد (haben أو sein) في المكان التاني، واسم المفعول (Partizip II) في آخر الجملة.",
+      "table": [
+        [
+          "Ich habe gestern Deutsch gelernt.",
+          "أنا اتعلمت ألماني امبارح."
+        ],
+        [
+          "Gestern habe ich Deutsch gelernt.",
+          "امبارح أنا اتعلمت ألماني."
+        ],
+        [
+          "Wir haben Brot gekauft.",
+          "إحنا اشترينا عيش."
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "Partizip II: الأفعال العادية ge + جذر + t",
+      "body_ar": "الأفعال العادية: ge + الجذر + t. الأفعال القوية (لازم تحفظيها): ge + الجذر (ممكن يتغيّر) + en.",
+      "table": [
+        [
+          "machen → gemacht",
+          "عادي"
+        ],
+        [
+          "lernen → gelernt",
+          "عادي"
+        ],
+        [
+          "arbeiten → gearbeitet",
+          "عادي (e زيادة بسبب t)"
+        ],
+        [
+          "sehen → gesehen",
+          "قوي"
+        ],
+        [
+          "schreiben → geschrieben",
+          "قوي"
+        ],
+        [
+          "essen → gegessen",
+          "قوي"
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "haben ولا sein؟",
+      "body_ar": "معظم الأفعال مع haben. مع sein بنستخدم أفعال الحركة من مكان لمكان وتغيّر الحالة: gehen, fahren, kommen, aufstehen, bleiben.",
+      "table": [
+        [
+          "Ich bin nach Hause gegangen.",
+          "أنا رحت البيت."
+        ],
+        [
+          "Sie ist früh aufgestanden.",
+          "هي صحيت بدري."
+        ],
+        [
+          "Wir sind in Berlin geblieben.",
+          "إحنا فضلنا في برلين."
+        ],
+        [
+          "Er hat Wasser getrunken.",
+          "هو شرب ميّه (haben)."
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "بدون ge- وأفعال بتتقسّم",
+      "body_ar": "أفعال بتنتهي بـ ieren أو بتبدأ بـ be- ver- ent- er-: ما فيش ge-. والأفعال المنفصلة (auf-, ein-, an-): الـ ge بتروح في النص.",
+      "table": [
+        [
+          "besuchen → besucht",
+          "بدون ge"
+        ],
+        [
+          "telefonieren → telefoniert",
+          "بدون ge"
+        ],
+        [
+          "verstehen → verstanden",
+          "بدون ge"
+        ],
+        [
+          "aufstehen → aufgestanden",
+          "ge في النص"
+        ],
+        [
+          "einkaufen → eingekauft",
+          "ge في النص"
+        ],
+        [
+          "anrufen → angerufen",
+          "ge في النص"
+        ]
+      ]
+    },
+    {
+      "kind": "tip",
+      "title_ar": "war و hatte بدل Perfekt",
+      "body_ar": "مع sein و haben بنستخدم عادةً الماضي البسيط: «Es war schön.» «Ich hatte keine Zeit.» مش «Es ist schön gewesen». استخدميهم في الرسائل."
+    }
+  ],
+  "reading": {
+    "de": "{name} erzählt: Gestern bin ich früh aufgestanden. Ich habe gearbeitet und danach habe ich eingekauft. Am Abend habe ich gekocht und mit {child} gegessen. Dann habe ich Deutsch gelernt.",
+    "ar": "{name} بتحكي: امبارح صحيت بدري. اشتغلت وبعدها اشتريت حاجات. بالليل طبخت وأكلت مع {child}. وبعدين اتعلمت ألماني."
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "fill",
+      "q": "Gestern habe ich Deutsch ___. (lernen)",
+      "answer": "gelernt",
+      "why": "lernen → ge + lern + t"
+    },
+    {
+      "id": "p2",
+      "type": "fill",
+      "q": "Wir haben Brot ___. (kaufen)",
+      "answer": "gekauft",
+      "why": "kaufen → gekauft"
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "q": "Du hast eine E-Mail ___. (schreiben)",
+      "answer": "geschrieben",
+      "why": "schreiben فعل قوي: geschrieben"
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "q": "Ich habe einen Film ___. (sehen)",
+      "answer": "gesehen",
+      "why": "sehen → gesehen"
+    },
+    {
+      "id": "p5",
+      "type": "fill",
+      "q": "Er ist nach Berlin ___. (fahren)",
+      "answer": "gefahren",
+      "why": "fahren مع sein: gefahren"
+    },
+    {
+      "id": "p6",
+      "type": "fill",
+      "q": "Sie ist früh ___. (aufstehen)",
+      "answer": "aufgestanden",
+      "why": "فعل منفصل: auf + ge + standen"
+    },
+    {
+      "id": "p7",
+      "type": "mcq",
+      "q": "Ich ___ gestern nach Hause gegangen.",
+      "options": [
+        "habe",
+        "bin",
+        "hat",
+        "ist"
+      ],
+      "answer": 1,
+      "why": "gehen فعل حركة، فبياخد sein: ich bin gegangen."
+    },
+    {
+      "id": "p8",
+      "type": "mcq",
+      "q": "Wir ___ Freunde besucht.",
+      "options": [
+        "haben",
+        "sind",
+        "hat",
+        "bin"
+      ],
+      "answer": 0,
+      "why": "besuchen مع haben."
+    },
+    {
+      "id": "p9",
+      "type": "order",
+      "q": "رتّبي الجملة: «امبارح عملت كيك»",
+      "words": [
+        "Gestern",
+        "habe",
+        "ich",
+        "Kuchen",
+        "gemacht"
+      ],
+      "answer": "Gestern habe ich Kuchen gemacht",
+      "why": "haben في المكان التاني، وgemacht في آخر الجملة.",
+      "alt": [
+        "Ich habe gestern Kuchen gemacht"
+      ]
+    },
+    {
+      "id": "p10",
+      "type": "match",
+      "q": "وصّلي الفعل بالـ Partizip",
+      "pairs": [
+        {
+          "l": "machen",
+          "r": "gemacht"
+        },
+        {
+          "l": "sehen",
+          "r": "gesehen"
+        },
+        {
+          "l": "besuchen",
+          "r": "besucht"
+        },
+        {
+          "l": "aufstehen",
+          "r": "aufgestanden"
+        }
+      ]
+    },
+    {
+      "id": "p11",
+      "type": "mcq",
+      "q": "Was hat {name} am Abend gemacht?",
+      "options": [
+        "{He_She} hat gekocht.",
+        "{He_She} ist aufgestanden.",
+        "{He_She} hat eingekauft.",
+        "{He_She} hat gearbeitet."
+      ],
+      "answer": 0,
+      "why": "Am Abend habe ich gekocht.",
+      "passage": "{name} erzählt: Gestern bin ich früh aufgestanden. Ich habe gearbeitet und danach habe ich eingekauft. Am Abend habe ich gekocht und mit {child} gegessen. Dann habe ich Deutsch gelernt."
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "fill",
+      "q": "Ich habe gestern Kuchen ___. (backen: gebacken)",
+      "answer": "gebacken",
+      "why": "backen → gebacken"
+    },
+    {
+      "id": "t2",
+      "type": "fill",
+      "q": "Wir haben Fußball ___. (spielen)",
+      "answer": "gespielt",
+      "why": "spielen → gespielt"
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "q": "Du hast ein Buch ___. (lesen)",
+      "answer": "gelesen",
+      "why": "lesen → gelesen"
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "q": "Sie ist nach Hause ___. (kommen)",
+      "answer": "gekommen",
+      "why": "kommen مع sein: gekommen"
+    },
+    {
+      "id": "t5",
+      "type": "fill",
+      "q": "Ich habe Freunde ___. (besuchen)",
+      "answer": "besucht",
+      "why": "بدون ge-: besucht"
+    },
+    {
+      "id": "t6",
+      "type": "fill",
+      "q": "Er hat mich ___. (anrufen)",
+      "answer": "angerufen",
+      "why": "فعل منفصل: an + ge + rufen"
+    },
+    {
+      "id": "t7",
+      "type": "mcq",
+      "q": "Wir ___ in Berlin geblieben.",
+      "options": [
+        "haben",
+        "sind",
+        "hat",
+        "bin"
+      ],
+      "answer": 1,
+      "why": "bleiben مع sein."
+    },
+    {
+      "id": "t8",
+      "type": "mcq",
+      "q": "Gestern ___ ich Deutsch gelernt.",
+      "options": [
+        "habe",
+        "bin",
+        "hat",
+        "ist"
+      ],
+      "answer": 0,
+      "why": "lernen مع haben."
+    },
+    {
+      "id": "t9",
+      "type": "order",
+      "q": "رتّبي الجملة: «الأسبوع اللي فات سافرت برلين»",
+      "words": [
+        "Letzte",
+        "Woche",
+        "bin",
+        "ich",
+        "nach",
+        "Berlin",
+        "gefahren"
+      ],
+      "answer": "Letzte Woche bin ich nach Berlin gefahren",
+      "why": "bin في المكان التاني، وgefahren في الآخر."
+    },
+    {
+      "id": "t10",
+      "type": "match",
+      "q": "وصّلي الفعل بالـ Partizip",
+      "pairs": [
+        {
+          "l": "kaufen",
+          "r": "gekauft"
+        },
+        {
+          "l": "schreiben",
+          "r": "geschrieben"
+        },
+        {
+          "l": "telefonieren",
+          "r": "telefoniert"
+        },
+        {
+          "l": "einkaufen",
+          "r": "eingekauft"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "prompt_ar": "اكتبي 5 جمل عن آخر ويكند باستخدام Perfekt.",
+    "example_de": "Am Samstag bin ich früh aufgestanden. Ich habe eingekauft und das Haus geputzt. Am Abend habe ich Freunde besucht. Wir haben zusammen gegessen. Am Sonntag habe ich Deutsch gelernt.",
+    "checklist_ar": [
+      "haben/sein في المكان التاني",
+      "Partizip II في آخر الجملة",
+      "sein مع أفعال الحركة",
+      "الأسماء بحرف كبير"
+    ],
+    "task": {
+      "title_ar": "رسالة قصيرة: إيه اللي عملتيه في الويكند",
+      "register": "informal",
+      "min_words": 25,
+      "time_min": 15,
+      "situation_de": "Ihre Freundin Mona fragt: „Was hast du am Wochenende gemacht?“ Antworten Sie ihr.",
+      "situation_ar": "صاحبتك منى بتسألك: عملتي إيه في الويكند؟ ردّي عليها.",
+      "points": [
+        {
+          "text_de": "Wohin sind Sie gegangen oder gefahren?",
+          "text_ar": "رحتي فين؟",
+          "kw": [
+            "bin",
+            "gegangen",
+            "gefahren",
+            "besucht"
+          ]
+        },
+        {
+          "text_de": "Was haben Sie gemacht?",
+          "text_ar": "عملتي إيه؟",
+          "kw": [
+            "habe",
+            "gemacht",
+            "gekauft",
+            "gekocht",
+            "gesehen"
+          ]
+        },
+        {
+          "text_de": "Wie war es?",
+          "text_ar": "كان عامل إزاي؟",
+          "kw": [
+            "war",
+            "schön",
+            "toll",
+            "gut",
+            "anstrengend"
+          ]
+        }
+      ]
+    }
+  },
+  "paper": {
+    "title_ar": "ورقة الماضي (Perfekt)",
+    "minutes": 25,
+    "required": false,
+    "sections": [
+      {
+        "type": "complete",
+        "title_ar": "انسخي وكمّلي",
+        "lines": [
+          "Gestern habe ich gearbeitet.",
+          "Am Abend habe ich gekocht.",
+          "Am Samstag bin ich ___."
+        ]
+      },
+      {
+        "type": "free",
+        "title_ar": "اكتبي عن آخر ويكند",
+        "prompt_ar": "اكتبي 5 جمل بالـ Perfekt عن آخر ويكند. استخدمي haben مرتين وsein مرة على الأقل.",
+        "lines": 7
+      },
+      {
+        "type": "dictation",
+        "title_ar": "إملاء",
+        "words": [
+          "gelernt",
+          "gegessen",
+          "gesehen",
+          "geschrieben"
+        ]
+      }
+    ],
+    "check_ar": [
+      "haben أو sein في المكان التاني",
+      "التصريف التالت في آخر الجملة"
+    ]
+  }
+}

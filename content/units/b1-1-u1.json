@@ -1,0 +1,542 @@
+{
+  "id": "b1-1-u1",
+  "level": "B1.1",
+  "title_de": "Weil, dass, wenn, obwohl",
+  "title_ar": "الجمل المركّبة",
+  "minutes": 40,
+  "goal_ar": "تربطي جملتين ببعض وتبرّري رأيك. دي أهم نقلة من A2 لـ B1، والامتحان بيقيّم عليها.",
+  "vocab": [
+    {
+      "de": "weil",
+      "ar": "لأن",
+      "ex_de": "Ich bleibe zu Hause, weil ich krank bin.",
+      "ex_ar": "هفضل في البيت لأني تعبانة."
+    },
+    {
+      "de": "dass",
+      "ar": "إن / أن",
+      "ex_de": "Ich glaube, dass er kommt.",
+      "ex_ar": "أعتقد إنه هييجي."
+    },
+    {
+      "de": "wenn",
+      "ar": "لما / لو",
+      "ex_de": "Wenn ich Zeit habe, rufe ich an.",
+      "ex_ar": "لما يبقى عندي وقت هتصل."
+    },
+    {
+      "de": "obwohl",
+      "ar": "رغم إن",
+      "ex_de": "Ich gehe arbeiten, obwohl ich müde bin.",
+      "ex_ar": "باروح الشغل رغم إني تعبانة."
+    },
+    {
+      "de": "deshalb",
+      "ar": "علشان كده",
+      "ex_de": "Ich habe keine Zeit. Deshalb kann ich nicht kommen.",
+      "ex_ar": "معنديش وقت. علشان كده مقدرش آجي."
+    },
+    {
+      "de": "denn",
+      "ar": "لأن (جملة عادية)",
+      "ex_de": "Ich bleibe hier, denn es regnet.",
+      "ex_ar": "هفضل هنا لأن الدنيا بتمطر."
+    },
+    {
+      "de": "trotzdem",
+      "ar": "برضه / مع ذلك",
+      "ex_de": "Es regnet, trotzdem gehe ich spazieren.",
+      "ex_ar": "بتمطر، ومع ذلك هتمشى."
+    },
+    {
+      "de": "außerdem",
+      "ar": "كمان / بالإضافة لكده",
+      "ex_de": "Außerdem habe ich Hunger.",
+      "ex_ar": "وكمان أنا جعانة."
+    },
+    {
+      "de": "ich glaube / ich denke",
+      "ar": "أعتقد",
+      "ex_de": "Ich denke, dass das gut ist.",
+      "ex_ar": "أعتقد إن ده كويس."
+    },
+    {
+      "de": "hoffentlich",
+      "ar": "إن شاء الله / يا رب",
+      "ex_de": "Hoffentlich kommst du bald.",
+      "ex_ar": "إن شاء الله تيجي قريب."
+    },
+    {
+      "de": "leider",
+      "ar": "للأسف",
+      "ex_de": "Leider habe ich keine Zeit.",
+      "ex_ar": "للأسف معنديش وقت."
+    },
+    {
+      "de": "zuerst / danach",
+      "ar": "الأول / بعدها",
+      "ex_de": "Zuerst arbeite ich, danach koche ich.",
+      "ex_ar": "الأول باشتغل، بعدها باطبخ."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "rule",
+      "title_ar": "weil: الفعل بيروح آخر الجملة الفرعية",
+      "body_ar": "بعد weil، dass، wenn، obwohl: الفاعل بعدها على طول، والفعل المتصرّف بيروح في آخر الجملة. ولازم فاصلة قبلها. ده أكتر غلط في الكتابة!",
+      "table": [
+        [
+          "Ich lerne Deutsch, weil ich arbeiten möchte.",
+          "باتعلم ألماني لأني عايزة أشتغل."
+        ],
+        [
+          "Er bleibt zu Hause, weil er krank ist.",
+          "هو في البيت لأنه تعبان."
+        ],
+        [
+          "Ich komme nicht, weil ich arbeiten muss.",
+          "مش جاية لأني لازم أشتغل."
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "dass: بعد أفعال الرأي والشعور",
+      "body_ar": "بعد glauben, denken, hoffen, wissen, sich freuen بنستخدم dass والفعل في الآخر:",
+      "table": [
+        [
+          "Ich glaube, dass sie gut Deutsch spricht.",
+          "أعتقد إنها بتتكلم ألماني كويس."
+        ],
+        [
+          "Ich freue mich, dass du kommst.",
+          "مبسوطة إنك جاية."
+        ],
+        [
+          "Ich hoffe, dass es dir gut geht.",
+          "أتمنى تكوني كويسة."
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "wenn: لو بدأتي بالجملة الفرعية، الفعل في الرئيسية بيجي الأول",
+      "body_ar": "لما الجملة الفرعية تيجي الأول، الجملة الرئيسية بتبدأ بالفعل (مش الفاعل):",
+      "table": [
+        [
+          "Wenn ich Zeit habe, rufe ich dich an.",
+          "لما يبقى عندي وقت هاتصل بيكي."
+        ],
+        [
+          "Ich rufe dich an, wenn ich Zeit habe.",
+          "هاتصل بيكي لما يبقى عندي وقت."
+        ],
+        [
+          "Wenn es regnet, bleiben wir zu Hause.",
+          "لو بتمطر هنفضل في البيت."
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "obwohl، denn، deshalb، trotzdem",
+      "body_ar": "obwohl = رغم إن (فعل في الآخر). denn = لأن (ترتيب عادي، ما بتغيّرش). deshalb و trotzdem بتيجي في أول الجملة والفعل بعدها على طول.",
+      "table": [
+        [
+          "Ich gehe arbeiten, obwohl ich krank bin.",
+          "باروح الشغل رغم إني تعبانة."
+        ],
+        [
+          "Ich bleibe hier, denn ich bin müde.",
+          "هفضل هنا لأني تعبانة."
+        ],
+        [
+          "Ich habe Hunger. Deshalb koche ich.",
+          "جعانة. علشان كده باطبخ."
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "مع أفعال الإمكان وPerfekt",
+      "body_ar": "الفعل المتصرّف هو اللي بيروح آخر الجملة، وبيبقى بعد الـ Infinitiv أو الـ Partizip:",
+      "table": [
+        [
+          "..., weil ich nicht kommen kann.",
+          "لأني مقدرش آجي"
+        ],
+        [
+          "..., weil ich gestern gearbeitet habe.",
+          "لأني اشتغلت امبارح"
+        ],
+        [
+          "..., dass er gekommen ist.",
+          "إنه جه"
+        ]
+      ]
+    },
+    {
+      "kind": "tip",
+      "title_ar": "قاعدة الفاصلة",
+      "body_ar": "قبل weil, dass, wenn, obwohl دايماً فاصلة. وبعد الجملة الفرعية لو جت الأول برضه فاصلة. المصحّح بيلاحظ."
+    }
+  ],
+  "reading": {
+    "de": "{name} lernt Deutsch, weil {he_she} die Prüfung machen möchte. Obwohl {he_she} viel arbeitet, lernt {he_she} jeden Tag. Wenn {he_she} Zeit hat, schreibt {he_she} eine E-Mail. {He_She} glaubt, dass {he_she} bald besser schreibt.",
+    "ar": "{name} بتتعلم ألماني لأنها عايزة تعمل الامتحان. رغم إنها بتشتغل كتير، بتتعلم كل يوم. لما يبقى عندها وقت، بتكتب إيميل. وبتعتقد إنها هتكتب أحسن قريب."
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "fill",
+      "q": "Ich bleibe zu Hause, weil ich krank ___. (sein)",
+      "answer": "bin",
+      "why": "في آخر الجملة الفرعية: ich ... bin"
+    },
+    {
+      "id": "p2",
+      "type": "fill",
+      "q": "Ich glaube, dass du recht ___. (haben)",
+      "answer": "hast",
+      "why": "dass ... du hast"
+    },
+    {
+      "id": "p3",
+      "type": "fill",
+      "q": "Er kommt nicht, weil er arbeiten ___. (müssen)",
+      "answer": "muss",
+      "why": "er muss في الآخر"
+    },
+    {
+      "id": "p4",
+      "type": "fill",
+      "q": "Ich bin müde, obwohl ich viel ___ habe. (schlafen: geschlafen)",
+      "answer": "geschlafen",
+      "why": "Partizip + habe في الآخر"
+    },
+    {
+      "id": "p5",
+      "type": "mcq",
+      "q": "Er kommt nicht, weil ___",
+      "options": [
+        "er krank ist",
+        "ist er krank",
+        "er ist krank",
+        "krank er ist"
+      ],
+      "answer": 0,
+      "why": "بعد weil الفعل في الآخر."
+    },
+    {
+      "id": "p6",
+      "type": "mcq",
+      "q": "Wenn es regnet, ___ wir zu Hause.",
+      "options": [
+        "bleiben",
+        "wir bleiben",
+        "bleibe",
+        "bleibt"
+      ],
+      "answer": 0,
+      "why": "الجملة الفرعية الأول → الفعل الأول في الرئيسية: bleiben wir."
+    },
+    {
+      "id": "p7",
+      "type": "mcq",
+      "q": "Ich lerne jeden Tag. ___ spreche ich besser.",
+      "options": [
+        "Deshalb",
+        "Weil",
+        "Dass",
+        "Wenn"
+      ],
+      "answer": 0,
+      "why": "Deshalb + الفعل على طول."
+    },
+    {
+      "id": "p8",
+      "type": "order",
+      "q": "رتّبي: «باتعلم ألماني لأني عايزة أشتغل»",
+      "words": [
+        "Ich",
+        "lerne",
+        "Deutsch,",
+        "weil",
+        "ich",
+        "arbeiten",
+        "möchte"
+      ],
+      "answer": "Ich lerne Deutsch, weil ich arbeiten möchte",
+      "why": "möchte في آخر الجملة الفرعية."
+    },
+    {
+      "id": "p9",
+      "type": "order",
+      "q": "رتّبي: «لما يبقى عندي وقت، هاتصل بيك»",
+      "words": [
+        "Wenn",
+        "ich",
+        "Zeit",
+        "habe,",
+        "rufe",
+        "ich",
+        "dich",
+        "an"
+      ],
+      "answer": "Wenn ich Zeit habe, rufe ich dich an",
+      "why": "بعد الفاصلة: rufe ثم ich."
+    },
+    {
+      "id": "p10",
+      "type": "match",
+      "q": "وصّلي كل رابط بمعناه",
+      "pairs": [
+        {
+          "l": "weil",
+          "r": "لأن"
+        },
+        {
+          "l": "obwohl",
+          "r": "رغم إن"
+        },
+        {
+          "l": "wenn",
+          "r": "لما / لو"
+        },
+        {
+          "l": "deshalb",
+          "r": "علشان كده"
+        }
+      ]
+    },
+    {
+      "id": "p11",
+      "type": "cloze",
+      "q": "اختاري الكلمة الصح لكل فراغ",
+      "text": "Ich lerne Deutsch, [1] ich in Deutschland arbeiten möchte. Ich glaube, [2] Deutsch sehr wichtig ist. [3] ich Zeit habe, lerne ich jeden Tag. Heute bin ich müde, [4] ich lerne trotzdem.",
+      "gaps": [
+        {
+          "answer": "weil",
+          "options": [
+            "weil",
+            "denn",
+            "dass"
+          ]
+        },
+        {
+          "answer": "dass",
+          "options": [
+            "dass",
+            "weil",
+            "wenn"
+          ]
+        },
+        {
+          "answer": "Wenn",
+          "options": [
+            "Wenn",
+            "Weil",
+            "Dass"
+          ]
+        },
+        {
+          "answer": "aber",
+          "options": [
+            "aber",
+            "weil",
+            "dass"
+          ]
+        }
+      ],
+      "why": "weil ... möchte · dass ... ist · Wenn ... habe · aber + ترتيب عادي"
+    },
+    {
+      "id": "p12",
+      "type": "mcq",
+      "q": "Warum lernt {name} Deutsch?",
+      "options": [
+        "Weil {he_she} die Prüfung machen möchte.",
+        "Weil {he_she} Zeit hat.",
+        "Weil {he_she} müde ist.",
+        "Weil {he_she} eine E-Mail schreibt."
+      ],
+      "answer": 0,
+      "why": "... weil sie die Prüfung machen möchte.",
+      "passage": "{name} lernt Deutsch, weil {he_she} die Prüfung machen möchte. Obwohl {he_she} viel arbeitet, lernt {he_she} jeden Tag. Wenn {he_she} Zeit hat, schreibt {he_she} eine E-Mail. {He_She} glaubt, dass {he_she} bald besser schreibt."
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "fill",
+      "q": "Ich komme nicht, weil ich krank ___. (sein)",
+      "answer": "bin",
+      "why": "ich bin في الآخر"
+    },
+    {
+      "id": "t2",
+      "type": "fill",
+      "q": "Sie lernt Deutsch, weil sie arbeiten ___. (möchten: sie)",
+      "answer": "möchte",
+      "why": "sie möchte في الآخر"
+    },
+    {
+      "id": "t3",
+      "type": "fill",
+      "q": "Ich hoffe, dass es dir gut ___. (gehen)",
+      "answer": "geht",
+      "why": "es geht في الآخر"
+    },
+    {
+      "id": "t4",
+      "type": "fill",
+      "q": "Er ist müde, weil er gestern spät ins Bett ___ ist. (gehen: gegangen)",
+      "answer": "gegangen",
+      "why": "gegangen ist في الآخر"
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "q": "Ich gehe arbeiten, ___ ich krank bin.",
+      "options": [
+        "obwohl",
+        "deshalb",
+        "denn",
+        "trotzdem"
+      ],
+      "answer": 0,
+      "why": "obwohl + فعل في الآخر."
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "q": "___ ich Zeit habe, rufe ich dich an.",
+      "options": [
+        "Wenn",
+        "Weil",
+        "Dass",
+        "Obwohl"
+      ],
+      "answer": 0,
+      "why": "Wenn ... habe, rufe ich ..."
+    },
+    {
+      "id": "t7",
+      "type": "mcq",
+      "q": "Ich habe keine Zeit. ___ kann ich nicht kommen.",
+      "options": [
+        "Deshalb",
+        "Weil",
+        "Dass",
+        "Wenn"
+      ],
+      "answer": 0,
+      "why": "Deshalb + الفعل على طول."
+    },
+    {
+      "id": "t8",
+      "type": "order",
+      "q": "رتّبي: «أعتقد إنها بتتكلم ألماني كويس»",
+      "words": [
+        "Ich",
+        "glaube,",
+        "dass",
+        "sie",
+        "gut",
+        "Deutsch",
+        "spricht"
+      ],
+      "answer": "Ich glaube, dass sie gut Deutsch spricht",
+      "why": "spricht في الآخر."
+    },
+    {
+      "id": "t9",
+      "type": "order",
+      "q": "رتّبي: «رغم إني تعبانة، باتعلم ألماني»",
+      "words": [
+        "Obwohl",
+        "ich",
+        "müde",
+        "bin,",
+        "lerne",
+        "ich",
+        "Deutsch"
+      ],
+      "answer": "Obwohl ich müde bin, lerne ich Deutsch",
+      "why": "bin في الآخر، وبعد الفاصلة lerne ich."
+    },
+    {
+      "id": "t10",
+      "type": "match",
+      "q": "وصّلي كل رابط بمعناه",
+      "pairs": [
+        {
+          "l": "dass",
+          "r": "إن / أن"
+        },
+        {
+          "l": "denn",
+          "r": "لأن (ترتيب عادي)"
+        },
+        {
+          "l": "trotzdem",
+          "r": "برضه"
+        },
+        {
+          "l": "außerdem",
+          "r": "كمان"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "prompt_ar": "اكتبي 5 جمل تشرحي فيها ليه بتتعلمي ألماني، باستخدام weil و obwohl و wenn و dass.",
+    "example_de": "Ich lerne Deutsch, weil ich in Deutschland arbeite. Obwohl ich wenig Zeit habe, lerne ich jeden Tag. Wenn ich Fehler mache, schreibe ich sie auf. Ich glaube, dass mein Deutsch besser wird. Außerdem möchte ich die Prüfung bestehen.",
+    "checklist_ar": [
+      "الفعل في آخر الجملة بعد weil / dass / obwohl",
+      "فاصلة قبل weil / dass / wenn / obwohl",
+      "wenn في الأول → الفعل الأول في الرئيسية",
+      "الأسماء بحرف كبير"
+    ],
+    "task": {
+      "title_ar": "اكتبي عن نفسك: ليه بتتعلمي ألماني؟",
+      "register": "informal",
+      "min_words": 35,
+      "time_min": 15,
+      "situation_de": "Ihre Freundin Mona fragt: „Warum lernst du Deutsch und wie lernst du?“ Antworten Sie.",
+      "situation_ar": "صاحبتك منى بتسألك: ليه بتتعلمي ألماني وإزاي؟",
+      "points": [
+        {
+          "text_de": "Warum lernen Sie Deutsch? (weil ...)",
+          "text_ar": "ليه بتتعلمي؟ (weil)",
+          "kw": [
+            "weil"
+          ]
+        },
+        {
+          "text_de": "Was ist schwierig? (obwohl ...)",
+          "text_ar": "إيه الصعب؟ (obwohl)",
+          "kw": [
+            "obwohl",
+            "schwierig",
+            "schwer"
+          ]
+        },
+        {
+          "text_de": "Wann lernen Sie? (wenn ...)",
+          "text_ar": "إمتى بتتعلمي؟ (wenn)",
+          "kw": [
+            "wenn"
+          ]
+        },
+        {
+          "text_de": "Was glauben Sie? (dass ...)",
+          "text_ar": "إيه رأيك/توقعك؟ (dass)",
+          "kw": [
+            "dass"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,561 @@
+{
+  "id": "b1-2-u3",
+  "level": "B1.2",
+  "title_de": "Lesen und Sprachbausteine",
+  "title_ar": "القراءة وملء الفراغات (استراتيجية الامتحان)",
+  "minutes": 45,
+  "goal_ar": "تفهمي شكل أسئلة القراءة والفراغات في الامتحان وتتعاملي معاها بخطة، مش بالتخمين.",
+  "vocab": [
+    {
+      "de": "Kreuzen Sie an.",
+      "ar": "ضعي علامة ✓ على الإجابة.",
+      "ex_de": "Kreuzen Sie die richtige Lösung an.",
+      "ex_ar": "ضعي علامة على الحل الصح."
+    },
+    {
+      "de": "Ergänzen Sie.",
+      "ar": "كمّلي.",
+      "ex_de": "Ergänzen Sie die Lücken.",
+      "ex_ar": "كمّلي الفراغات."
+    },
+    {
+      "de": "Ordnen Sie zu.",
+      "ar": "وصّلي / صنّفي.",
+      "ex_de": "Ordnen Sie die Überschriften zu.",
+      "ex_ar": "وصّلي العناوين."
+    },
+    {
+      "de": "Lesen Sie den Text.",
+      "ar": "اقرئي النص.",
+      "ex_de": "Lesen Sie den Text zuerst ganz.",
+      "ex_ar": "اقرئي النص كله الأول."
+    },
+    {
+      "de": "richtig / falsch",
+      "ar": "صح / غلط",
+      "ex_de": "Die Aussage ist richtig.",
+      "ex_ar": "الجملة صح."
+    },
+    {
+      "de": "steht nicht im Text",
+      "ar": "مش مذكور في النص",
+      "ex_de": "Das steht nicht im Text.",
+      "ex_ar": "ده مش مكتوب في النص."
+    },
+    {
+      "de": "die Überschrift",
+      "ar": "العنوان",
+      "ex_de": "Welche Überschrift passt?",
+      "ex_ar": "أنهي عنوان مناسب؟"
+    },
+    {
+      "de": "der Absatz",
+      "ar": "الفقرة",
+      "ex_de": "Lesen Sie den zweiten Absatz.",
+      "ex_ar": "اقرئي الفقرة التانية."
+    },
+    {
+      "de": "die Lösung",
+      "ar": "الحل / الإجابة",
+      "ex_de": "Die Lösung ist b.",
+      "ex_ar": "الإجابة b."
+    },
+    {
+      "de": "die Lücke",
+      "ar": "الفراغ",
+      "ex_de": "Ergänzen Sie die Lücke.",
+      "ex_ar": "كمّلي الفراغ."
+    },
+    {
+      "de": "die Aussage",
+      "ar": "الجملة / العبارة",
+      "ex_de": "Welche Aussage ist falsch?",
+      "ex_ar": "أنهي جملة غلط؟"
+    },
+    {
+      "de": "die Anzeige",
+      "ar": "الإعلان",
+      "ex_de": "Ich habe eine Anzeige gelesen.",
+      "ex_ar": "قرأت إعلان."
+    }
+  ],
+  "learn": [
+    {
+      "kind": "rule",
+      "title_ar": "أسئلة صح / غلط / مش مذكور",
+      "body_ar": "اقرئي الجملة، وابحثي عن الفقرة في النص. «richtig»: النص بيقول نفس المعنى (غالباً بكلمات تانية). «falsch»: النص بيقول عكسه. «steht nicht im Text»: النص ما بيتكلمش عن الموضوع خالص (حتى لو منطقي إنه صح).",
+      "table": [
+        [
+          "Nebenkosten sind schon dabei.",
+          "= Man muss sie nicht extra bezahlen (richtig)"
+        ],
+        [
+          "Besichtigung am Donnerstag.",
+          "≠ Mittwoch (falsch)"
+        ],
+        [
+          "Balkon im Text، Garten لا.",
+          "Garten = steht nicht im Text"
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "خطة القراءة",
+      "body_ar": "1) اقرئي الأسئلة الأول واسألي نفسك إيه المطلوب (أرقام؟ أسماء؟ سبب؟). 2) اقرئي النص مرة سريعة. 3) لكل سؤال حدّدي فقرته. 4) انتبهي للمقارنات والنفي (nicht, kein, nur, schon, noch). 5) لو ما فهمتيش كلمة، كمّلي من السياق ولا توقفي.",
+      "table": [
+        [
+          "Zahlen",
+          "واخدي بالك: 780 € ≠ 7,80 €"
+        ],
+        [
+          "Verneinung",
+          "nicht / kein بتقلب المعنى"
+        ],
+        [
+          "Synonyme",
+          "النص بيستخدم كلمات مرادفة للسؤال"
+        ]
+      ]
+    },
+    {
+      "kind": "rule",
+      "title_ar": "Sprachbausteine (ملء الفراغات)",
+      "body_ar": "اقرئي النص كله الأول عشان تفهمي الفكرة. وبعدين لكل فراغ اسألي: هو فعل؟ حرف جر؟ أداة؟ رابط (weil/dass/obwohl)؟ شوفي الكلمة اللي قبل وبعد الفراغ. ولو في قايمة كلمات استبعدي اللي استخدمتيها وكل كلمة بتتستخدم مرة واحدة.",
+      "table": [
+        [
+          "فعل",
+          "ich ___ → التصريف مع الفاعل؟"
+        ],
+        [
+          "حرف جر",
+          "gespannt auf · warten auf · sich freuen über/auf"
+        ],
+        [
+          "رابط",
+          "weil ← فعل في الآخر؟ Wenn ← فعل أول في الرئيسية؟"
+        ]
+      ]
+    },
+    {
+      "kind": "tip",
+      "title_ar": "الوقت",
+      "body_ar": "مش هتقدري تقرئي كل كلمة. حدّدي دقايق لكل نص، ولو سؤال أخد وقت علّميه وارجعي له في الآخر. غلطة وقت = درجات ضايعة."
+    }
+  ],
+  "texts": {
+    "t1": "Betreff: Wohnungsbesichtigung\nLiebe Frau Hoffmann,\nvielen Dank für Ihre Nachricht. Die Wohnung in der Lindenstraße 12 ist noch frei. Sie hat drei Zimmer, eine Küche und einen kleinen Balkon. Die Miete beträgt 780 Euro im Monat, die Nebenkosten sind schon dabei. Sie können die Wohnung am Donnerstag um 17 Uhr besichtigen. Bitte bringen Sie einen Ausweis mit. Wenn Sie den Termin nicht wahrnehmen können, rufen Sie mich bitte bis Mittwoch an.\nMit freundlichen Grüßen\nPeter Brandt",
+    "t2": "Neue Fahrradwege in Potsdam\nDie Stadt Potsdam baut im nächsten Jahr zehn Kilometer neue Fahrradwege. Damit soll der Verkehr in der Innenstadt sicherer werden. Viele Menschen fahren heute mit dem Fahrrad zur Arbeit, weil das schneller und billiger ist als mit dem Auto. Die Bauarbeiten beginnen im März und dauern ungefähr acht Monate. In dieser Zeit müssen Autofahrer an einigen Straßen mit Staus rechnen. Die Stadt bittet deshalb alle, wenn möglich öffentliche Verkehrsmittel zu benutzen.",
+    "t3": "Flohmarkt im Haus\nLiebe Nachbarn, am Samstag, den 14. Juni, findet bei uns im Haus ein Flohmarkt statt. Von 10 bis 15 Uhr kann jeder im Hof Dinge verkaufen. Wer mitmachen möchte, muss sich bis zum 10. Juni bei Frau Keller anmelden. Ein Tisch kostet fünf Euro. Kaffee und Kuchen gibt es kostenlos. Bei Regen fällt der Flohmarkt aus."
+  },
+  "reading": {
+    "de": "Betreff: Wohnungsbesichtigung\nLiebe Frau Hoffmann,\nvielen Dank für Ihre Nachricht. Die Wohnung in der Lindenstraße 12 ist noch frei. Sie hat drei Zimmer, eine Küche und einen kleinen Balkon. Die Miete beträgt 780 Euro im Monat, die Nebenkosten sind schon dabei. Sie können die Wohnung am Donnerstag um 17 Uhr besichtigen. Bitte bringen Sie einen Ausweis mit. Wenn Sie den Termin nicht wahrnehmen können, rufen Sie mich bitte bis Mittwoch an.\nMit freundlichen Grüßen\nPeter Brandt",
+    "ar": "رسالة من بيتر براندت لفرو هوفمان عن شقة في Lindenstraße 12: ثلاث غرف وبلكونة، الإيجار 780 يورو شامل المصاريف، المعاينة الخميس الساعة 5، ولازم تجيب هوية."
+  },
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mcq",
+      "q": "Die Wohnung hat drei Zimmer.",
+      "options": [
+        "richtig",
+        "falsch",
+        "steht nicht im Text"
+      ],
+      "answer": 0,
+      "why": "Sie hat drei Zimmer ... = richtig.",
+      "passage_id": "t1",
+      "fixed": true
+    },
+    {
+      "id": "p2",
+      "type": "mcq",
+      "q": "Die Nebenkosten muss man extra bezahlen.",
+      "options": [
+        "richtig",
+        "falsch",
+        "steht nicht im Text"
+      ],
+      "answer": 1,
+      "why": "die Nebenkosten sind schon dabei = falsch.",
+      "passage_id": "t1",
+      "fixed": true
+    },
+    {
+      "id": "p3",
+      "type": "mcq",
+      "q": "Die Besichtigung ist am Mittwoch.",
+      "options": [
+        "richtig",
+        "falsch",
+        "steht nicht im Text"
+      ],
+      "answer": 1,
+      "why": "Besichtigung am Donnerstag = falsch.",
+      "passage_id": "t1",
+      "fixed": true
+    },
+    {
+      "id": "p4",
+      "type": "mcq",
+      "q": "Die Wohnung hat einen Garten.",
+      "options": [
+        "richtig",
+        "falsch",
+        "steht nicht im Text"
+      ],
+      "answer": 2,
+      "why": "Balkon ist im Text، Garten مش مذكور.",
+      "passage_id": "t1",
+      "fixed": true
+    },
+    {
+      "id": "p5",
+      "type": "mcq",
+      "q": "Warum bauen die Stadt neue Fahrradwege?",
+      "options": [
+        "Damit der Verkehr sicherer wird.",
+        "Damit mehr Autos fahren.",
+        "Weil das Fahrrad teurer ist.",
+        "Weil die Menschen nicht arbeiten."
+      ],
+      "answer": 0,
+      "why": "Damit soll der Verkehr in der Innenstadt sicherer werden.",
+      "passage_id": "t2"
+    },
+    {
+      "id": "p6",
+      "type": "mcq",
+      "q": "Wie lange dauern die Bauarbeiten?",
+      "options": [
+        "Ungefähr acht Monate",
+        "Ein Jahr",
+        "Zehn Monate",
+        "Zwei Wochen"
+      ],
+      "answer": 0,
+      "why": "... dauern ungefähr acht Monate.",
+      "passage_id": "t2"
+    },
+    {
+      "id": "p7",
+      "type": "cloze",
+      "q": "اختاري الكلمة الصح لكل فراغ",
+      "text": "Liebe Julia,\nvielen Dank [1] deine Einladung zur Hochzeit! Ich freue mich sehr [2], dass ihr heiratet. Leider kann ich nicht kommen, [3] ich in dieser Woche arbeiten muss. Ich habe in diesem Jahr schon [4] Urlaub genommen. Wenn ihr Lust [5], besuche ich euch im nächsten Monat. Ich rufe dich [6], sobald ich Zeit habe.",
+      "gaps": [
+        {
+          "answer": "für",
+          "options": [
+            "für",
+            "von",
+            "an"
+          ]
+        },
+        {
+          "answer": "darüber",
+          "options": [
+            "darüber",
+            "dafür",
+            "davon"
+          ]
+        },
+        {
+          "answer": "weil",
+          "options": [
+            "weil",
+            "obwohl",
+            "dass"
+          ]
+        },
+        {
+          "answer": "viel",
+          "options": [
+            "viel",
+            "viele",
+            "vielen"
+          ]
+        },
+        {
+          "answer": "habt",
+          "options": [
+            "habt",
+            "haben",
+            "hast"
+          ]
+        },
+        {
+          "answer": "an",
+          "options": [
+            "an",
+            "auf",
+            "zu"
+          ]
+        }
+      ],
+      "why": "für · sich freuen darüber · weil ... muss · viel Urlaub · ihr habt · anrufen"
+    },
+    {
+      "id": "p8",
+      "type": "cloze",
+      "q": "اختاري من قايمة الكلمات (كل كلمة مرة واحدة)",
+      "text": "Liebe Kolleginnen und Kollegen,\nam Freitag [1] unsere Firma ein Sommerfest. Alle Mitarbeiter sind [2] eingeladen. Das Fest [3] um 16 Uhr im Garten. Bitte [4] Sie bis Mittwoch, ob Sie [5] möchten.",
+      "gaps": [
+        {
+          "answer": "feiert"
+        },
+        {
+          "answer": "herzlich"
+        },
+        {
+          "answer": "beginnt"
+        },
+        {
+          "answer": "sagen"
+        },
+        {
+          "answer": "teilnehmen"
+        }
+      ],
+      "why": "feiert · herzlich · beginnt · sagen · teilnehmen",
+      "bank": [
+        "feiert",
+        "herzlich",
+        "beginnt",
+        "sagen",
+        "teilnehmen",
+        "wegen",
+        "kaum",
+        "weil"
+      ]
+    },
+    {
+      "id": "p9",
+      "type": "match",
+      "q": "وصّلي التعليمة بمعناها",
+      "pairs": [
+        {
+          "l": "Kreuzen Sie an.",
+          "r": "ضعي علامة ✓"
+        },
+        {
+          "l": "Ergänzen Sie.",
+          "r": "كمّلي"
+        },
+        {
+          "l": "Ordnen Sie zu.",
+          "r": "وصّلي"
+        },
+        {
+          "l": "Lesen Sie den Text.",
+          "r": "اقرئي النص"
+        }
+      ]
+    },
+    {
+      "id": "p10",
+      "type": "mcq",
+      "q": "إيه أول خطوة في الـ Sprachbausteine؟",
+      "options": [
+        "أقرأ النص كله لأفهم الفكرة",
+        "أبدأ بأول فراغ فوراً",
+        "أخمّن كل الإجابات",
+        "أترك الفراغات"
+      ],
+      "answer": 0,
+      "why": "اقرئي النص كله الأول."
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "mcq",
+      "q": "Der Flohmarkt findet im Hof statt.",
+      "options": [
+        "richtig",
+        "falsch",
+        "steht nicht im Text"
+      ],
+      "answer": 0,
+      "why": "... können im Hof Dinge verkaufen.",
+      "passage_id": "t3",
+      "fixed": true
+    },
+    {
+      "id": "t2",
+      "type": "mcq",
+      "q": "Ein Tisch ist kostenlos.",
+      "options": [
+        "richtig",
+        "falsch",
+        "steht nicht im Text"
+      ],
+      "answer": 1,
+      "why": "Ein Tisch kostet fünf Euro.",
+      "passage_id": "t3",
+      "fixed": true
+    },
+    {
+      "id": "t3",
+      "type": "mcq",
+      "q": "Der Flohmarkt beginnt um 10 Uhr.",
+      "options": [
+        "richtig",
+        "falsch",
+        "steht nicht im Text"
+      ],
+      "answer": 0,
+      "why": "Von 10 bis 15 Uhr.",
+      "passage_id": "t3",
+      "fixed": true
+    },
+    {
+      "id": "t4",
+      "type": "mcq",
+      "q": "Bei Regen findet der Flohmarkt trotzdem statt.",
+      "options": [
+        "richtig",
+        "falsch",
+        "steht nicht im Text"
+      ],
+      "answer": 1,
+      "why": "Bei Regen fällt der Flohmarkt aus.",
+      "passage_id": "t3",
+      "fixed": true
+    },
+    {
+      "id": "t5",
+      "type": "mcq",
+      "q": "Frau Keller verkauft selbst Kuchen.",
+      "options": [
+        "richtig",
+        "falsch",
+        "steht nicht im Text"
+      ],
+      "answer": 2,
+      "why": "Kaffee und Kuchen gibt es kostenlos، لكن مين بيقدّمه مش مذكور.",
+      "passage_id": "t3",
+      "fixed": true
+    },
+    {
+      "id": "t6",
+      "type": "mcq",
+      "q": "Was bittet die Stadt?",
+      "options": [
+        "Öffentliche Verkehrsmittel zu benutzen",
+        "Mehr Auto zu fahren",
+        "Nicht zu arbeiten",
+        "Fahrräder zu kaufen"
+      ],
+      "answer": 0,
+      "why": "... öffentliche Verkehrsmittel zu benutzen.",
+      "passage_id": "t2"
+    },
+    {
+      "id": "t7",
+      "type": "cloze",
+      "q": "اختاري الكلمة الصح",
+      "text": "Hallo Tom,\nich schreibe dir, [1] ich dich zu meiner Party einladen möchte. Sie findet [2] Samstag statt. Kommst du [3]? Bring bitte etwas zu trinken [4]. Ich freue mich [5] dich!",
+      "gaps": [
+        {
+          "answer": "weil",
+          "options": [
+            "weil",
+            "dass",
+            "ob"
+          ]
+        },
+        {
+          "answer": "am",
+          "options": [
+            "am",
+            "im",
+            "um"
+          ]
+        },
+        {
+          "answer": "auch",
+          "options": [
+            "auch",
+            "noch",
+            "schon"
+          ]
+        },
+        {
+          "answer": "mit",
+          "options": [
+            "mit",
+            "an",
+            "auf"
+          ]
+        },
+        {
+          "answer": "auf",
+          "options": [
+            "auf",
+            "über",
+            "für"
+          ]
+        }
+      ],
+      "why": "weil · am Samstag · auch · mitbringen · sich freuen auf"
+    },
+    {
+      "id": "t8",
+      "type": "match",
+      "q": "وصّلي الكلمة بمعناها",
+      "pairs": [
+        {
+          "l": "die Lücke",
+          "r": "الفراغ"
+        },
+        {
+          "l": "die Überschrift",
+          "r": "العنوان"
+        },
+        {
+          "l": "die Lösung",
+          "r": "الحل"
+        },
+        {
+          "l": "der Absatz",
+          "r": "الفقرة"
+        }
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "mcq",
+      "q": "«steht nicht im Text» معناها:",
+      "options": [
+        "النص ما بيتكلمش عن ده",
+        "النص بيقول عكسه",
+        "النص بيقول نفس المعنى",
+        "الجملة غلط لغوياً"
+      ],
+      "answer": 0,
+      "why": "ما بيتذكرش أصلاً."
+    },
+    {
+      "id": "t10",
+      "type": "mcq",
+      "q": "في الاختيار من متعدد، إيه الأفضل؟",
+      "options": [
+        "أقرأ السؤال الأول وأدوّر في النص",
+        "أخمّن أطول إجابة",
+        "أقرأ النص بدون الأسئلة",
+        "أترك السؤال"
+      ],
+      "answer": 0,
+      "why": "اقرئي الأسئلة الأول."
+    }
+  ],
+  "writing": {
+    "prompt_ar": "اكتبي ملخص من 4 جمل لنص قرأتيه (إعلان أو خبر) بكلماتك.",
+    "example_de": "Die Stadt Potsdam baut neue Fahrradwege. Das soll den Verkehr sicherer machen. Die Bauarbeiten beginnen im März. Autofahrer sollen öffentliche Verkehrsmittel benutzen.",
+    "checklist_ar": [
+      "جمل كاملة",
+      "الأفعال صح",
+      "كلمات من النص بصياغتك"
+    ]
+  }
+}

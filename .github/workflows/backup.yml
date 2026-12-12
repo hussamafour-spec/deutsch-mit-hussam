@@ -1,0 +1,20 @@
+# نسخة احتياطية أسبوعية مشفّرة. المستودع علني، فالملف يُشفَّر بعبارة سر قبل الرفع (لا بيانات طالبات بنص واضح).
+# أسرار مطلوبة: SUPABASE_URL, SUPABASE_SERVICE_KEY, BACKUP_PASSPHRASE
+# لفك التشفير: openssl enc -d -aes-256-cbc -pbkdf2 -in backup.json.enc -out backup.json
+name: backup
+on:
+  schedule: [{ cron: '23 3 * * 0' }]
+  workflow_dispatch:
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node tools/backup.mjs backup.json
+        env: { SUPABASE_URL: '${{ secrets.SUPABASE_URL }}', SUPABASE_SERVICE_KEY: '${{ secrets.SUPABASE_SERVICE_KEY }}' }
+      - run: openssl enc -aes-256-cbc -pbkdf2 -salt -in backup.json -out backup.json.enc -pass env:PASS
+        env: { PASS: '${{ secrets.BACKUP_PASSPHRASE }}' }
+      - uses: actions/upload-artifact@v4
+        with: { name: backup-encrypted, path: backup.json.enc, retention-days: 90 }
